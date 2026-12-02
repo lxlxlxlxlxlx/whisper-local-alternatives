@@ -1,0 +1,446 @@
+{
+  "all": {
+    "clips": 120,
+    "reference_words": 3394,
+    "methods": {
+      "greedy": {
+        "errors": 168,
+        "wer": 0.049499116087212726,
+        "delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "reference_terms": 100,
+        "missed_terms": 5,
+        "false_terms": 1,
+        "improved_clips": 0,
+        "worsened_clips": 0
+      },
+      "phrase_h0": {
+        "errors": 254,
+        "wer": 0.07483794932233354,
+        "delta_pp_ci95": [
+          1.7791408147296095,
+          3.75905004739434
+        ],
+        "reference_terms": 100,
+        "missed_terms": 6,
+        "false_terms": 1,
+        "improved_clips": 2,
+        "worsened_clips": 63
+      },
+      "phrase_h1": {
+        "errors": 169,
+        "wer": 0.04979375368296995,
+        "delta_pp_ci95": [
+          -0.04628638598252188,
+          0.17376572356740827
+        ],
+        "reference_terms": 100,
+        "missed_terms": 4,
+        "false_terms": 1,
+        "improved_clips": 1,
+        "worsened_clips": 2
+      },
+      "phrase_h3": {
+        "errors": 167,
+        "wer": 0.04920447849145551,
+        "delta_pp_ci95": [
+          -0.05596910676525363,
+          0.0
+        ],
+        "reference_terms": 100,
+        "missed_terms": 4,
+        "false_terms": 1,
+        "improved_clips": 1,
+        "worsened_clips": 0
+      },
+      "phrase_oracle": {
+        "errors": 142,
+        "wer": 0.041838538597525045,
+        "delta_pp_ci95": [
+          -1.1472915450698573,
+          -0.4775691580727312
+        ],
+        "reference_terms": 100,
+        "missed_terms": 3,
+        "false_terms": 1,
+        "improved_clips": 19,
+        "worsened_clips": 0
+      }
+    },
+    "decoder_ratio": 1.5125205772500878,
+    "encoder_decoder_ratio": 1.3878853516981555,
+    "encoder_decoder_rtf": 0.02778458399202439
+  },
+  "eval": {
+    "clips": 84,
+    "reference_words": 2276,
+    "methods": {
+      "greedy": {
+        "errors": 107,
+        "wer": 0.04701230228471002,
+        "delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "reference_terms": 58,
+        "missed_terms": 2,
+        "false_terms": 1,
+        "improved_clips": 0,
+        "worsened_clips": 0
+      },
+      "phrase_h0": {
+        "errors": 160,
+        "wer": 0.070298769771529,
+        "delta_pp_ci95": [
+          1.4968309284579877,
+          3.5441095019234443
+        ],
+        "reference_terms": 58,
+        "missed_terms": 2,
+        "false_terms": 1,
+        "improved_clips": 2,
+        "worsened_clips": 41
+      },
+      "phrase_h1": {
+        "errors": 108,
+        "wer": 0.04745166959578207,
+        "delta_pp_ci95": [
+          -0.07299358915130881,
+          0.24159367364400547
+        ],
+        "reference_terms": 58,
+        "missed_terms": 1,
+        "false_terms": 1,
+        "improved_clips": 1,
+        "worsened_clips": 2
+      },
+      "phrase_h3": {
+        "errors": 106,
+        "wer": 0.04657293497363796,
+        "delta_pp_ci95": [
+          -0.08816010171182222,
+          0.0
+        ],
+        "reference_terms": 58,
+        "missed_terms": 1,
+        "false_terms": 1,
+        "improved_clips": 1,
+        "worsened_clips": 0
+      },
+      "phrase_oracle": {
+        "errors": 91,
+        "wer": 0.03998242530755712,
+        "delta_pp_ci95": [
+          -0.971675664611212,
+          -0.2996109080156982
+        ],
+        "reference_terms": 58,
+        "missed_terms": 1,
+        "false_terms": 1,
+        "improved_clips": 12,
+        "worsened_clips": 0
+      }
+    },
+    "decoder_ratio": 1.481938518262395,
+    "encoder_decoder_ratio": 1.3628811869254547,
+    "encoder_decoder_rtf": 0.02764588089118369
+  },
+  "libri_clean": {
+    "clips": 24,
+    "reference_words": 606,
+    "methods": {
+      "greedy": {
+        "errors": 11,
+        "wer": 0.018151815181518153,
+        "delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "reference_terms": 0,
+        "missed_terms": 0,
+        "false_terms": 0,
+        "improved_clips": 0,
+        "worsened_clips": 0
+      },
+      "phrase_h0": {
+        "errors": 18,
+        "wer": 0.0297029702970297,
+        "delta_pp_ci95": [
+          0.32362459546925565,
+          2.1195785636027047
+        ],
+        "reference_terms": 0,
+        "missed_terms": 0,
+        "false_terms": 0,
+        "improved_clips": 0,
+        "worsened_clips": 7
+      },
+      "phrase_h1": {
+        "errors": 11,
+        "wer": 0.018151815181518153,
+        "delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "reference_terms": 0,
+        "missed_terms": 0,
+        "false_terms": 0,
+        "improved_clips": 0,
+        "worsened_clips": 0
+      },
+      "phrase_h3": {
+        "errors": 11,
+        "wer": 0.018151815181518153,
+        "delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "reference_terms": 0,
+        "missed_terms": 0,
+        "false_terms": 0,
+        "improved_clips": 0,
+        "worsened_clips": 0
+      },
+      "phrase_oracle": {
+        "errors": 11,
+        "wer": 0.018151815181518153,
+        "delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "reference_terms": 0,
+        "missed_terms": 0,
+        "false_terms": 0,
+        "improved_clips": 0,
+        "worsened_clips": 0
+      }
+    },
+    "decoder_ratio": 1.33607485661768,
+    "encoder_decoder_ratio": 1.2423909510200992,
+    "encoder_decoder_rtf": 0.024427595482882165
+  },
+  "libri_other": {
+    "clips": 24,
+    "reference_words": 561,
+    "methods": {
+      "greedy": {
+        "errors": 14,
+        "wer": 0.024955436720142603,
+        "delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "reference_terms": 0,
+        "missed_terms": 0,
+        "false_terms": 0,
+        "improved_clips": 0,
+        "worsened_clips": 0
+      },
+      "phrase_h0": {
+        "errors": 22,
+        "wer": 0.0392156862745098,
+        "delta_pp_ci95": [
+          0.3898635477582846,
+          2.762454794415977
+        ],
+        "reference_terms": 0,
+        "missed_terms": 0,
+        "false_terms": 0,
+        "improved_clips": 0,
+        "worsened_clips": 7
+      },
+      "phrase_h1": {
+        "errors": 14,
+        "wer": 0.024955436720142603,
+        "delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "reference_terms": 0,
+        "missed_terms": 0,
+        "false_terms": 0,
+        "improved_clips": 0,
+        "worsened_clips": 0
+      },
+      "phrase_h3": {
+        "errors": 14,
+        "wer": 0.024955436720142603,
+        "delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "reference_terms": 0,
+        "missed_terms": 0,
+        "false_terms": 0,
+        "improved_clips": 0,
+        "worsened_clips": 0
+      },
+      "phrase_oracle": {
+        "errors": 12,
+        "wer": 0.0213903743315508,
+        "delta_pp_ci95": [
+          -1.052666250606754,
+          0.0
+        ],
+        "reference_terms": 0,
+        "missed_terms": 0,
+        "false_terms": 0,
+        "improved_clips": 1,
+        "worsened_clips": 0
+      }
+    },
+    "decoder_ratio": 1.38561771021735,
+    "encoder_decoder_ratio": 1.2714294066410705,
+    "encoder_decoder_rtf": 0.0258169362838076
+  },
+  "medical_lessons": {
+    "clips": 24,
+    "reference_words": 1196,
+    "methods": {
+      "greedy": {
+        "errors": 42,
+        "wer": 0.03511705685618729,
+        "delta_pp_ci95": [
+          null,
+          null
+        ],
+        "reference_terms": 85,
+        "missed_terms": 4,
+        "false_terms": 0,
+        "improved_clips": 0,
+        "worsened_clips": 0
+      },
+      "phrase_h0": {
+        "errors": 64,
+        "wer": 0.05351170568561873,
+        "delta_pp_ci95": [
+          null,
+          null
+        ],
+        "reference_terms": 85,
+        "missed_terms": 4,
+        "false_terms": 0,
+        "improved_clips": 1,
+        "worsened_clips": 15
+      },
+      "phrase_h1": {
+        "errors": 41,
+        "wer": 0.034280936454849496,
+        "delta_pp_ci95": [
+          null,
+          null
+        ],
+        "reference_terms": 85,
+        "missed_terms": 3,
+        "false_terms": 0,
+        "improved_clips": 1,
+        "worsened_clips": 0
+      },
+      "phrase_h3": {
+        "errors": 41,
+        "wer": 0.034280936454849496,
+        "delta_pp_ci95": [
+          null,
+          null
+        ],
+        "reference_terms": 85,
+        "missed_terms": 3,
+        "false_terms": 0,
+        "improved_clips": 1,
+        "worsened_clips": 0
+      },
+      "phrase_oracle": {
+        "errors": 34,
+        "wer": 0.028428093645484948,
+        "delta_pp_ci95": [
+          null,
+          null
+        ],
+        "reference_terms": 85,
+        "missed_terms": 3,
+        "false_terms": 0,
+        "improved_clips": 5,
+        "worsened_clips": 0
+      }
+    },
+    "decoder_ratio": 1.4611813967808995,
+    "encoder_decoder_ratio": 1.3959312938784045,
+    "encoder_decoder_rtf": 0.023902316048184977
+  },
+  "primock": {
+    "clips": 48,
+    "reference_words": 1031,
+    "methods": {
+      "greedy": {
+        "errors": 101,
+        "wer": 0.0979631425800194,
+        "delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "reference_terms": 15,
+        "missed_terms": 1,
+        "false_terms": 1,
+        "improved_clips": 0,
+        "worsened_clips": 0
+      },
+      "phrase_h0": {
+        "errors": 150,
+        "wer": 0.1454898157129001,
+        "delta_pp_ci95": [
+          2.9721022026870543,
+          6.4642919418517595
+        ],
+        "reference_terms": 15,
+        "missed_terms": 2,
+        "false_terms": 1,
+        "improved_clips": 1,
+        "worsened_clips": 34
+      },
+      "phrase_h1": {
+        "errors": 103,
+        "wer": 0.09990300678952474,
+        "delta_pp_ci95": [
+          0.0,
+          0.47438330170777987
+        ],
+        "reference_terms": 15,
+        "missed_terms": 1,
+        "false_terms": 1,
+        "improved_clips": 0,
+        "worsened_clips": 2
+      },
+      "phrase_h3": {
+        "errors": 101,
+        "wer": 0.0979631425800194,
+        "delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "reference_terms": 15,
+        "missed_terms": 1,
+        "false_terms": 1,
+        "improved_clips": 0,
+        "worsened_clips": 0
+      },
+      "phrase_oracle": {
+        "errors": 85,
+        "wer": 0.08244422890397672,
+        "delta_pp_ci95": [
+          -2.237600008743934,
+          -0.9596761643074566
+        ],
+        "reference_terms": 15,
+        "missed_terms": 0,
+        "false_terms": 1,
+        "improved_clips": 13,
+        "worsened_clips": 0
+      }
+    },
+    "decoder_ratio": 1.7468521111127941,
+    "encoder_decoder_ratio": 1.5170560701604774,
+    "encoder_decoder_rtf": 0.03734574063485711
+  }
+}

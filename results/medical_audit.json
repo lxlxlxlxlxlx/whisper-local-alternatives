@@ -1,0 +1,113 @@
+{
+  "medical_terms": {
+    "greedy": {
+      "reference_terms": 20,
+      "matched_terms": 20,
+      "missed_terms": 0,
+      "false_terms": 1,
+      "recall": 1.0
+    },
+    "beam5": {
+      "reference_terms": 20,
+      "matched_terms": 20,
+      "missed_terms": 0,
+      "false_terms": 1,
+      "recall": 1.0
+    },
+    "local_h3": {
+      "reference_terms": 20,
+      "matched_terms": 20,
+      "missed_terms": 0,
+      "false_terms": 1,
+      "recall": 1.0
+    },
+    "oracle_pool": {
+      "reference_terms": 20,
+      "matched_terms": 20,
+      "missed_terms": 0,
+      "false_terms": 1,
+      "recall": 1.0
+    },
+    "inline": {
+      "reference_terms": 20,
+      "matched_terms": 20,
+      "missed_terms": 0,
+      "false_terms": 1,
+      "recall": 1.0
+    }
+  },
+  "clinical_audit_terms": {
+    "greedy": {
+      "reference_terms": 100,
+      "matched_terms": 95,
+      "missed_terms": 5,
+      "false_terms": 1,
+      "recall": 0.95
+    },
+    "beam5": {
+      "reference_terms": 100,
+      "matched_terms": 95,
+      "missed_terms": 5,
+      "false_terms": 1,
+      "recall": 0.95
+    },
+    "local_h3": {
+      "reference_terms": 100,
+      "matched_terms": 95,
+      "missed_terms": 5,
+      "false_terms": 1,
+      "recall": 0.95
+    },
+    "oracle_pool": {
+      "reference_terms": 100,
+      "matched_terms": 98,
+      "missed_terms": 2,
+      "false_terms": 1,
+      "recall": 0.98
+    },
+    "inline": {
+      "reference_terms": 100,
+      "matched_terms": 95,
+      "missed_terms": 5,
+      "false_terms": 1,
+      "recall": 0.95
+    }
+  },
+  "affix_audit_terms": {
+    "greedy": {
+      "reference_terms": 56,
+      "matched_terms": 45,
+      "missed_terms": 11,
+      "false_terms": 1,
+      "recall": 0.8035714285714286
+    },
+    "beam5": {
+      "reference_terms": 56,
+      "matched_terms": 45,
+      "missed_terms": 11,
+      "false_terms": 1,
+      "recall": 0.8035714285714286
+    },
+    "local_h3": {
+      "reference_terms": 56,
+      "matched_terms": 45,
+      "missed_terms": 11,
+      "false_terms": 1,
+      "recall": 0.8035714285714286
+    },
+    "oracle_pool": {
+      "reference_terms": 56,
+      "matched_terms": 47,
+      "missed_terms": 9,
+      "false_terms": 1,
+      "recall": 0.8392857142857143
+    },
+    "inline": {
+      "reference_terms": 56,
+      "matched_terms": 44,
+      "missed_terms": 12,
+      "false_terms": 1,
+      "recall": 0.7857142857142857
+    }
+  }
+}

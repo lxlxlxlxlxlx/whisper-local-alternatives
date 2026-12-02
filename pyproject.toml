@@ -1,0 +1,13 @@
+[project]
+name = "whisper-local-alternatives"
+version = "0.1.0"
+description = "Selective word alternatives for Whisper Turbo"
+requires-python = ">=3.10"
+dependencies = ["openai-whisper==20250625", "torch>=2.5,<2.11", "numpy>=1.26,<3", "soundfile>=0.12", "huggingface-hub>=0.29,<2", "jiwer>=3,<5", "matplotlib>=3.8", "pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+include = ["local_whisper*"]

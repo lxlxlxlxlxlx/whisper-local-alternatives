@@ -1,0 +1,3672 @@
+{
+  "input": "results/ami_capped.jsonl",
+  "primary_verified": true,
+  "ground_truth_audit_complete": false,
+  "pending_regions": [
+    "ami_ES2004a_C_299:13:14",
+    "ami_ES2004a_C_299:17:19",
+    "ami_ES2004a_C_375:10:11",
+    "ami_ES2004b_B_222:0:1",
+    "ami_ES2004c_D_833:0:1",
+    "ami_ES2004c_D_833:6:7",
+    "ami_ES2004c_D_835:8:9",
+    "ami_ES2004d_D_1258:0:1",
+    "ami_ES2004d_D_1258:2:11",
+    "ami_ES2004d_D_1258:16:18",
+    "ami_IS1009a_A_43:10:11",
+    "ami_IS1009d_D_989:0:1",
+    "ami_IS1009d_A_32:7:8",
+    "ami_ES2014a_A_68:1:2",
+    "ami_ES2014a_A_68:9:14",
+    "ami_ES2014a_A_12:3:6",
+    "ami_ES2014a_A_12:6:7",
+    "ami_ES2014b_A_52:0:9",
+    "ami_ES2014b_B_294:0:4",
+    "ami_ES2014b_B_294:4:10",
+    "ami_ES2014b_B_294:12:17",
+    "ami_ES2014b_A_128:7:8",
+    "ami_ES2014b_A_48:0:3",
+    "ami_ES2014c_A_23:0:8",
+    "ami_ES2014d_D_1,169:2:5",
+    "ami_ES2014d_D_1,169:8:9",
+    "ami_TS3003a_A_21:2:9",
+    "ami_TS3003a_A_9:4:5",
+    "ami_TS3003b_A_134:10:13",
+    "ami_TS3003b_D_581:6:9",
+    "ami_TS3003c_A_278:10:11",
+    "ami_TS3003c_C_565:3:6",
+    "ami_TS3003c_D_663:13:14",
+    "ami_TS3003c_D_663:14:16",
+    "ami_TS3003c_A_15:9:10",
+    "ami_TS3003d_A_301:0:5",
+    "ami_TS3003d_A_301:12:13",
+    "ami_TS3003d_A_63:0:2",
+    "ami_TS3003d_A_63:12:15"
+  ],
+  "protocol": "Fixed overlap-components at gap .30, cap 8. Text normalized by Whisper English normalizer. Reference boundaries derived from full-transcript edit alignment; ambiguous boundaries need explicit reference-text audit. No audio adjudication. A/B/C are region counts, not individual alternatives.",
+  "subsets": {
+    "all": {
+      "clips": 91,
+      "reference_words": 2049,
+      "baseline_errors": 332,
+      "baseline_wer": 0.16203025866276233,
+      "truncated": 0,
+      "primary_decoder_rows": 2266,
+      "sweeps": [
+        {
+          "gap": 0.05,
+          "side_cap": 1,
+          "branches": 51,
+          "extra_decoder_rows": 104,
+          "regions": 25,
+          "alternatives": 26,
+          "covered_words": 46,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 6,
+            "alternative_rescue": 1,
+            "neither_correct": 7,
+            "primary_correct_fraction": 0.42857142857142855,
+            "alternative_rescue_fraction_all_regions": 0.07142857142857142,
+            "rescue_fraction_when_primary_wrong": 0.125,
+            "neither_correct_fraction": 0.5,
+            "correct_alternatives": 1,
+            "alternative_precision": 0.07142857142857142,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 6,
+            "alternative_rescue": 1,
+            "neither_correct": 12,
+            "ambiguous": 6
+          },
+          "rescue_bounds": [
+            1,
+            5
+          ],
+          "single_edit_effects": {
+            "improve": 10,
+            "same": 5,
+            "worsen": 11
+          },
+          "best_one_edit_per_clip_oracle_errors": 317,
+          "clips_with_any_improvement": 9,
+          "rescued_regions": [
+            "ami_ES2014c_C_772:3:5"
+          ]
+        },
+        {
+          "gap": 0.05,
+          "side_cap": 2,
+          "branches": 63,
+          "extra_decoder_rows": 137,
+          "regions": 26,
+          "alternatives": 33,
+          "covered_words": 52,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 6,
+            "alternative_rescue": 1,
+            "neither_correct": 8,
+            "primary_correct_fraction": 0.4,
+            "alternative_rescue_fraction_all_regions": 0.06666666666666667,
+            "rescue_fraction_when_primary_wrong": 0.1111111111111111,
+            "neither_correct_fraction": 0.5333333333333333,
+            "correct_alternatives": 1,
+            "alternative_precision": 0.058823529411764705,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 6,
+            "alternative_rescue": 1,
+            "neither_correct": 13,
+            "ambiguous": 6
+          },
+          "rescue_bounds": [
+            1,
+            5
+          ],
+          "single_edit_effects": {
+            "improve": 12,
+            "same": 6,
+            "worsen": 15
+          },
+          "best_one_edit_per_clip_oracle_errors": 317,
+          "clips_with_any_improvement": 9,
+          "rescued_regions": [
+            "ami_ES2014c_C_772:3:5"
+          ]
+        },
+        {
+          "gap": 0.05,
+          "side_cap": 3,
+          "branches": 68,
+          "extra_decoder_rows": 157,
+          "regions": 26,
+          "alternatives": 36,
+          "covered_words": 54,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 6,
+            "alternative_rescue": 2,
+            "neither_correct": 7,
+            "primary_correct_fraction": 0.4,
+            "alternative_rescue_fraction_all_regions": 0.13333333333333333,
+            "rescue_fraction_when_primary_wrong": 0.2222222222222222,
+            "neither_correct_fraction": 0.4666666666666667,
+            "correct_alternatives": 2,
+            "alternative_precision": 0.1111111111111111,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 6,
+            "alternative_rescue": 2,
+            "neither_correct": 12,
+            "ambiguous": 6
+          },
+          "rescue_bounds": [
+            2,
+            6
+          ],
+          "single_edit_effects": {
+            "improve": 15,
+            "same": 6,
+            "worsen": 15
+          },
+          "best_one_edit_per_clip_oracle_errors": 315,
+          "clips_with_any_improvement": 10,
+          "rescued_regions": [
+            "ami_ES2014c_C_772:3:5",
+            "ami_TS3003c_C_565:39:41"
+          ]
+        },
+        {
+          "gap": 0.05,
+          "side_cap": 4,
+          "branches": 70,
+          "extra_decoder_rows": 161,
+          "regions": 26,
+          "alternatives": 37,
+          "covered_words": 54,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 6,
+            "alternative_rescue": 2,
+            "neither_correct": 7,
+            "primary_correct_fraction": 0.4,
+            "alternative_rescue_fraction_all_regions": 0.13333333333333333,
+            "rescue_fraction_when_primary_wrong": 0.2222222222222222,
+            "neither_correct_fraction": 0.4666666666666667,
+            "correct_alternatives": 2,
+            "alternative_precision": 0.1111111111111111,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 6,
+            "alternative_rescue": 2,
+            "neither_correct": 12,
+            "ambiguous": 6
+          },
+          "rescue_bounds": [
+            2,
+            6
+          ],
+          "single_edit_effects": {
+            "improve": 16,
+            "same": 6,
+            "worsen": 15
+          },
+          "best_one_edit_per_clip_oracle_errors": 315,
+          "clips_with_any_improvement": 10,
+          "rescued_regions": [
+            "ami_ES2014c_C_772:3:5",
+            "ami_TS3003c_C_565:39:41"
+          ]
+        },
+        {
+          "gap": 0.05,
+          "side_cap": 8,
+          "branches": 78,
+          "extra_decoder_rows": 195,
+          "regions": 26,
+          "alternatives": 42,
+          "covered_words": 55,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 6,
+            "alternative_rescue": 2,
+            "neither_correct": 7,
+            "primary_correct_fraction": 0.4,
+            "alternative_rescue_fraction_all_regions": 0.13333333333333333,
+            "rescue_fraction_when_primary_wrong": 0.2222222222222222,
+            "neither_correct_fraction": 0.4666666666666667,
+            "correct_alternatives": 2,
+            "alternative_precision": 0.1111111111111111,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 6,
+            "alternative_rescue": 2,
+            "neither_correct": 12,
+            "ambiguous": 6
+          },
+          "rescue_bounds": [
+            2,
+            6
+          ],
+          "single_edit_effects": {
+            "improve": 17,
+            "same": 10,
+            "worsen": 15
+          },
+          "best_one_edit_per_clip_oracle_errors": 315,
+          "clips_with_any_improvement": 10,
+          "rescued_regions": [
+            "ami_ES2014c_C_772:3:5",
+            "ami_TS3003c_C_565:39:41"
+          ]
+        },
+        {
+          "gap": 0.1,
+          "side_cap": 1,
+          "branches": 93,
+          "extra_decoder_rows": 187,
+          "regions": 39,
+          "alternatives": 45,
+          "covered_words": 73,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 9,
+            "alternative_rescue": 5,
+            "neither_correct": 10,
+            "primary_correct_fraction": 0.375,
+            "alternative_rescue_fraction_all_regions": 0.20833333333333334,
+            "rescue_fraction_when_primary_wrong": 0.3333333333333333,
+            "neither_correct_fraction": 0.4166666666666667,
+            "correct_alternatives": 5,
+            "alternative_precision": 0.2,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 9,
+            "alternative_rescue": 5,
+            "neither_correct": 17,
+            "ambiguous": 8
+          },
+          "rescue_bounds": [
+            5,
+            10
+          ],
+          "single_edit_effects": {
+            "improve": 16,
+            "same": 8,
+            "worsen": 21
+          },
+          "best_one_edit_per_clip_oracle_errors": 311,
+          "clips_with_any_improvement": 15,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014d_A_83:0:4"
+          ]
+        },
+        {
+          "gap": 0.1,
+          "side_cap": 2,
+          "branches": 118,
+          "extra_decoder_rows": 255,
+          "regions": 40,
+          "alternatives": 59,
+          "covered_words": 75,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 9,
+            "alternative_rescue": 5,
+            "neither_correct": 11,
+            "primary_correct_fraction": 0.36,
+            "alternative_rescue_fraction_all_regions": 0.2,
+            "rescue_fraction_when_primary_wrong": 0.3125,
+            "neither_correct_fraction": 0.44,
+            "correct_alternatives": 5,
+            "alternative_precision": 0.15625,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 9,
+            "alternative_rescue": 5,
+            "neither_correct": 18,
+            "ambiguous": 8
+          },
+          "rescue_bounds": [
+            5,
+            10
+          ],
+          "single_edit_effects": {
+            "improve": 19,
+            "same": 14,
+            "worsen": 26
+          },
+          "best_one_edit_per_clip_oracle_errors": 311,
+          "clips_with_any_improvement": 15,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014d_A_83:0:4"
+          ]
+        },
+        {
+          "gap": 0.1,
+          "side_cap": 3,
+          "branches": 129,
+          "extra_decoder_rows": 295,
+          "regions": 40,
+          "alternatives": 68,
+          "covered_words": 81,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 9,
+            "alternative_rescue": 6,
+            "neither_correct": 10,
+            "primary_correct_fraction": 0.36,
+            "alternative_rescue_fraction_all_regions": 0.24,
+            "rescue_fraction_when_primary_wrong": 0.375,
+            "neither_correct_fraction": 0.4,
+            "correct_alternatives": 6,
+            "alternative_precision": 0.16666666666666666,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 9,
+            "alternative_rescue": 6,
+            "neither_correct": 17,
+            "ambiguous": 8
+          },
+          "rescue_bounds": [
+            6,
+            11
+          ],
+          "single_edit_effects": {
+            "improve": 22,
+            "same": 17,
+            "worsen": 29
+          },
+          "best_one_edit_per_clip_oracle_errors": 309,
+          "clips_with_any_improvement": 16,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003c_C_565:39:41"
+          ]
+        },
+        {
+          "gap": 0.1,
+          "side_cap": 4,
+          "branches": 139,
+          "extra_decoder_rows": 325,
+          "regions": 40,
+          "alternatives": 75,
+          "covered_words": 81,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 9,
+            "alternative_rescue": 6,
+            "neither_correct": 10,
+            "primary_correct_fraction": 0.36,
+            "alternative_rescue_fraction_all_regions": 0.24,
+            "rescue_fraction_when_primary_wrong": 0.375,
+            "neither_correct_fraction": 0.4,
+            "correct_alternatives": 6,
+            "alternative_precision": 0.15384615384615385,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 9,
+            "alternative_rescue": 6,
+            "neither_correct": 17,
+            "ambiguous": 8
+          },
+          "rescue_bounds": [
+            6,
+            11
+          ],
+          "single_edit_effects": {
+            "improve": 23,
+            "same": 22,
+            "worsen": 31
+          },
+          "best_one_edit_per_clip_oracle_errors": 309,
+          "clips_with_any_improvement": 16,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003c_C_565:39:41"
+          ]
+        },
+        {
+          "gap": 0.1,
+          "side_cap": 8,
+          "branches": 170,
+          "extra_decoder_rows": 463,
+          "regions": 40,
+          "alternatives": 101,
+          "covered_words": 84,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 9,
+            "alternative_rescue": 6,
+            "neither_correct": 10,
+            "primary_correct_fraction": 0.36,
+            "alternative_rescue_fraction_all_regions": 0.24,
+            "rescue_fraction_when_primary_wrong": 0.375,
+            "neither_correct_fraction": 0.4,
+            "correct_alternatives": 6,
+            "alternative_precision": 0.1276595744680851,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 9,
+            "alternative_rescue": 6,
+            "neither_correct": 17,
+            "ambiguous": 8
+          },
+          "rescue_bounds": [
+            6,
+            11
+          ],
+          "single_edit_effects": {
+            "improve": 31,
+            "same": 33,
+            "worsen": 38
+          },
+          "best_one_edit_per_clip_oracle_errors": 305,
+          "clips_with_any_improvement": 17,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003c_C_565:39:41"
+          ]
+        },
+        {
+          "gap": 0.135,
+          "side_cap": 1,
+          "branches": 128,
+          "extra_decoder_rows": 261,
+          "regions": 50,
+          "alternatives": 57,
+          "covered_words": 95,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 12,
+            "alternative_rescue": 9,
+            "neither_correct": 9,
+            "primary_correct_fraction": 0.4,
+            "alternative_rescue_fraction_all_regions": 0.3,
+            "rescue_fraction_when_primary_wrong": 0.5,
+            "neither_correct_fraction": 0.3,
+            "correct_alternatives": 9,
+            "alternative_precision": 0.28125,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 12,
+            "alternative_rescue": 9,
+            "neither_correct": 20,
+            "ambiguous": 9
+          },
+          "rescue_bounds": [
+            9,
+            14
+          ],
+          "single_edit_effects": {
+            "improve": 22,
+            "same": 9,
+            "worsen": 26
+          },
+          "best_one_edit_per_clip_oracle_errors": 305,
+          "clips_with_any_improvement": 18,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7",
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4"
+          ]
+        },
+        {
+          "gap": 0.135,
+          "side_cap": 2,
+          "branches": 167,
+          "extra_decoder_rows": 366,
+          "regions": 51,
+          "alternatives": 78,
+          "covered_words": 100,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 12,
+            "alternative_rescue": 9,
+            "neither_correct": 10,
+            "primary_correct_fraction": 0.3870967741935484,
+            "alternative_rescue_fraction_all_regions": 0.2903225806451613,
+            "rescue_fraction_when_primary_wrong": 0.47368421052631576,
+            "neither_correct_fraction": 0.3225806451612903,
+            "correct_alternatives": 9,
+            "alternative_precision": 0.21428571428571427,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 12,
+            "alternative_rescue": 9,
+            "neither_correct": 21,
+            "ambiguous": 9
+          },
+          "rescue_bounds": [
+            9,
+            14
+          ],
+          "single_edit_effects": {
+            "improve": 26,
+            "same": 19,
+            "worsen": 33
+          },
+          "best_one_edit_per_clip_oracle_errors": 305,
+          "clips_with_any_improvement": 18,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7",
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4"
+          ]
+        },
+        {
+          "gap": 0.135,
+          "side_cap": 3,
+          "branches": 189,
+          "extra_decoder_rows": 435,
+          "regions": 51,
+          "alternatives": 93,
+          "covered_words": 106,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 12,
+            "alternative_rescue": 10,
+            "neither_correct": 9,
+            "primary_correct_fraction": 0.3870967741935484,
+            "alternative_rescue_fraction_all_regions": 0.3225806451612903,
+            "rescue_fraction_when_primary_wrong": 0.5263157894736842,
+            "neither_correct_fraction": 0.2903225806451613,
+            "correct_alternatives": 10,
+            "alternative_precision": 0.2127659574468085,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 12,
+            "alternative_rescue": 10,
+            "neither_correct": 20,
+            "ambiguous": 9
+          },
+          "rescue_bounds": [
+            10,
+            15
+          ],
+          "single_edit_effects": {
+            "improve": 30,
+            "same": 26,
+            "worsen": 37
+          },
+          "best_one_edit_per_clip_oracle_errors": 303,
+          "clips_with_any_improvement": 19,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7",
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003c_C_565:39:41"
+          ]
+        },
+        {
+          "gap": 0.135,
+          "side_cap": 4,
+          "branches": 205,
+          "extra_decoder_rows": 484,
+          "regions": 51,
+          "alternatives": 104,
+          "covered_words": 106,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 12,
+            "alternative_rescue": 10,
+            "neither_correct": 9,
+            "primary_correct_fraction": 0.3870967741935484,
+            "alternative_rescue_fraction_all_regions": 0.3225806451612903,
+            "rescue_fraction_when_primary_wrong": 0.5263157894736842,
+            "neither_correct_fraction": 0.2903225806451613,
+            "correct_alternatives": 10,
+            "alternative_precision": 0.19230769230769232,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 12,
+            "alternative_rescue": 10,
+            "neither_correct": 20,
+            "ambiguous": 9
+          },
+          "rescue_bounds": [
+            10,
+            15
+          ],
+          "single_edit_effects": {
+            "improve": 31,
+            "same": 32,
+            "worsen": 42
+          },
+          "best_one_edit_per_clip_oracle_errors": 303,
+          "clips_with_any_improvement": 19,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7",
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003c_C_565:39:41"
+          ]
+        },
+        {
+          "gap": 0.135,
+          "side_cap": 8,
+          "branches": 248,
+          "extra_decoder_rows": 655,
+          "regions": 51,
+          "alternatives": 140,
+          "covered_words": 112,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 12,
+            "alternative_rescue": 10,
+            "neither_correct": 9,
+            "primary_correct_fraction": 0.3870967741935484,
+            "alternative_rescue_fraction_all_regions": 0.3225806451612903,
+            "rescue_fraction_when_primary_wrong": 0.5263157894736842,
+            "neither_correct_fraction": 0.2903225806451613,
+            "correct_alternatives": 10,
+            "alternative_precision": 0.15384615384615385,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 12,
+            "alternative_rescue": 10,
+            "neither_correct": 20,
+            "ambiguous": 9
+          },
+          "rescue_bounds": [
+            10,
+            15
+          ],
+          "single_edit_effects": {
+            "improve": 42,
+            "same": 46,
+            "worsen": 54
+          },
+          "best_one_edit_per_clip_oracle_errors": 296,
+          "clips_with_any_improvement": 21,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7",
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003c_C_565:39:41"
+          ]
+        },
+        {
+          "gap": 0.2,
+          "side_cap": 1,
+          "branches": 180,
+          "extra_decoder_rows": 344,
+          "regions": 67,
+          "alternatives": 78,
+          "covered_words": 115,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 19,
+            "alternative_rescue": 11,
+            "neither_correct": 9,
+            "primary_correct_fraction": 0.48717948717948717,
+            "alternative_rescue_fraction_all_regions": 0.28205128205128205,
+            "rescue_fraction_when_primary_wrong": 0.55,
+            "neither_correct_fraction": 0.23076923076923078,
+            "correct_alternatives": 11,
+            "alternative_precision": 0.25,
+            "neither_but_partial_improvement": 2
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 19,
+            "alternative_rescue": 11,
+            "neither_correct": 23,
+            "ambiguous": 14
+          },
+          "rescue_bounds": [
+            11,
+            18
+          ],
+          "single_edit_effects": {
+            "improve": 28,
+            "same": 12,
+            "worsen": 38
+          },
+          "best_one_edit_per_clip_oracle_errors": 298,
+          "clips_with_any_improvement": 24,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7",
+            "ami_IS1009a_A_69:2:3",
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003a_C_411:6:7"
+          ]
+        },
+        {
+          "gap": 0.2,
+          "side_cap": 2,
+          "branches": 246,
+          "extra_decoder_rows": 502,
+          "regions": 70,
+          "alternatives": 116,
+          "covered_words": 131,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 21,
+            "alternative_rescue": 11,
+            "neither_correct": 10,
+            "primary_correct_fraction": 0.5,
+            "alternative_rescue_fraction_all_regions": 0.2619047619047619,
+            "rescue_fraction_when_primary_wrong": 0.5238095238095238,
+            "neither_correct_fraction": 0.23809523809523808,
+            "correct_alternatives": 11,
+            "alternative_precision": 0.171875,
+            "neither_but_partial_improvement": 2
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 21,
+            "alternative_rescue": 11,
+            "neither_correct": 23,
+            "ambiguous": 15
+          },
+          "rescue_bounds": [
+            11,
+            20
+          ],
+          "single_edit_effects": {
+            "improve": 35,
+            "same": 27,
+            "worsen": 56
+          },
+          "best_one_edit_per_clip_oracle_errors": 298,
+          "clips_with_any_improvement": 24,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7",
+            "ami_IS1009a_A_69:2:3",
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003a_C_411:6:7"
+          ]
+        },
+        {
+          "gap": 0.2,
+          "side_cap": 3,
+          "branches": 289,
+          "extra_decoder_rows": 629,
+          "regions": 71,
+          "alternatives": 142,
+          "covered_words": 138,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 21,
+            "alternative_rescue": 12,
+            "neither_correct": 10,
+            "primary_correct_fraction": 0.4883720930232558,
+            "alternative_rescue_fraction_all_regions": 0.27906976744186046,
+            "rescue_fraction_when_primary_wrong": 0.5454545454545454,
+            "neither_correct_fraction": 0.23255813953488372,
+            "correct_alternatives": 12,
+            "alternative_precision": 0.15789473684210525,
+            "neither_but_partial_improvement": 2
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 21,
+            "alternative_rescue": 12,
+            "neither_correct": 23,
+            "ambiguous": 15
+          },
+          "rescue_bounds": [
+            12,
+            21
+          ],
+          "single_edit_effects": {
+            "improve": 42,
+            "same": 39,
+            "worsen": 65
+          },
+          "best_one_edit_per_clip_oracle_errors": 296,
+          "clips_with_any_improvement": 25,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7",
+            "ami_IS1009a_A_69:2:3",
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003a_C_411:6:7",
+            "ami_TS3003c_C_565:39:41"
+          ]
+        },
+        {
+          "gap": 0.2,
+          "side_cap": 4,
+          "branches": 327,
+          "extra_decoder_rows": 754,
+          "regions": 71,
+          "alternatives": 166,
+          "covered_words": 140,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 21,
+            "alternative_rescue": 13,
+            "neither_correct": 9,
+            "primary_correct_fraction": 0.4883720930232558,
+            "alternative_rescue_fraction_all_regions": 0.3023255813953488,
+            "rescue_fraction_when_primary_wrong": 0.5909090909090909,
+            "neither_correct_fraction": 0.20930232558139536,
+            "correct_alternatives": 13,
+            "alternative_precision": 0.14772727272727273,
+            "neither_but_partial_improvement": 2
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 21,
+            "alternative_rescue": 13,
+            "neither_correct": 22,
+            "ambiguous": 15
+          },
+          "rescue_bounds": [
+            13,
+            22
+          ],
+          "single_edit_effects": {
+            "improve": 46,
+            "same": 52,
+            "worsen": 73
+          },
+          "best_one_edit_per_clip_oracle_errors": 295,
+          "clips_with_any_improvement": 26,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7",
+            "ami_IS1009a_A_69:2:3",
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003a_C_411:6:7",
+            "ami_TS3003a_A_37:5:6",
+            "ami_TS3003c_C_565:39:41"
+          ]
+        },
+        {
+          "gap": 0.2,
+          "side_cap": 8,
+          "branches": 445,
+          "extra_decoder_rows": 1116,
+          "regions": 72,
+          "alternatives": 243,
+          "covered_words": 148,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 22,
+            "alternative_rescue": 13,
+            "neither_correct": 9,
+            "primary_correct_fraction": 0.5,
+            "alternative_rescue_fraction_all_regions": 0.29545454545454547,
+            "rescue_fraction_when_primary_wrong": 0.5909090909090909,
+            "neither_correct_fraction": 0.20454545454545456,
+            "correct_alternatives": 13,
+            "alternative_precision": 0.1111111111111111,
+            "neither_but_partial_improvement": 2
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 22,
+            "alternative_rescue": 13,
+            "neither_correct": 22,
+            "ambiguous": 15
+          },
+          "rescue_bounds": [
+            13,
+            22
+          ],
+          "single_edit_effects": {
+            "improve": 60,
+            "same": 95,
+            "worsen": 97
+          },
+          "best_one_edit_per_clip_oracle_errors": 288,
+          "clips_with_any_improvement": 28,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7",
+            "ami_IS1009a_A_69:2:3",
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003a_C_411:6:7",
+            "ami_TS3003a_A_37:5:6",
+            "ami_TS3003c_C_565:39:41"
+          ]
+        },
+        {
+          "gap": 0.3,
+          "side_cap": 1,
+          "branches": 255,
+          "extra_decoder_rows": 481,
+          "regions": 90,
+          "alternatives": 104,
+          "covered_words": 147,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 25,
+            "alternative_rescue": 14,
+            "neither_correct": 13,
+            "primary_correct_fraction": 0.4807692307692308,
+            "alternative_rescue_fraction_all_regions": 0.2692307692307692,
+            "rescue_fraction_when_primary_wrong": 0.5185185185185185,
+            "neither_correct_fraction": 0.25,
+            "correct_alternatives": 14,
+            "alternative_precision": 0.2413793103448276,
+            "neither_but_partial_improvement": 2
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 25,
+            "alternative_rescue": 14,
+            "neither_correct": 31,
+            "ambiguous": 20
+          },
+          "rescue_bounds": [
+            14,
+            26
+          ],
+          "single_edit_effects": {
+            "improve": 35,
+            "same": 22,
+            "worsen": 47
+          },
+          "best_one_edit_per_clip_oracle_errors": 293,
+          "clips_with_any_improvement": 28,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7",
+            "ami_IS1009a_A_69:2:3",
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014b_A_128:2:4",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003a_C_411:6:7",
+            "ami_TS3003c_D_663:9:10",
+            "ami_TS3003d_A_301:14:15"
+          ]
+        },
+        {
+          "gap": 0.3,
+          "side_cap": 2,
+          "branches": 369,
+          "extra_decoder_rows": 751,
+          "regions": 94,
+          "alternatives": 157,
+          "covered_words": 172,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 27,
+            "alternative_rescue": 15,
+            "neither_correct": 13,
+            "primary_correct_fraction": 0.4909090909090909,
+            "alternative_rescue_fraction_all_regions": 0.2727272727272727,
+            "rescue_fraction_when_primary_wrong": 0.5357142857142857,
+            "neither_correct_fraction": 0.23636363636363636,
+            "correct_alternatives": 15,
+            "alternative_precision": 0.17045454545454544,
+            "neither_but_partial_improvement": 2
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 27,
+            "alternative_rescue": 15,
+            "neither_correct": 30,
+            "ambiguous": 22
+          },
+          "rescue_bounds": [
+            15,
+            30
+          ],
+          "single_edit_effects": {
+            "improve": 46,
+            "same": 40,
+            "worsen": 73
+          },
+          "best_one_edit_per_clip_oracle_errors": 292,
+          "clips_with_any_improvement": 28,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004a_C_375:5:6",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7",
+            "ami_IS1009a_A_69:2:3",
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014b_A_128:2:4",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003a_C_411:6:7",
+            "ami_TS3003c_D_663:9:10",
+            "ami_TS3003d_A_301:14:15"
+          ]
+        },
+        {
+          "gap": 0.3,
+          "side_cap": 3,
+          "branches": 444,
+          "extra_decoder_rows": 957,
+          "regions": 95,
+          "alternatives": 196,
+          "covered_words": 182,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 27,
+            "alternative_rescue": 16,
+            "neither_correct": 13,
+            "primary_correct_fraction": 0.48214285714285715,
+            "alternative_rescue_fraction_all_regions": 0.2857142857142857,
+            "rescue_fraction_when_primary_wrong": 0.5517241379310345,
+            "neither_correct_fraction": 0.23214285714285715,
+            "correct_alternatives": 16,
+            "alternative_precision": 0.15384615384615385,
+            "neither_but_partial_improvement": 2
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 27,
+            "alternative_rescue": 16,
+            "neither_correct": 30,
+            "ambiguous": 22
+          },
+          "rescue_bounds": [
+            16,
+            31
+          ],
+          "single_edit_effects": {
+            "improve": 55,
+            "same": 58,
+            "worsen": 87
+          },
+          "best_one_edit_per_clip_oracle_errors": 292,
+          "clips_with_any_improvement": 28,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004a_C_375:5:6",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7",
+            "ami_IS1009a_A_69:2:3",
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014b_A_128:2:4",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003a_C_411:6:7",
+            "ami_TS3003c_C_565:39:41",
+            "ami_TS3003c_D_663:9:10",
+            "ami_TS3003d_A_301:14:15"
+          ]
+        },
+        {
+          "gap": 0.3,
+          "side_cap": 4,
+          "branches": 509,
+          "extra_decoder_rows": 1139,
+          "regions": 95,
+          "alternatives": 234,
+          "covered_words": 184,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 27,
+            "alternative_rescue": 17,
+            "neither_correct": 12,
+            "primary_correct_fraction": 0.48214285714285715,
+            "alternative_rescue_fraction_all_regions": 0.30357142857142855,
+            "rescue_fraction_when_primary_wrong": 0.5862068965517241,
+            "neither_correct_fraction": 0.21428571428571427,
+            "correct_alternatives": 17,
+            "alternative_precision": 0.13821138211382114,
+            "neither_but_partial_improvement": 2
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 27,
+            "alternative_rescue": 17,
+            "neither_correct": 29,
+            "ambiguous": 22
+          },
+          "rescue_bounds": [
+            17,
+            33
+          ],
+          "single_edit_effects": {
+            "improve": 61,
+            "same": 77,
+            "worsen": 104
+          },
+          "best_one_edit_per_clip_oracle_errors": 290,
+          "clips_with_any_improvement": 30,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004a_C_375:5:6",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7",
+            "ami_IS1009a_A_69:2:3",
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014b_A_128:2:4",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003a_C_411:6:7",
+            "ami_TS3003a_A_37:5:6",
+            "ami_TS3003c_C_565:39:41",
+            "ami_TS3003c_D_663:9:10",
+            "ami_TS3003d_A_301:14:15"
+          ]
+        },
+        {
+          "gap": 0.3,
+          "side_cap": 8,
+          "branches": 731,
+          "extra_decoder_rows": 1750,
+          "regions": 97,
+          "alternatives": 368,
+          "covered_words": 199,
+          "primary_words": 1819,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 28,
+            "alternative_rescue": 18,
+            "neither_correct": 12,
+            "primary_correct_fraction": 0.4827586206896552,
+            "alternative_rescue_fraction_all_regions": 0.3103448275862069,
+            "rescue_fraction_when_primary_wrong": 0.6,
+            "neither_correct_fraction": 0.20689655172413793,
+            "correct_alternatives": 18,
+            "alternative_precision": 0.09836065573770492,
+            "neither_but_partial_improvement": 3
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 28,
+            "alternative_rescue": 18,
+            "neither_correct": 28,
+            "ambiguous": 23
+          },
+          "rescue_bounds": [
+            18,
+            35
+          ],
+          "single_edit_effects": {
+            "improve": 88,
+            "same": 141,
+            "worsen": 161
+          },
+          "best_one_edit_per_clip_oracle_errors": 280,
+          "clips_with_any_improvement": 34,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004a_C_375:5:6",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_326:0:3",
+            "ami_ES2004d_B_510:6:7",
+            "ami_IS1009a_A_69:2:3",
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014b_A_128:2:4",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003a_C_411:6:7",
+            "ami_TS3003a_A_37:5:6",
+            "ami_TS3003c_C_565:39:41",
+            "ami_TS3003c_D_663:9:10",
+            "ami_TS3003d_A_301:14:15"
+          ]
+        }
+      ]
+    },
+    "dev": {
+      "clips": 43,
+      "reference_words": 1049,
+      "baseline_errors": 129,
+      "baseline_wer": 0.12297426120114395,
+      "truncated": 0,
+      "primary_decoder_rows": 1179,
+      "sweeps": [
+        {
+          "gap": 0.05,
+          "side_cap": 1,
+          "branches": 11,
+          "extra_decoder_rows": 21,
+          "regions": 6,
+          "alternatives": 6,
+          "covered_words": 9,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 1,
+            "alternative_rescue": 0,
+            "neither_correct": 2,
+            "primary_correct_fraction": 0.3333333333333333,
+            "alternative_rescue_fraction_all_regions": 0.0,
+            "rescue_fraction_when_primary_wrong": 0.0,
+            "neither_correct_fraction": 0.6666666666666666,
+            "correct_alternatives": 0,
+            "alternative_precision": 0.0,
+            "neither_but_partial_improvement": 0
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 1,
+            "alternative_rescue": 0,
+            "neither_correct": 3,
+            "ambiguous": 2
+          },
+          "rescue_bounds": [
+            0,
+            2
+          ],
+          "single_edit_effects": {
+            "improve": 3,
+            "same": 0,
+            "worsen": 3
+          },
+          "best_one_edit_per_clip_oracle_errors": 125,
+          "clips_with_any_improvement": 3,
+          "rescued_regions": []
+        },
+        {
+          "gap": 0.05,
+          "side_cap": 2,
+          "branches": 11,
+          "extra_decoder_rows": 21,
+          "regions": 6,
+          "alternatives": 6,
+          "covered_words": 9,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 1,
+            "alternative_rescue": 0,
+            "neither_correct": 2,
+            "primary_correct_fraction": 0.3333333333333333,
+            "alternative_rescue_fraction_all_regions": 0.0,
+            "rescue_fraction_when_primary_wrong": 0.0,
+            "neither_correct_fraction": 0.6666666666666666,
+            "correct_alternatives": 0,
+            "alternative_precision": 0.0,
+            "neither_but_partial_improvement": 0
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 1,
+            "alternative_rescue": 0,
+            "neither_correct": 3,
+            "ambiguous": 2
+          },
+          "rescue_bounds": [
+            0,
+            2
+          ],
+          "single_edit_effects": {
+            "improve": 3,
+            "same": 0,
+            "worsen": 3
+          },
+          "best_one_edit_per_clip_oracle_errors": 125,
+          "clips_with_any_improvement": 3,
+          "rescued_regions": []
+        },
+        {
+          "gap": 0.05,
+          "side_cap": 3,
+          "branches": 11,
+          "extra_decoder_rows": 21,
+          "regions": 6,
+          "alternatives": 6,
+          "covered_words": 9,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 1,
+            "alternative_rescue": 0,
+            "neither_correct": 2,
+            "primary_correct_fraction": 0.3333333333333333,
+            "alternative_rescue_fraction_all_regions": 0.0,
+            "rescue_fraction_when_primary_wrong": 0.0,
+            "neither_correct_fraction": 0.6666666666666666,
+            "correct_alternatives": 0,
+            "alternative_precision": 0.0,
+            "neither_but_partial_improvement": 0
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 1,
+            "alternative_rescue": 0,
+            "neither_correct": 3,
+            "ambiguous": 2
+          },
+          "rescue_bounds": [
+            0,
+            2
+          ],
+          "single_edit_effects": {
+            "improve": 3,
+            "same": 0,
+            "worsen": 3
+          },
+          "best_one_edit_per_clip_oracle_errors": 125,
+          "clips_with_any_improvement": 3,
+          "rescued_regions": []
+        },
+        {
+          "gap": 0.05,
+          "side_cap": 4,
+          "branches": 11,
+          "extra_decoder_rows": 21,
+          "regions": 6,
+          "alternatives": 6,
+          "covered_words": 9,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 1,
+            "alternative_rescue": 0,
+            "neither_correct": 2,
+            "primary_correct_fraction": 0.3333333333333333,
+            "alternative_rescue_fraction_all_regions": 0.0,
+            "rescue_fraction_when_primary_wrong": 0.0,
+            "neither_correct_fraction": 0.6666666666666666,
+            "correct_alternatives": 0,
+            "alternative_precision": 0.0,
+            "neither_but_partial_improvement": 0
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 1,
+            "alternative_rescue": 0,
+            "neither_correct": 3,
+            "ambiguous": 2
+          },
+          "rescue_bounds": [
+            0,
+            2
+          ],
+          "single_edit_effects": {
+            "improve": 3,
+            "same": 0,
+            "worsen": 3
+          },
+          "best_one_edit_per_clip_oracle_errors": 125,
+          "clips_with_any_improvement": 3,
+          "rescued_regions": []
+        },
+        {
+          "gap": 0.05,
+          "side_cap": 8,
+          "branches": 11,
+          "extra_decoder_rows": 21,
+          "regions": 6,
+          "alternatives": 6,
+          "covered_words": 9,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 1,
+            "alternative_rescue": 0,
+            "neither_correct": 2,
+            "primary_correct_fraction": 0.3333333333333333,
+            "alternative_rescue_fraction_all_regions": 0.0,
+            "rescue_fraction_when_primary_wrong": 0.0,
+            "neither_correct_fraction": 0.6666666666666666,
+            "correct_alternatives": 0,
+            "alternative_precision": 0.0,
+            "neither_but_partial_improvement": 0
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 1,
+            "alternative_rescue": 0,
+            "neither_correct": 3,
+            "ambiguous": 2
+          },
+          "rescue_bounds": [
+            0,
+            2
+          ],
+          "single_edit_effects": {
+            "improve": 3,
+            "same": 0,
+            "worsen": 3
+          },
+          "best_one_edit_per_clip_oracle_errors": 125,
+          "clips_with_any_improvement": 3,
+          "rescued_regions": []
+        },
+        {
+          "gap": 0.1,
+          "side_cap": 1,
+          "branches": 26,
+          "extra_decoder_rows": 45,
+          "regions": 12,
+          "alternatives": 13,
+          "covered_words": 17,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 3,
+            "alternative_rescue": 3,
+            "neither_correct": 2,
+            "primary_correct_fraction": 0.375,
+            "alternative_rescue_fraction_all_regions": 0.375,
+            "rescue_fraction_when_primary_wrong": 0.6,
+            "neither_correct_fraction": 0.25,
+            "correct_alternatives": 3,
+            "alternative_precision": 0.375,
+            "neither_but_partial_improvement": 0
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 3,
+            "alternative_rescue": 3,
+            "neither_correct": 3,
+            "ambiguous": 3
+          },
+          "rescue_bounds": [
+            3,
+            5
+          ],
+          "single_edit_effects": {
+            "improve": 6,
+            "same": 0,
+            "worsen": 7
+          },
+          "best_one_edit_per_clip_oracle_errors": 122,
+          "clips_with_any_improvement": 6,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5"
+          ]
+        },
+        {
+          "gap": 0.1,
+          "side_cap": 2,
+          "branches": 27,
+          "extra_decoder_rows": 46,
+          "regions": 12,
+          "alternatives": 14,
+          "covered_words": 17,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 3,
+            "alternative_rescue": 3,
+            "neither_correct": 2,
+            "primary_correct_fraction": 0.375,
+            "alternative_rescue_fraction_all_regions": 0.375,
+            "rescue_fraction_when_primary_wrong": 0.6,
+            "neither_correct_fraction": 0.25,
+            "correct_alternatives": 3,
+            "alternative_precision": 0.3333333333333333,
+            "neither_but_partial_improvement": 0
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 3,
+            "alternative_rescue": 3,
+            "neither_correct": 3,
+            "ambiguous": 3
+          },
+          "rescue_bounds": [
+            3,
+            5
+          ],
+          "single_edit_effects": {
+            "improve": 6,
+            "same": 1,
+            "worsen": 7
+          },
+          "best_one_edit_per_clip_oracle_errors": 122,
+          "clips_with_any_improvement": 6,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5"
+          ]
+        },
+        {
+          "gap": 0.1,
+          "side_cap": 3,
+          "branches": 27,
+          "extra_decoder_rows": 46,
+          "regions": 12,
+          "alternatives": 14,
+          "covered_words": 17,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 3,
+            "alternative_rescue": 3,
+            "neither_correct": 2,
+            "primary_correct_fraction": 0.375,
+            "alternative_rescue_fraction_all_regions": 0.375,
+            "rescue_fraction_when_primary_wrong": 0.6,
+            "neither_correct_fraction": 0.25,
+            "correct_alternatives": 3,
+            "alternative_precision": 0.3333333333333333,
+            "neither_but_partial_improvement": 0
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 3,
+            "alternative_rescue": 3,
+            "neither_correct": 3,
+            "ambiguous": 3
+          },
+          "rescue_bounds": [
+            3,
+            5
+          ],
+          "single_edit_effects": {
+            "improve": 6,
+            "same": 1,
+            "worsen": 7
+          },
+          "best_one_edit_per_clip_oracle_errors": 122,
+          "clips_with_any_improvement": 6,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5"
+          ]
+        },
+        {
+          "gap": 0.1,
+          "side_cap": 4,
+          "branches": 27,
+          "extra_decoder_rows": 46,
+          "regions": 12,
+          "alternatives": 14,
+          "covered_words": 17,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 3,
+            "alternative_rescue": 3,
+            "neither_correct": 2,
+            "primary_correct_fraction": 0.375,
+            "alternative_rescue_fraction_all_regions": 0.375,
+            "rescue_fraction_when_primary_wrong": 0.6,
+            "neither_correct_fraction": 0.25,
+            "correct_alternatives": 3,
+            "alternative_precision": 0.3333333333333333,
+            "neither_but_partial_improvement": 0
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 3,
+            "alternative_rescue": 3,
+            "neither_correct": 3,
+            "ambiguous": 3
+          },
+          "rescue_bounds": [
+            3,
+            5
+          ],
+          "single_edit_effects": {
+            "improve": 6,
+            "same": 1,
+            "worsen": 7
+          },
+          "best_one_edit_per_clip_oracle_errors": 122,
+          "clips_with_any_improvement": 6,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5"
+          ]
+        },
+        {
+          "gap": 0.1,
+          "side_cap": 8,
+          "branches": 27,
+          "extra_decoder_rows": 46,
+          "regions": 12,
+          "alternatives": 14,
+          "covered_words": 17,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 3,
+            "alternative_rescue": 3,
+            "neither_correct": 2,
+            "primary_correct_fraction": 0.375,
+            "alternative_rescue_fraction_all_regions": 0.375,
+            "rescue_fraction_when_primary_wrong": 0.6,
+            "neither_correct_fraction": 0.25,
+            "correct_alternatives": 3,
+            "alternative_precision": 0.3333333333333333,
+            "neither_but_partial_improvement": 0
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 3,
+            "alternative_rescue": 3,
+            "neither_correct": 3,
+            "ambiguous": 3
+          },
+          "rescue_bounds": [
+            3,
+            5
+          ],
+          "single_edit_effects": {
+            "improve": 6,
+            "same": 1,
+            "worsen": 7
+          },
+          "best_one_edit_per_clip_oracle_errors": 122,
+          "clips_with_any_improvement": 6,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5"
+          ]
+        },
+        {
+          "gap": 0.135,
+          "side_cap": 1,
+          "branches": 40,
+          "extra_decoder_rows": 73,
+          "regions": 16,
+          "alternatives": 17,
+          "covered_words": 22,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 4,
+            "alternative_rescue": 5,
+            "neither_correct": 2,
+            "primary_correct_fraction": 0.36363636363636365,
+            "alternative_rescue_fraction_all_regions": 0.45454545454545453,
+            "rescue_fraction_when_primary_wrong": 0.7142857142857143,
+            "neither_correct_fraction": 0.18181818181818182,
+            "correct_alternatives": 5,
+            "alternative_precision": 0.45454545454545453,
+            "neither_but_partial_improvement": 0
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 4,
+            "alternative_rescue": 5,
+            "neither_correct": 4,
+            "ambiguous": 3
+          },
+          "rescue_bounds": [
+            5,
+            7
+          ],
+          "single_edit_effects": {
+            "improve": 9,
+            "same": 0,
+            "worsen": 8
+          },
+          "best_one_edit_per_clip_oracle_errors": 120,
+          "clips_with_any_improvement": 8,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7"
+          ]
+        },
+        {
+          "gap": 0.135,
+          "side_cap": 2,
+          "branches": 44,
+          "extra_decoder_rows": 85,
+          "regions": 16,
+          "alternatives": 20,
+          "covered_words": 25,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 4,
+            "alternative_rescue": 5,
+            "neither_correct": 2,
+            "primary_correct_fraction": 0.36363636363636365,
+            "alternative_rescue_fraction_all_regions": 0.45454545454545453,
+            "rescue_fraction_when_primary_wrong": 0.7142857142857143,
+            "neither_correct_fraction": 0.18181818181818182,
+            "correct_alternatives": 5,
+            "alternative_precision": 0.4166666666666667,
+            "neither_but_partial_improvement": 0
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 4,
+            "alternative_rescue": 5,
+            "neither_correct": 4,
+            "ambiguous": 3
+          },
+          "rescue_bounds": [
+            5,
+            7
+          ],
+          "single_edit_effects": {
+            "improve": 9,
+            "same": 2,
+            "worsen": 9
+          },
+          "best_one_edit_per_clip_oracle_errors": 120,
+          "clips_with_any_improvement": 8,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7"
+          ]
+        },
+        {
+          "gap": 0.135,
+          "side_cap": 3,
+          "branches": 46,
+          "extra_decoder_rows": 89,
+          "regions": 16,
+          "alternatives": 22,
+          "covered_words": 25,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 4,
+            "alternative_rescue": 5,
+            "neither_correct": 2,
+            "primary_correct_fraction": 0.36363636363636365,
+            "alternative_rescue_fraction_all_regions": 0.45454545454545453,
+            "rescue_fraction_when_primary_wrong": 0.7142857142857143,
+            "neither_correct_fraction": 0.18181818181818182,
+            "correct_alternatives": 5,
+            "alternative_precision": 0.4166666666666667,
+            "neither_but_partial_improvement": 0
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 4,
+            "alternative_rescue": 5,
+            "neither_correct": 4,
+            "ambiguous": 3
+          },
+          "rescue_bounds": [
+            5,
+            7
+          ],
+          "single_edit_effects": {
+            "improve": 10,
+            "same": 3,
+            "worsen": 9
+          },
+          "best_one_edit_per_clip_oracle_errors": 120,
+          "clips_with_any_improvement": 8,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7"
+          ]
+        },
+        {
+          "gap": 0.135,
+          "side_cap": 4,
+          "branches": 47,
+          "extra_decoder_rows": 92,
+          "regions": 16,
+          "alternatives": 23,
+          "covered_words": 25,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 4,
+            "alternative_rescue": 5,
+            "neither_correct": 2,
+            "primary_correct_fraction": 0.36363636363636365,
+            "alternative_rescue_fraction_all_regions": 0.45454545454545453,
+            "rescue_fraction_when_primary_wrong": 0.7142857142857143,
+            "neither_correct_fraction": 0.18181818181818182,
+            "correct_alternatives": 5,
+            "alternative_precision": 0.4166666666666667,
+            "neither_but_partial_improvement": 0
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 4,
+            "alternative_rescue": 5,
+            "neither_correct": 4,
+            "ambiguous": 3
+          },
+          "rescue_bounds": [
+            5,
+            7
+          ],
+          "single_edit_effects": {
+            "improve": 10,
+            "same": 4,
+            "worsen": 9
+          },
+          "best_one_edit_per_clip_oracle_errors": 120,
+          "clips_with_any_improvement": 8,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7"
+          ]
+        },
+        {
+          "gap": 0.135,
+          "side_cap": 8,
+          "branches": 48,
+          "extra_decoder_rows": 95,
+          "regions": 16,
+          "alternatives": 24,
+          "covered_words": 25,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 4,
+            "alternative_rescue": 5,
+            "neither_correct": 2,
+            "primary_correct_fraction": 0.36363636363636365,
+            "alternative_rescue_fraction_all_regions": 0.45454545454545453,
+            "rescue_fraction_when_primary_wrong": 0.7142857142857143,
+            "neither_correct_fraction": 0.18181818181818182,
+            "correct_alternatives": 5,
+            "alternative_precision": 0.4166666666666667,
+            "neither_but_partial_improvement": 0
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 4,
+            "alternative_rescue": 5,
+            "neither_correct": 4,
+            "ambiguous": 3
+          },
+          "rescue_bounds": [
+            5,
+            7
+          ],
+          "single_edit_effects": {
+            "improve": 11,
+            "same": 4,
+            "worsen": 9
+          },
+          "best_one_edit_per_clip_oracle_errors": 120,
+          "clips_with_any_improvement": 8,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7"
+          ]
+        },
+        {
+          "gap": 0.2,
+          "side_cap": 1,
+          "branches": 64,
+          "extra_decoder_rows": 113,
+          "regions": 26,
+          "alternatives": 28,
+          "covered_words": 34,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 9,
+            "alternative_rescue": 6,
+            "neither_correct": 2,
+            "primary_correct_fraction": 0.5294117647058824,
+            "alternative_rescue_fraction_all_regions": 0.35294117647058826,
+            "rescue_fraction_when_primary_wrong": 0.75,
+            "neither_correct_fraction": 0.11764705882352941,
+            "correct_alternatives": 6,
+            "alternative_precision": 0.3333333333333333,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 9,
+            "alternative_rescue": 6,
+            "neither_correct": 6,
+            "ambiguous": 5
+          },
+          "rescue_bounds": [
+            6,
+            9
+          ],
+          "single_edit_effects": {
+            "improve": 13,
+            "same": 2,
+            "worsen": 13
+          },
+          "best_one_edit_per_clip_oracle_errors": 115,
+          "clips_with_any_improvement": 12,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7",
+            "ami_IS1009a_A_69:2:3"
+          ]
+        },
+        {
+          "gap": 0.2,
+          "side_cap": 2,
+          "branches": 75,
+          "extra_decoder_rows": 136,
+          "regions": 26,
+          "alternatives": 34,
+          "covered_words": 37,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 9,
+            "alternative_rescue": 6,
+            "neither_correct": 2,
+            "primary_correct_fraction": 0.5294117647058824,
+            "alternative_rescue_fraction_all_regions": 0.35294117647058826,
+            "rescue_fraction_when_primary_wrong": 0.75,
+            "neither_correct_fraction": 0.11764705882352941,
+            "correct_alternatives": 6,
+            "alternative_precision": 0.2857142857142857,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 9,
+            "alternative_rescue": 6,
+            "neither_correct": 6,
+            "ambiguous": 5
+          },
+          "rescue_bounds": [
+            6,
+            9
+          ],
+          "single_edit_effects": {
+            "improve": 13,
+            "same": 5,
+            "worsen": 17
+          },
+          "best_one_edit_per_clip_oracle_errors": 115,
+          "clips_with_any_improvement": 12,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7",
+            "ami_IS1009a_A_69:2:3"
+          ]
+        },
+        {
+          "gap": 0.2,
+          "side_cap": 3,
+          "branches": 81,
+          "extra_decoder_rows": 160,
+          "regions": 27,
+          "alternatives": 38,
+          "covered_words": 38,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 9,
+            "alternative_rescue": 6,
+            "neither_correct": 3,
+            "primary_correct_fraction": 0.5,
+            "alternative_rescue_fraction_all_regions": 0.3333333333333333,
+            "rescue_fraction_when_primary_wrong": 0.6666666666666666,
+            "neither_correct_fraction": 0.16666666666666666,
+            "correct_alternatives": 6,
+            "alternative_precision": 0.2608695652173913,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 9,
+            "alternative_rescue": 6,
+            "neither_correct": 7,
+            "ambiguous": 5
+          },
+          "rescue_bounds": [
+            6,
+            9
+          ],
+          "single_edit_effects": {
+            "improve": 14,
+            "same": 7,
+            "worsen": 18
+          },
+          "best_one_edit_per_clip_oracle_errors": 115,
+          "clips_with_any_improvement": 12,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7",
+            "ami_IS1009a_A_69:2:3"
+          ]
+        },
+        {
+          "gap": 0.2,
+          "side_cap": 4,
+          "branches": 86,
+          "extra_decoder_rows": 181,
+          "regions": 27,
+          "alternatives": 41,
+          "covered_words": 38,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 9,
+            "alternative_rescue": 6,
+            "neither_correct": 3,
+            "primary_correct_fraction": 0.5,
+            "alternative_rescue_fraction_all_regions": 0.3333333333333333,
+            "rescue_fraction_when_primary_wrong": 0.6666666666666666,
+            "neither_correct_fraction": 0.16666666666666666,
+            "correct_alternatives": 6,
+            "alternative_precision": 0.25,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 9,
+            "alternative_rescue": 6,
+            "neither_correct": 7,
+            "ambiguous": 5
+          },
+          "rescue_bounds": [
+            6,
+            9
+          ],
+          "single_edit_effects": {
+            "improve": 15,
+            "same": 9,
+            "worsen": 18
+          },
+          "best_one_edit_per_clip_oracle_errors": 115,
+          "clips_with_any_improvement": 12,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7",
+            "ami_IS1009a_A_69:2:3"
+          ]
+        },
+        {
+          "gap": 0.2,
+          "side_cap": 8,
+          "branches": 100,
+          "extra_decoder_rows": 236,
+          "regions": 28,
+          "alternatives": 51,
+          "covered_words": 39,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 10,
+            "alternative_rescue": 6,
+            "neither_correct": 3,
+            "primary_correct_fraction": 0.5263157894736842,
+            "alternative_rescue_fraction_all_regions": 0.3157894736842105,
+            "rescue_fraction_when_primary_wrong": 0.6666666666666666,
+            "neither_correct_fraction": 0.15789473684210525,
+            "correct_alternatives": 6,
+            "alternative_precision": 0.23076923076923078,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 10,
+            "alternative_rescue": 6,
+            "neither_correct": 7,
+            "ambiguous": 5
+          },
+          "rescue_bounds": [
+            6,
+            9
+          ],
+          "single_edit_effects": {
+            "improve": 17,
+            "same": 15,
+            "worsen": 20
+          },
+          "best_one_edit_per_clip_oracle_errors": 115,
+          "clips_with_any_improvement": 12,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7",
+            "ami_IS1009a_A_69:2:3"
+          ]
+        },
+        {
+          "gap": 0.3,
+          "side_cap": 1,
+          "branches": 97,
+          "extra_decoder_rows": 169,
+          "regions": 35,
+          "alternatives": 39,
+          "covered_words": 48,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 13,
+            "alternative_rescue": 6,
+            "neither_correct": 3,
+            "primary_correct_fraction": 0.5909090909090909,
+            "alternative_rescue_fraction_all_regions": 0.2727272727272727,
+            "rescue_fraction_when_primary_wrong": 0.6666666666666666,
+            "neither_correct_fraction": 0.13636363636363635,
+            "correct_alternatives": 6,
+            "alternative_precision": 0.25,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 13,
+            "alternative_rescue": 6,
+            "neither_correct": 10,
+            "ambiguous": 6
+          },
+          "rescue_bounds": [
+            6,
+            10
+          ],
+          "single_edit_effects": {
+            "improve": 14,
+            "same": 5,
+            "worsen": 20
+          },
+          "best_one_edit_per_clip_oracle_errors": 115,
+          "clips_with_any_improvement": 12,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7",
+            "ami_IS1009a_A_69:2:3"
+          ]
+        },
+        {
+          "gap": 0.3,
+          "side_cap": 2,
+          "branches": 129,
+          "extra_decoder_rows": 233,
+          "regions": 36,
+          "alternatives": 52,
+          "covered_words": 52,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 13,
+            "alternative_rescue": 7,
+            "neither_correct": 3,
+            "primary_correct_fraction": 0.5652173913043478,
+            "alternative_rescue_fraction_all_regions": 0.30434782608695654,
+            "rescue_fraction_when_primary_wrong": 0.7,
+            "neither_correct_fraction": 0.13043478260869565,
+            "correct_alternatives": 7,
+            "alternative_precision": 0.22580645161290322,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 13,
+            "alternative_rescue": 7,
+            "neither_correct": 10,
+            "ambiguous": 6
+          },
+          "rescue_bounds": [
+            7,
+            11
+          ],
+          "single_edit_effects": {
+            "improve": 16,
+            "same": 10,
+            "worsen": 27
+          },
+          "best_one_edit_per_clip_oracle_errors": 115,
+          "clips_with_any_improvement": 12,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004a_C_375:5:6",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7",
+            "ami_IS1009a_A_69:2:3"
+          ]
+        },
+        {
+          "gap": 0.3,
+          "side_cap": 3,
+          "branches": 145,
+          "extra_decoder_rows": 293,
+          "regions": 37,
+          "alternatives": 62,
+          "covered_words": 56,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 13,
+            "alternative_rescue": 7,
+            "neither_correct": 4,
+            "primary_correct_fraction": 0.5416666666666666,
+            "alternative_rescue_fraction_all_regions": 0.2916666666666667,
+            "rescue_fraction_when_primary_wrong": 0.6363636363636364,
+            "neither_correct_fraction": 0.16666666666666666,
+            "correct_alternatives": 7,
+            "alternative_precision": 0.19444444444444445,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 13,
+            "alternative_rescue": 7,
+            "neither_correct": 11,
+            "ambiguous": 6
+          },
+          "rescue_bounds": [
+            7,
+            11
+          ],
+          "single_edit_effects": {
+            "improve": 17,
+            "same": 15,
+            "worsen": 31
+          },
+          "best_one_edit_per_clip_oracle_errors": 115,
+          "clips_with_any_improvement": 12,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004a_C_375:5:6",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7",
+            "ami_IS1009a_A_69:2:3"
+          ]
+        },
+        {
+          "gap": 0.3,
+          "side_cap": 4,
+          "branches": 158,
+          "extra_decoder_rows": 334,
+          "regions": 37,
+          "alternatives": 69,
+          "covered_words": 56,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 13,
+            "alternative_rescue": 7,
+            "neither_correct": 4,
+            "primary_correct_fraction": 0.5416666666666666,
+            "alternative_rescue_fraction_all_regions": 0.2916666666666667,
+            "rescue_fraction_when_primary_wrong": 0.6363636363636364,
+            "neither_correct_fraction": 0.16666666666666666,
+            "correct_alternatives": 7,
+            "alternative_precision": 0.1794871794871795,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 13,
+            "alternative_rescue": 7,
+            "neither_correct": 11,
+            "ambiguous": 6
+          },
+          "rescue_bounds": [
+            7,
+            11
+          ],
+          "single_edit_effects": {
+            "improve": 18,
+            "same": 20,
+            "worsen": 34
+          },
+          "best_one_edit_per_clip_oracle_errors": 115,
+          "clips_with_any_improvement": 12,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004a_C_375:5:6",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_510:6:7",
+            "ami_IS1009a_A_69:2:3"
+          ]
+        },
+        {
+          "gap": 0.3,
+          "side_cap": 8,
+          "branches": 202,
+          "extra_decoder_rows": 460,
+          "regions": 38,
+          "alternatives": 95,
+          "covered_words": 58,
+          "primary_words": 946,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 14,
+            "alternative_rescue": 8,
+            "neither_correct": 3,
+            "primary_correct_fraction": 0.56,
+            "alternative_rescue_fraction_all_regions": 0.32,
+            "rescue_fraction_when_primary_wrong": 0.7272727272727273,
+            "neither_correct_fraction": 0.12,
+            "correct_alternatives": 8,
+            "alternative_precision": 0.16666666666666666,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 14,
+            "alternative_rescue": 8,
+            "neither_correct": 9,
+            "ambiguous": 7
+          },
+          "rescue_bounds": [
+            8,
+            13
+          ],
+          "single_edit_effects": {
+            "improve": 26,
+            "same": 33,
+            "worsen": 41
+          },
+          "best_one_edit_per_clip_oracle_errors": 112,
+          "clips_with_any_improvement": 14,
+          "rescued_regions": [
+            "ami_ES2004a_C_299:0:3",
+            "ami_ES2004a_C_375:5:6",
+            "ami_ES2004c_D_839:11:12",
+            "ami_ES2004c_C_773:3:5",
+            "ami_ES2004c_B_453:0:5",
+            "ami_ES2004d_B_326:0:3",
+            "ami_ES2004d_B_510:6:7",
+            "ami_IS1009a_A_69:2:3"
+          ]
+        }
+      ]
+    },
+    "eval": {
+      "clips": 48,
+      "reference_words": 1000,
+      "baseline_errors": 203,
+      "baseline_wer": 0.203,
+      "truncated": 0,
+      "primary_decoder_rows": 1087,
+      "sweeps": [
+        {
+          "gap": 0.05,
+          "side_cap": 1,
+          "branches": 40,
+          "extra_decoder_rows": 83,
+          "regions": 19,
+          "alternatives": 20,
+          "covered_words": 37,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 5,
+            "alternative_rescue": 1,
+            "neither_correct": 5,
+            "primary_correct_fraction": 0.45454545454545453,
+            "alternative_rescue_fraction_all_regions": 0.09090909090909091,
+            "rescue_fraction_when_primary_wrong": 0.16666666666666666,
+            "neither_correct_fraction": 0.45454545454545453,
+            "correct_alternatives": 1,
+            "alternative_precision": 0.09090909090909091,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 5,
+            "alternative_rescue": 1,
+            "neither_correct": 9,
+            "ambiguous": 4
+          },
+          "rescue_bounds": [
+            1,
+            3
+          ],
+          "single_edit_effects": {
+            "improve": 7,
+            "same": 5,
+            "worsen": 8
+          },
+          "best_one_edit_per_clip_oracle_errors": 192,
+          "clips_with_any_improvement": 6,
+          "rescued_regions": [
+            "ami_ES2014c_C_772:3:5"
+          ]
+        },
+        {
+          "gap": 0.05,
+          "side_cap": 2,
+          "branches": 52,
+          "extra_decoder_rows": 116,
+          "regions": 20,
+          "alternatives": 27,
+          "covered_words": 43,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 5,
+            "alternative_rescue": 1,
+            "neither_correct": 6,
+            "primary_correct_fraction": 0.4166666666666667,
+            "alternative_rescue_fraction_all_regions": 0.08333333333333333,
+            "rescue_fraction_when_primary_wrong": 0.14285714285714285,
+            "neither_correct_fraction": 0.5,
+            "correct_alternatives": 1,
+            "alternative_precision": 0.07142857142857142,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 5,
+            "alternative_rescue": 1,
+            "neither_correct": 10,
+            "ambiguous": 4
+          },
+          "rescue_bounds": [
+            1,
+            3
+          ],
+          "single_edit_effects": {
+            "improve": 9,
+            "same": 6,
+            "worsen": 12
+          },
+          "best_one_edit_per_clip_oracle_errors": 192,
+          "clips_with_any_improvement": 6,
+          "rescued_regions": [
+            "ami_ES2014c_C_772:3:5"
+          ]
+        },
+        {
+          "gap": 0.05,
+          "side_cap": 3,
+          "branches": 57,
+          "extra_decoder_rows": 136,
+          "regions": 20,
+          "alternatives": 30,
+          "covered_words": 45,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 5,
+            "alternative_rescue": 2,
+            "neither_correct": 5,
+            "primary_correct_fraction": 0.4166666666666667,
+            "alternative_rescue_fraction_all_regions": 0.16666666666666666,
+            "rescue_fraction_when_primary_wrong": 0.2857142857142857,
+            "neither_correct_fraction": 0.4166666666666667,
+            "correct_alternatives": 2,
+            "alternative_precision": 0.13333333333333333,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 5,
+            "alternative_rescue": 2,
+            "neither_correct": 9,
+            "ambiguous": 4
+          },
+          "rescue_bounds": [
+            2,
+            4
+          ],
+          "single_edit_effects": {
+            "improve": 12,
+            "same": 6,
+            "worsen": 12
+          },
+          "best_one_edit_per_clip_oracle_errors": 190,
+          "clips_with_any_improvement": 7,
+          "rescued_regions": [
+            "ami_ES2014c_C_772:3:5",
+            "ami_TS3003c_C_565:39:41"
+          ]
+        },
+        {
+          "gap": 0.05,
+          "side_cap": 4,
+          "branches": 59,
+          "extra_decoder_rows": 140,
+          "regions": 20,
+          "alternatives": 31,
+          "covered_words": 45,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 5,
+            "alternative_rescue": 2,
+            "neither_correct": 5,
+            "primary_correct_fraction": 0.4166666666666667,
+            "alternative_rescue_fraction_all_regions": 0.16666666666666666,
+            "rescue_fraction_when_primary_wrong": 0.2857142857142857,
+            "neither_correct_fraction": 0.4166666666666667,
+            "correct_alternatives": 2,
+            "alternative_precision": 0.13333333333333333,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 5,
+            "alternative_rescue": 2,
+            "neither_correct": 9,
+            "ambiguous": 4
+          },
+          "rescue_bounds": [
+            2,
+            4
+          ],
+          "single_edit_effects": {
+            "improve": 13,
+            "same": 6,
+            "worsen": 12
+          },
+          "best_one_edit_per_clip_oracle_errors": 190,
+          "clips_with_any_improvement": 7,
+          "rescued_regions": [
+            "ami_ES2014c_C_772:3:5",
+            "ami_TS3003c_C_565:39:41"
+          ]
+        },
+        {
+          "gap": 0.05,
+          "side_cap": 8,
+          "branches": 67,
+          "extra_decoder_rows": 174,
+          "regions": 20,
+          "alternatives": 36,
+          "covered_words": 46,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 5,
+            "alternative_rescue": 2,
+            "neither_correct": 5,
+            "primary_correct_fraction": 0.4166666666666667,
+            "alternative_rescue_fraction_all_regions": 0.16666666666666666,
+            "rescue_fraction_when_primary_wrong": 0.2857142857142857,
+            "neither_correct_fraction": 0.4166666666666667,
+            "correct_alternatives": 2,
+            "alternative_precision": 0.13333333333333333,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 5,
+            "alternative_rescue": 2,
+            "neither_correct": 9,
+            "ambiguous": 4
+          },
+          "rescue_bounds": [
+            2,
+            4
+          ],
+          "single_edit_effects": {
+            "improve": 14,
+            "same": 10,
+            "worsen": 12
+          },
+          "best_one_edit_per_clip_oracle_errors": 190,
+          "clips_with_any_improvement": 7,
+          "rescued_regions": [
+            "ami_ES2014c_C_772:3:5",
+            "ami_TS3003c_C_565:39:41"
+          ]
+        },
+        {
+          "gap": 0.1,
+          "side_cap": 1,
+          "branches": 67,
+          "extra_decoder_rows": 142,
+          "regions": 27,
+          "alternatives": 32,
+          "covered_words": 56,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 6,
+            "alternative_rescue": 2,
+            "neither_correct": 8,
+            "primary_correct_fraction": 0.375,
+            "alternative_rescue_fraction_all_regions": 0.125,
+            "rescue_fraction_when_primary_wrong": 0.2,
+            "neither_correct_fraction": 0.5,
+            "correct_alternatives": 2,
+            "alternative_precision": 0.11764705882352941,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 6,
+            "alternative_rescue": 2,
+            "neither_correct": 14,
+            "ambiguous": 5
+          },
+          "rescue_bounds": [
+            2,
+            5
+          ],
+          "single_edit_effects": {
+            "improve": 10,
+            "same": 8,
+            "worsen": 14
+          },
+          "best_one_edit_per_clip_oracle_errors": 189,
+          "clips_with_any_improvement": 9,
+          "rescued_regions": [
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014d_A_83:0:4"
+          ]
+        },
+        {
+          "gap": 0.1,
+          "side_cap": 2,
+          "branches": 91,
+          "extra_decoder_rows": 209,
+          "regions": 28,
+          "alternatives": 45,
+          "covered_words": 58,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 6,
+            "alternative_rescue": 2,
+            "neither_correct": 9,
+            "primary_correct_fraction": 0.35294117647058826,
+            "alternative_rescue_fraction_all_regions": 0.11764705882352941,
+            "rescue_fraction_when_primary_wrong": 0.18181818181818182,
+            "neither_correct_fraction": 0.5294117647058824,
+            "correct_alternatives": 2,
+            "alternative_precision": 0.08695652173913043,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 6,
+            "alternative_rescue": 2,
+            "neither_correct": 15,
+            "ambiguous": 5
+          },
+          "rescue_bounds": [
+            2,
+            5
+          ],
+          "single_edit_effects": {
+            "improve": 13,
+            "same": 13,
+            "worsen": 19
+          },
+          "best_one_edit_per_clip_oracle_errors": 189,
+          "clips_with_any_improvement": 9,
+          "rescued_regions": [
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014d_A_83:0:4"
+          ]
+        },
+        {
+          "gap": 0.1,
+          "side_cap": 3,
+          "branches": 102,
+          "extra_decoder_rows": 249,
+          "regions": 28,
+          "alternatives": 54,
+          "covered_words": 64,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 6,
+            "alternative_rescue": 3,
+            "neither_correct": 8,
+            "primary_correct_fraction": 0.35294117647058826,
+            "alternative_rescue_fraction_all_regions": 0.17647058823529413,
+            "rescue_fraction_when_primary_wrong": 0.2727272727272727,
+            "neither_correct_fraction": 0.47058823529411764,
+            "correct_alternatives": 3,
+            "alternative_precision": 0.1111111111111111,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 6,
+            "alternative_rescue": 3,
+            "neither_correct": 14,
+            "ambiguous": 5
+          },
+          "rescue_bounds": [
+            3,
+            6
+          ],
+          "single_edit_effects": {
+            "improve": 16,
+            "same": 16,
+            "worsen": 22
+          },
+          "best_one_edit_per_clip_oracle_errors": 187,
+          "clips_with_any_improvement": 10,
+          "rescued_regions": [
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003c_C_565:39:41"
+          ]
+        },
+        {
+          "gap": 0.1,
+          "side_cap": 4,
+          "branches": 112,
+          "extra_decoder_rows": 279,
+          "regions": 28,
+          "alternatives": 61,
+          "covered_words": 64,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 6,
+            "alternative_rescue": 3,
+            "neither_correct": 8,
+            "primary_correct_fraction": 0.35294117647058826,
+            "alternative_rescue_fraction_all_regions": 0.17647058823529413,
+            "rescue_fraction_when_primary_wrong": 0.2727272727272727,
+            "neither_correct_fraction": 0.47058823529411764,
+            "correct_alternatives": 3,
+            "alternative_precision": 0.1,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 6,
+            "alternative_rescue": 3,
+            "neither_correct": 14,
+            "ambiguous": 5
+          },
+          "rescue_bounds": [
+            3,
+            6
+          ],
+          "single_edit_effects": {
+            "improve": 17,
+            "same": 21,
+            "worsen": 24
+          },
+          "best_one_edit_per_clip_oracle_errors": 187,
+          "clips_with_any_improvement": 10,
+          "rescued_regions": [
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003c_C_565:39:41"
+          ]
+        },
+        {
+          "gap": 0.1,
+          "side_cap": 8,
+          "branches": 143,
+          "extra_decoder_rows": 417,
+          "regions": 28,
+          "alternatives": 87,
+          "covered_words": 67,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 6,
+            "alternative_rescue": 3,
+            "neither_correct": 8,
+            "primary_correct_fraction": 0.35294117647058826,
+            "alternative_rescue_fraction_all_regions": 0.17647058823529413,
+            "rescue_fraction_when_primary_wrong": 0.2727272727272727,
+            "neither_correct_fraction": 0.47058823529411764,
+            "correct_alternatives": 3,
+            "alternative_precision": 0.07894736842105263,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 6,
+            "alternative_rescue": 3,
+            "neither_correct": 14,
+            "ambiguous": 5
+          },
+          "rescue_bounds": [
+            3,
+            6
+          ],
+          "single_edit_effects": {
+            "improve": 25,
+            "same": 32,
+            "worsen": 31
+          },
+          "best_one_edit_per_clip_oracle_errors": 183,
+          "clips_with_any_improvement": 11,
+          "rescued_regions": [
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003c_C_565:39:41"
+          ]
+        },
+        {
+          "gap": 0.135,
+          "side_cap": 1,
+          "branches": 88,
+          "extra_decoder_rows": 188,
+          "regions": 34,
+          "alternatives": 40,
+          "covered_words": 73,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 8,
+            "alternative_rescue": 4,
+            "neither_correct": 7,
+            "primary_correct_fraction": 0.42105263157894735,
+            "alternative_rescue_fraction_all_regions": 0.21052631578947367,
+            "rescue_fraction_when_primary_wrong": 0.36363636363636365,
+            "neither_correct_fraction": 0.3684210526315789,
+            "correct_alternatives": 4,
+            "alternative_precision": 0.19047619047619047,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 8,
+            "alternative_rescue": 4,
+            "neither_correct": 16,
+            "ambiguous": 6
+          },
+          "rescue_bounds": [
+            4,
+            7
+          ],
+          "single_edit_effects": {
+            "improve": 13,
+            "same": 9,
+            "worsen": 18
+          },
+          "best_one_edit_per_clip_oracle_errors": 185,
+          "clips_with_any_improvement": 10,
+          "rescued_regions": [
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4"
+          ]
+        },
+        {
+          "gap": 0.135,
+          "side_cap": 2,
+          "branches": 123,
+          "extra_decoder_rows": 281,
+          "regions": 35,
+          "alternatives": 58,
+          "covered_words": 75,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 8,
+            "alternative_rescue": 4,
+            "neither_correct": 8,
+            "primary_correct_fraction": 0.4,
+            "alternative_rescue_fraction_all_regions": 0.2,
+            "rescue_fraction_when_primary_wrong": 0.3333333333333333,
+            "neither_correct_fraction": 0.4,
+            "correct_alternatives": 4,
+            "alternative_precision": 0.13333333333333333,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 8,
+            "alternative_rescue": 4,
+            "neither_correct": 17,
+            "ambiguous": 6
+          },
+          "rescue_bounds": [
+            4,
+            7
+          ],
+          "single_edit_effects": {
+            "improve": 17,
+            "same": 17,
+            "worsen": 24
+          },
+          "best_one_edit_per_clip_oracle_errors": 185,
+          "clips_with_any_improvement": 10,
+          "rescued_regions": [
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4"
+          ]
+        },
+        {
+          "gap": 0.135,
+          "side_cap": 3,
+          "branches": 143,
+          "extra_decoder_rows": 346,
+          "regions": 35,
+          "alternatives": 71,
+          "covered_words": 81,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 8,
+            "alternative_rescue": 5,
+            "neither_correct": 7,
+            "primary_correct_fraction": 0.4,
+            "alternative_rescue_fraction_all_regions": 0.25,
+            "rescue_fraction_when_primary_wrong": 0.4166666666666667,
+            "neither_correct_fraction": 0.35,
+            "correct_alternatives": 5,
+            "alternative_precision": 0.14285714285714285,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 8,
+            "alternative_rescue": 5,
+            "neither_correct": 16,
+            "ambiguous": 6
+          },
+          "rescue_bounds": [
+            5,
+            8
+          ],
+          "single_edit_effects": {
+            "improve": 20,
+            "same": 23,
+            "worsen": 28
+          },
+          "best_one_edit_per_clip_oracle_errors": 183,
+          "clips_with_any_improvement": 11,
+          "rescued_regions": [
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003c_C_565:39:41"
+          ]
+        },
+        {
+          "gap": 0.135,
+          "side_cap": 4,
+          "branches": 158,
+          "extra_decoder_rows": 392,
+          "regions": 35,
+          "alternatives": 81,
+          "covered_words": 81,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 8,
+            "alternative_rescue": 5,
+            "neither_correct": 7,
+            "primary_correct_fraction": 0.4,
+            "alternative_rescue_fraction_all_regions": 0.25,
+            "rescue_fraction_when_primary_wrong": 0.4166666666666667,
+            "neither_correct_fraction": 0.35,
+            "correct_alternatives": 5,
+            "alternative_precision": 0.125,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 8,
+            "alternative_rescue": 5,
+            "neither_correct": 16,
+            "ambiguous": 6
+          },
+          "rescue_bounds": [
+            5,
+            8
+          ],
+          "single_edit_effects": {
+            "improve": 21,
+            "same": 28,
+            "worsen": 33
+          },
+          "best_one_edit_per_clip_oracle_errors": 183,
+          "clips_with_any_improvement": 11,
+          "rescued_regions": [
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003c_C_565:39:41"
+          ]
+        },
+        {
+          "gap": 0.135,
+          "side_cap": 8,
+          "branches": 200,
+          "extra_decoder_rows": 560,
+          "regions": 35,
+          "alternatives": 116,
+          "covered_words": 87,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 8,
+            "alternative_rescue": 5,
+            "neither_correct": 7,
+            "primary_correct_fraction": 0.4,
+            "alternative_rescue_fraction_all_regions": 0.25,
+            "rescue_fraction_when_primary_wrong": 0.4166666666666667,
+            "neither_correct_fraction": 0.35,
+            "correct_alternatives": 5,
+            "alternative_precision": 0.09433962264150944,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 8,
+            "alternative_rescue": 5,
+            "neither_correct": 16,
+            "ambiguous": 6
+          },
+          "rescue_bounds": [
+            5,
+            8
+          ],
+          "single_edit_effects": {
+            "improve": 31,
+            "same": 42,
+            "worsen": 45
+          },
+          "best_one_edit_per_clip_oracle_errors": 176,
+          "clips_with_any_improvement": 13,
+          "rescued_regions": [
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003c_C_565:39:41"
+          ]
+        },
+        {
+          "gap": 0.2,
+          "side_cap": 1,
+          "branches": 116,
+          "extra_decoder_rows": 231,
+          "regions": 41,
+          "alternatives": 50,
+          "covered_words": 81,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 10,
+            "alternative_rescue": 5,
+            "neither_correct": 7,
+            "primary_correct_fraction": 0.45454545454545453,
+            "alternative_rescue_fraction_all_regions": 0.22727272727272727,
+            "rescue_fraction_when_primary_wrong": 0.4166666666666667,
+            "neither_correct_fraction": 0.3181818181818182,
+            "correct_alternatives": 5,
+            "alternative_precision": 0.19230769230769232,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 10,
+            "alternative_rescue": 5,
+            "neither_correct": 17,
+            "ambiguous": 9
+          },
+          "rescue_bounds": [
+            5,
+            9
+          ],
+          "single_edit_effects": {
+            "improve": 15,
+            "same": 10,
+            "worsen": 25
+          },
+          "best_one_edit_per_clip_oracle_errors": 183,
+          "clips_with_any_improvement": 12,
+          "rescued_regions": [
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003a_C_411:6:7"
+          ]
+        },
+        {
+          "gap": 0.2,
+          "side_cap": 2,
+          "branches": 171,
+          "extra_decoder_rows": 366,
+          "regions": 44,
+          "alternatives": 82,
+          "covered_words": 94,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 12,
+            "alternative_rescue": 5,
+            "neither_correct": 8,
+            "primary_correct_fraction": 0.48,
+            "alternative_rescue_fraction_all_regions": 0.2,
+            "rescue_fraction_when_primary_wrong": 0.38461538461538464,
+            "neither_correct_fraction": 0.32,
+            "correct_alternatives": 5,
+            "alternative_precision": 0.11627906976744186,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 12,
+            "alternative_rescue": 5,
+            "neither_correct": 17,
+            "ambiguous": 10
+          },
+          "rescue_bounds": [
+            5,
+            11
+          ],
+          "single_edit_effects": {
+            "improve": 22,
+            "same": 22,
+            "worsen": 39
+          },
+          "best_one_edit_per_clip_oracle_errors": 183,
+          "clips_with_any_improvement": 12,
+          "rescued_regions": [
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003a_C_411:6:7"
+          ]
+        },
+        {
+          "gap": 0.2,
+          "side_cap": 3,
+          "branches": 208,
+          "extra_decoder_rows": 469,
+          "regions": 44,
+          "alternatives": 104,
+          "covered_words": 100,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 12,
+            "alternative_rescue": 6,
+            "neither_correct": 7,
+            "primary_correct_fraction": 0.48,
+            "alternative_rescue_fraction_all_regions": 0.24,
+            "rescue_fraction_when_primary_wrong": 0.46153846153846156,
+            "neither_correct_fraction": 0.28,
+            "correct_alternatives": 6,
+            "alternative_precision": 0.11320754716981132,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 12,
+            "alternative_rescue": 6,
+            "neither_correct": 16,
+            "ambiguous": 10
+          },
+          "rescue_bounds": [
+            6,
+            12
+          ],
+          "single_edit_effects": {
+            "improve": 28,
+            "same": 32,
+            "worsen": 47
+          },
+          "best_one_edit_per_clip_oracle_errors": 181,
+          "clips_with_any_improvement": 13,
+          "rescued_regions": [
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003a_C_411:6:7",
+            "ami_TS3003c_C_565:39:41"
+          ]
+        },
+        {
+          "gap": 0.2,
+          "side_cap": 4,
+          "branches": 241,
+          "extra_decoder_rows": 573,
+          "regions": 44,
+          "alternatives": 125,
+          "covered_words": 102,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 12,
+            "alternative_rescue": 7,
+            "neither_correct": 6,
+            "primary_correct_fraction": 0.48,
+            "alternative_rescue_fraction_all_regions": 0.28,
+            "rescue_fraction_when_primary_wrong": 0.5384615384615384,
+            "neither_correct_fraction": 0.24,
+            "correct_alternatives": 7,
+            "alternative_precision": 0.109375,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 12,
+            "alternative_rescue": 7,
+            "neither_correct": 15,
+            "ambiguous": 10
+          },
+          "rescue_bounds": [
+            7,
+            13
+          ],
+          "single_edit_effects": {
+            "improve": 31,
+            "same": 43,
+            "worsen": 55
+          },
+          "best_one_edit_per_clip_oracle_errors": 180,
+          "clips_with_any_improvement": 14,
+          "rescued_regions": [
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003a_C_411:6:7",
+            "ami_TS3003a_A_37:5:6",
+            "ami_TS3003c_C_565:39:41"
+          ]
+        },
+        {
+          "gap": 0.2,
+          "side_cap": 8,
+          "branches": 345,
+          "extra_decoder_rows": 880,
+          "regions": 44,
+          "alternatives": 192,
+          "covered_words": 109,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 12,
+            "alternative_rescue": 7,
+            "neither_correct": 6,
+            "primary_correct_fraction": 0.48,
+            "alternative_rescue_fraction_all_regions": 0.28,
+            "rescue_fraction_when_primary_wrong": 0.5384615384615384,
+            "neither_correct_fraction": 0.24,
+            "correct_alternatives": 7,
+            "alternative_precision": 0.07692307692307693,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 12,
+            "alternative_rescue": 7,
+            "neither_correct": 15,
+            "ambiguous": 10
+          },
+          "rescue_bounds": [
+            7,
+            13
+          ],
+          "single_edit_effects": {
+            "improve": 43,
+            "same": 80,
+            "worsen": 77
+          },
+          "best_one_edit_per_clip_oracle_errors": 173,
+          "clips_with_any_improvement": 16,
+          "rescued_regions": [
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003a_C_411:6:7",
+            "ami_TS3003a_A_37:5:6",
+            "ami_TS3003c_C_565:39:41"
+          ]
+        },
+        {
+          "gap": 0.3,
+          "side_cap": 1,
+          "branches": 158,
+          "extra_decoder_rows": 312,
+          "regions": 55,
+          "alternatives": 65,
+          "covered_words": 99,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 12,
+            "alternative_rescue": 8,
+            "neither_correct": 10,
+            "primary_correct_fraction": 0.4,
+            "alternative_rescue_fraction_all_regions": 0.26666666666666666,
+            "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+            "neither_correct_fraction": 0.3333333333333333,
+            "correct_alternatives": 8,
+            "alternative_precision": 0.23529411764705882,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 12,
+            "alternative_rescue": 8,
+            "neither_correct": 21,
+            "ambiguous": 14
+          },
+          "rescue_bounds": [
+            8,
+            16
+          ],
+          "single_edit_effects": {
+            "improve": 21,
+            "same": 17,
+            "worsen": 27
+          },
+          "best_one_edit_per_clip_oracle_errors": 178,
+          "clips_with_any_improvement": 16,
+          "rescued_regions": [
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014b_A_128:2:4",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003a_C_411:6:7",
+            "ami_TS3003c_D_663:9:10",
+            "ami_TS3003d_A_301:14:15"
+          ]
+        },
+        {
+          "gap": 0.3,
+          "side_cap": 2,
+          "branches": 240,
+          "extra_decoder_rows": 518,
+          "regions": 58,
+          "alternatives": 105,
+          "covered_words": 120,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 14,
+            "alternative_rescue": 8,
+            "neither_correct": 10,
+            "primary_correct_fraction": 0.4375,
+            "alternative_rescue_fraction_all_regions": 0.25,
+            "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+            "neither_correct_fraction": 0.3125,
+            "correct_alternatives": 8,
+            "alternative_precision": 0.14035087719298245,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 14,
+            "alternative_rescue": 8,
+            "neither_correct": 20,
+            "ambiguous": 16
+          },
+          "rescue_bounds": [
+            8,
+            19
+          ],
+          "single_edit_effects": {
+            "improve": 30,
+            "same": 30,
+            "worsen": 46
+          },
+          "best_one_edit_per_clip_oracle_errors": 177,
+          "clips_with_any_improvement": 16,
+          "rescued_regions": [
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014b_A_128:2:4",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003a_C_411:6:7",
+            "ami_TS3003c_D_663:9:10",
+            "ami_TS3003d_A_301:14:15"
+          ]
+        },
+        {
+          "gap": 0.3,
+          "side_cap": 3,
+          "branches": 299,
+          "extra_decoder_rows": 664,
+          "regions": 58,
+          "alternatives": 134,
+          "covered_words": 126,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 14,
+            "alternative_rescue": 9,
+            "neither_correct": 9,
+            "primary_correct_fraction": 0.4375,
+            "alternative_rescue_fraction_all_regions": 0.28125,
+            "rescue_fraction_when_primary_wrong": 0.5,
+            "neither_correct_fraction": 0.28125,
+            "correct_alternatives": 9,
+            "alternative_precision": 0.1323529411764706,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 14,
+            "alternative_rescue": 9,
+            "neither_correct": 19,
+            "ambiguous": 16
+          },
+          "rescue_bounds": [
+            9,
+            20
+          ],
+          "single_edit_effects": {
+            "improve": 38,
+            "same": 43,
+            "worsen": 56
+          },
+          "best_one_edit_per_clip_oracle_errors": 177,
+          "clips_with_any_improvement": 16,
+          "rescued_regions": [
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014b_A_128:2:4",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003a_C_411:6:7",
+            "ami_TS3003c_C_565:39:41",
+            "ami_TS3003c_D_663:9:10",
+            "ami_TS3003d_A_301:14:15"
+          ]
+        },
+        {
+          "gap": 0.3,
+          "side_cap": 4,
+          "branches": 351,
+          "extra_decoder_rows": 805,
+          "regions": 58,
+          "alternatives": 165,
+          "covered_words": 128,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 14,
+            "alternative_rescue": 10,
+            "neither_correct": 8,
+            "primary_correct_fraction": 0.4375,
+            "alternative_rescue_fraction_all_regions": 0.3125,
+            "rescue_fraction_when_primary_wrong": 0.5555555555555556,
+            "neither_correct_fraction": 0.25,
+            "correct_alternatives": 10,
+            "alternative_precision": 0.11904761904761904,
+            "neither_but_partial_improvement": 1
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 14,
+            "alternative_rescue": 10,
+            "neither_correct": 18,
+            "ambiguous": 16
+          },
+          "rescue_bounds": [
+            10,
+            22
+          ],
+          "single_edit_effects": {
+            "improve": 43,
+            "same": 57,
+            "worsen": 70
+          },
+          "best_one_edit_per_clip_oracle_errors": 175,
+          "clips_with_any_improvement": 18,
+          "rescued_regions": [
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014b_A_128:2:4",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003a_C_411:6:7",
+            "ami_TS3003a_A_37:5:6",
+            "ami_TS3003c_C_565:39:41",
+            "ami_TS3003c_D_663:9:10",
+            "ami_TS3003d_A_301:14:15"
+          ]
+        },
+        {
+          "gap": 0.3,
+          "side_cap": 8,
+          "branches": 529,
+          "extra_decoder_rows": 1290,
+          "regions": 59,
+          "alternatives": 273,
+          "covered_words": 141,
+          "primary_words": 873,
+          "ground_truth": null,
+          "ground_truth_unambiguous_only": {
+            "primary_correct": 14,
+            "alternative_rescue": 10,
+            "neither_correct": 9,
+            "primary_correct_fraction": 0.42424242424242425,
+            "alternative_rescue_fraction_all_regions": 0.30303030303030304,
+            "rescue_fraction_when_primary_wrong": 0.5263157894736842,
+            "neither_correct_fraction": 0.2727272727272727,
+            "correct_alternatives": 10,
+            "alternative_precision": 0.07407407407407407,
+            "neither_but_partial_improvement": 2
+          },
+          "alignment_robust_counts": {
+            "primary_correct": 14,
+            "alternative_rescue": 10,
+            "neither_correct": 19,
+            "ambiguous": 16
+          },
+          "rescue_bounds": [
+            10,
+            22
+          ],
+          "single_edit_effects": {
+            "improve": 62,
+            "same": 108,
+            "worsen": 120
+          },
+          "best_one_edit_per_clip_oracle_errors": 168,
+          "clips_with_any_improvement": 20,
+          "rescued_regions": [
+            "ami_ES2014a_A_12:9:13",
+            "ami_ES2014b_A_128:2:4",
+            "ami_ES2014c_C_772:3:5",
+            "ami_ES2014c_C_772:23:28",
+            "ami_ES2014d_A_83:0:4",
+            "ami_TS3003a_C_411:6:7",
+            "ami_TS3003a_A_37:5:6",
+            "ami_TS3003c_C_565:39:41",
+            "ami_TS3003c_D_663:9:10",
+            "ami_TS3003d_A_301:14:15"
+          ]
+        }
+      ]
+    }
+  }
+}

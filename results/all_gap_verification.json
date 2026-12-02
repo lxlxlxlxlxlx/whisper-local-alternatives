@@ -1,0 +1,50 @@
+{
+  "clips": 120,
+  "seed_count_matches_full_probability_profile_every_gap": true,
+  "displayed_candidates_with_verified_side_provenance": 55,
+  "primary_verified": true,
+  "independent_gap_reruns": [
+    {
+      "id": "libri_other_4852-28319-0011",
+      "gap": 0.05,
+      "branches": 2,
+      "alternatives": 0,
+      "exact_subset_match": true
+    },
+    {
+      "id": "libri_other_4852-28319-0011",
+      "gap": 0.1,
+      "branches": 5,
+      "alternatives": 2,
+      "exact_subset_match": true
+    },
+    {
+      "id": "libri_other_4852-28319-0011",
+      "gap": 0.125,
+      "branches": 16,
+      "alternatives": 11,
+      "exact_subset_match": true
+    },
+    {
+      "id": "lesson_1_029",
+      "gap": 0.05,
+      "branches": 2,
+      "alternatives": 2,
+      "exact_subset_match": true
+    },
+    {
+      "id": "lesson_1_029",
+      "gap": 0.1,
+      "branches": 5,
+      "alternatives": 2,
+      "exact_subset_match": true
+    },
+    {
+      "id": "lesson_1_029",
+      "gap": 0.125,
+      "branches": 5,
+      "alternatives": 2,
+      "exact_subset_match": true
+    }
+  ]
+}

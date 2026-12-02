@@ -1,0 +1,101 @@
+{
+  "clips": 91,
+  "verified_alternative_provenance": 390,
+  "speaker_ids_by_split": {
+    "dev": [
+      "FEE013",
+      "FEE016",
+      "FIE088",
+      "FIO084",
+      "FIO087",
+      "FIO089",
+      "MEE014"
+    ],
+    "eval": [
+      "FEE055",
+      "MEE053",
+      "MEE054",
+      "MEE056",
+      "MTD0010ID",
+      "MTD009PM",
+      "MTD011UID",
+      "MTD012ME"
+    ]
+  },
+  "speaker_overlap": [],
+  "independent_checks": [
+    {
+      "id": "ami_ES2014c_C_598",
+      "gap": 0.135,
+      "cap": 2,
+      "exact_subset_match": true
+    },
+    {
+      "id": "ami_ES2014c_C_598",
+      "gap": 0.135,
+      "cap": 4,
+      "exact_subset_match": true
+    },
+    {
+      "id": "ami_ES2014c_C_598",
+      "gap": 0.3,
+      "cap": 2,
+      "exact_subset_match": true
+    },
+    {
+      "id": "ami_ES2014c_C_598",
+      "gap": 0.3,
+      "cap": 4,
+      "exact_subset_match": true
+    },
+    {
+      "id": "ami_TS3003a_A_37",
+      "gap": 0.135,
+      "cap": 2,
+      "exact_subset_match": true
+    },
+    {
+      "id": "ami_TS3003a_A_37",
+      "gap": 0.135,
+      "cap": 4,
+      "exact_subset_match": true
+    },
+    {
+      "id": "ami_TS3003a_A_37",
+      "gap": 0.3,
+      "cap": 2,
+      "exact_subset_match": true
+    },
+    {
+      "id": "ami_TS3003a_A_37",
+      "gap": 0.3,
+      "cap": 4,
+      "exact_subset_match": true
+    },
+    {
+      "id": "ami_TS3003c_C_565",
+      "gap": 0.135,
+      "cap": 2,
+      "exact_subset_match": true
+    },
+    {
+      "id": "ami_TS3003c_C_565",
+      "gap": 0.135,
+      "cap": 4,
+      "exact_subset_match": true
+    },
+    {
+      "id": "ami_TS3003c_C_565",
+      "gap": 0.3,
+      "cap": 2,
+      "exact_subset_match": true
+    },
+    {
+      "id": "ami_TS3003c_C_565",
+      "gap": 0.3,
+      "cap": 4,
+      "exact_subset_match": true
+    }
+  ],
+  "primary_all_match_official_greedy": true
+}

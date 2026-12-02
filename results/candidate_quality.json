@@ -1,0 +1,1131 @@
+{
+  "input": "results/branch_alternatives_v2.jsonl",
+  "input_sha256": "4cbf9db39a32561bfe333e046fe15cccdfa5fb9d8d1b368596aa4bbbf9edcad2",
+  "audit_input": "results/gap_candidate_reference_audit.json",
+  "definitions": {
+    "unit": "One displayed alternative occurrence, potentially multiple tokens or words.",
+    "wer_effect": "Apply exactly one alternative; compare stored whole-clip edit count with greedy baseline. Other alternatives are not applied.",
+    "strict_phrase_error": "Fraction of displayed phrases not fully matching the annotated normalized local reference span. Includes partial corrections; not token error rate or word error rate.",
+    "strict_partial": "Local edit distance decreases but remains nonzero.",
+    "original_region": "Includes annotated adjacent deletions when the alternative attempts to restore them; not a label of the original word in isolation."
+  },
+  "limitations": [
+    "Assistant comparison with reference text only; no listening or independent human annotation.",
+    "Compare the whole displayed alternative against an explicitly annotated local reference span after the existing EnglishTextNormalizer. Include adjacent reference deletions when the alternative attempts to restore them. Errors outside that span do not enter strict phrase correctness. Spans are exploratory annotations, not unique forced alignments.",
+    "Small, previously inspected exploratory sample. Candidates share speakers and clips; not independent trials.",
+    "EnglishTextNormalizer is the existing study normalizer. OK/Okay and All right/Alright remain distinct here.",
+    "WER effects use stored single_edit_errors. This analysis does not rerun decoding or change primary output.",
+    "The sum of independent error deltas is not the WER of applying all alternatives together."
+  ],
+  "wer_effects": {
+    "all": {
+      "clips": 120,
+      "reference_words": 3394,
+      "methods": {
+        "no_branch": {
+          "candidates": 0,
+          "counts": {
+            "improve": 0,
+            "same": 0,
+            "worsen": 0
+          },
+          "fractions": {
+            "improve": null,
+            "same": null,
+            "worsen": null
+          },
+          "sum_independent_edit_error_deltas": 0
+        },
+        "probability": {
+          "candidates": 45,
+          "counts": {
+            "improve": 15,
+            "same": 10,
+            "worsen": 20
+          },
+          "fractions": {
+            "improve": 0.3333333333333333,
+            "same": 0.2222222222222222,
+            "worsen": 0.4444444444444444
+          },
+          "sum_independent_edit_error_deltas": 5
+        },
+        "gap_020": {
+          "candidates": 26,
+          "counts": {
+            "improve": 9,
+            "same": 7,
+            "worsen": 10
+          },
+          "fractions": {
+            "improve": 0.34615384615384615,
+            "same": 0.2692307692307692,
+            "worsen": 0.38461538461538464
+          },
+          "sum_independent_edit_error_deltas": -2
+        },
+        "ratio_080": {
+          "candidates": 15,
+          "counts": {
+            "improve": 6,
+            "same": 3,
+            "worsen": 6
+          },
+          "fractions": {
+            "improve": 0.4,
+            "same": 0.2,
+            "worsen": 0.4
+          },
+          "sum_independent_edit_error_deltas": -2
+        },
+        "gap_rate_matched": {
+          "candidates": 43,
+          "counts": {
+            "improve": 14,
+            "same": 9,
+            "worsen": 20
+          },
+          "fractions": {
+            "improve": 0.32558139534883723,
+            "same": 0.20930232558139536,
+            "worsen": 0.46511627906976744
+          },
+          "sum_independent_edit_error_deltas": 6
+        },
+        "gap_020_boundary": {
+          "candidates": 26,
+          "counts": {
+            "improve": 9,
+            "same": 7,
+            "worsen": 10
+          },
+          "fractions": {
+            "improve": 0.34615384615384615,
+            "same": 0.2692307692307692,
+            "worsen": 0.38461538461538464
+          },
+          "sum_independent_edit_error_deltas": -2
+        }
+      }
+    },
+    "dev": {
+      "clips": 36,
+      "reference_words": 1118,
+      "methods": {
+        "no_branch": {
+          "candidates": 0,
+          "counts": {
+            "improve": 0,
+            "same": 0,
+            "worsen": 0
+          },
+          "fractions": {
+            "improve": null,
+            "same": null,
+            "worsen": null
+          },
+          "sum_independent_edit_error_deltas": 0
+        },
+        "probability": {
+          "candidates": 18,
+          "counts": {
+            "improve": 6,
+            "same": 4,
+            "worsen": 8
+          },
+          "fractions": {
+            "improve": 0.3333333333333333,
+            "same": 0.2222222222222222,
+            "worsen": 0.4444444444444444
+          },
+          "sum_independent_edit_error_deltas": 1
+        },
+        "gap_020": {
+          "candidates": 12,
+          "counts": {
+            "improve": 5,
+            "same": 3,
+            "worsen": 4
+          },
+          "fractions": {
+            "improve": 0.4166666666666667,
+            "same": 0.25,
+            "worsen": 0.3333333333333333
+          },
+          "sum_independent_edit_error_deltas": -2
+        },
+        "ratio_080": {
+          "candidates": 8,
+          "counts": {
+            "improve": 4,
+            "same": 2,
+            "worsen": 2
+          },
+          "fractions": {
+            "improve": 0.5,
+            "same": 0.25,
+            "worsen": 0.25
+          },
+          "sum_independent_edit_error_deltas": -3
+        },
+        "gap_rate_matched": {
+          "candidates": 18,
+          "counts": {
+            "improve": 6,
+            "same": 4,
+            "worsen": 8
+          },
+          "fractions": {
+            "improve": 0.3333333333333333,
+            "same": 0.2222222222222222,
+            "worsen": 0.4444444444444444
+          },
+          "sum_independent_edit_error_deltas": 2
+        },
+        "gap_020_boundary": {
+          "candidates": 12,
+          "counts": {
+            "improve": 5,
+            "same": 3,
+            "worsen": 4
+          },
+          "fractions": {
+            "improve": 0.4166666666666667,
+            "same": 0.25,
+            "worsen": 0.3333333333333333
+          },
+          "sum_independent_edit_error_deltas": -2
+        }
+      }
+    },
+    "eval": {
+      "clips": 84,
+      "reference_words": 2276,
+      "methods": {
+        "no_branch": {
+          "candidates": 0,
+          "counts": {
+            "improve": 0,
+            "same": 0,
+            "worsen": 0
+          },
+          "fractions": {
+            "improve": null,
+            "same": null,
+            "worsen": null
+          },
+          "sum_independent_edit_error_deltas": 0
+        },
+        "probability": {
+          "candidates": 27,
+          "counts": {
+            "improve": 9,
+            "same": 6,
+            "worsen": 12
+          },
+          "fractions": {
+            "improve": 0.3333333333333333,
+            "same": 0.2222222222222222,
+            "worsen": 0.4444444444444444
+          },
+          "sum_independent_edit_error_deltas": 4
+        },
+        "gap_020": {
+          "candidates": 14,
+          "counts": {
+            "improve": 4,
+            "same": 4,
+            "worsen": 6
+          },
+          "fractions": {
+            "improve": 0.2857142857142857,
+            "same": 0.2857142857142857,
+            "worsen": 0.42857142857142855
+          },
+          "sum_independent_edit_error_deltas": 0
+        },
+        "ratio_080": {
+          "candidates": 7,
+          "counts": {
+            "improve": 2,
+            "same": 1,
+            "worsen": 4
+          },
+          "fractions": {
+            "improve": 0.2857142857142857,
+            "same": 0.14285714285714285,
+            "worsen": 0.5714285714285714
+          },
+          "sum_independent_edit_error_deltas": 1
+        },
+        "gap_rate_matched": {
+          "candidates": 25,
+          "counts": {
+            "improve": 8,
+            "same": 5,
+            "worsen": 12
+          },
+          "fractions": {
+            "improve": 0.32,
+            "same": 0.2,
+            "worsen": 0.48
+          },
+          "sum_independent_edit_error_deltas": 4
+        },
+        "gap_020_boundary": {
+          "candidates": 14,
+          "counts": {
+            "improve": 4,
+            "same": 4,
+            "worsen": 6
+          },
+          "fractions": {
+            "improve": 0.2857142857142857,
+            "same": 0.2857142857142857,
+            "worsen": 0.42857142857142855
+          },
+          "sum_independent_edit_error_deltas": 0
+        }
+      }
+    },
+    "libri_clean": {
+      "clips": 24,
+      "reference_words": 606,
+      "methods": {
+        "no_branch": {
+          "candidates": 0,
+          "counts": {
+            "improve": 0,
+            "same": 0,
+            "worsen": 0
+          },
+          "fractions": {
+            "improve": null,
+            "same": null,
+            "worsen": null
+          },
+          "sum_independent_edit_error_deltas": 0
+        },
+        "probability": {
+          "candidates": 3,
+          "counts": {
+            "improve": 1,
+            "same": 1,
+            "worsen": 1
+          },
+          "fractions": {
+            "improve": 0.3333333333333333,
+            "same": 0.3333333333333333,
+            "worsen": 0.3333333333333333
+          },
+          "sum_independent_edit_error_deltas": 0
+        },
+        "gap_020": {
+          "candidates": 3,
+          "counts": {
+            "improve": 1,
+            "same": 1,
+            "worsen": 1
+          },
+          "fractions": {
+            "improve": 0.3333333333333333,
+            "same": 0.3333333333333333,
+            "worsen": 0.3333333333333333
+          },
+          "sum_independent_edit_error_deltas": 0
+        },
+        "ratio_080": {
+          "candidates": 2,
+          "counts": {
+            "improve": 1,
+            "same": 0,
+            "worsen": 1
+          },
+          "fractions": {
+            "improve": 0.5,
+            "same": 0.0,
+            "worsen": 0.5
+          },
+          "sum_independent_edit_error_deltas": 0
+        },
+        "gap_rate_matched": {
+          "candidates": 3,
+          "counts": {
+            "improve": 1,
+            "same": 1,
+            "worsen": 1
+          },
+          "fractions": {
+            "improve": 0.3333333333333333,
+            "same": 0.3333333333333333,
+            "worsen": 0.3333333333333333
+          },
+          "sum_independent_edit_error_deltas": 0
+        },
+        "gap_020_boundary": {
+          "candidates": 3,
+          "counts": {
+            "improve": 1,
+            "same": 1,
+            "worsen": 1
+          },
+          "fractions": {
+            "improve": 0.3333333333333333,
+            "same": 0.3333333333333333,
+            "worsen": 0.3333333333333333
+          },
+          "sum_independent_edit_error_deltas": 0
+        }
+      }
+    },
+    "libri_other": {
+      "clips": 24,
+      "reference_words": 561,
+      "methods": {
+        "no_branch": {
+          "candidates": 0,
+          "counts": {
+            "improve": 0,
+            "same": 0,
+            "worsen": 0
+          },
+          "fractions": {
+            "improve": null,
+            "same": null,
+            "worsen": null
+          },
+          "sum_independent_edit_error_deltas": 0
+        },
+        "probability": {
+          "candidates": 5,
+          "counts": {
+            "improve": 1,
+            "same": 0,
+            "worsen": 4
+          },
+          "fractions": {
+            "improve": 0.2,
+            "same": 0.0,
+            "worsen": 0.8
+          },
+          "sum_independent_edit_error_deltas": 3
+        },
+        "gap_020": {
+          "candidates": 3,
+          "counts": {
+            "improve": 1,
+            "same": 1,
+            "worsen": 1
+          },
+          "fractions": {
+            "improve": 0.3333333333333333,
+            "same": 0.3333333333333333,
+            "worsen": 0.3333333333333333
+          },
+          "sum_independent_edit_error_deltas": 0
+        },
+        "ratio_080": {
+          "candidates": 2,
+          "counts": {
+            "improve": 1,
+            "same": 0,
+            "worsen": 1
+          },
+          "fractions": {
+            "improve": 0.5,
+            "same": 0.0,
+            "worsen": 0.5
+          },
+          "sum_independent_edit_error_deltas": 0
+        },
+        "gap_rate_matched": {
+          "candidates": 6,
+          "counts": {
+            "improve": 1,
+            "same": 0,
+            "worsen": 5
+          },
+          "fractions": {
+            "improve": 0.16666666666666666,
+            "same": 0.0,
+            "worsen": 0.8333333333333334
+          },
+          "sum_independent_edit_error_deltas": 4
+        },
+        "gap_020_boundary": {
+          "candidates": 3,
+          "counts": {
+            "improve": 1,
+            "same": 1,
+            "worsen": 1
+          },
+          "fractions": {
+            "improve": 0.3333333333333333,
+            "same": 0.3333333333333333,
+            "worsen": 0.3333333333333333
+          },
+          "sum_independent_edit_error_deltas": 0
+        }
+      }
+    },
+    "medical_lessons": {
+      "clips": 24,
+      "reference_words": 1196,
+      "methods": {
+        "no_branch": {
+          "candidates": 0,
+          "counts": {
+            "improve": 0,
+            "same": 0,
+            "worsen": 0
+          },
+          "fractions": {
+            "improve": null,
+            "same": null,
+            "worsen": null
+          },
+          "sum_independent_edit_error_deltas": 0
+        },
+        "probability": {
+          "candidates": 14,
+          "counts": {
+            "improve": 1,
+            "same": 4,
+            "worsen": 9
+          },
+          "fractions": {
+            "improve": 0.07142857142857142,
+            "same": 0.2857142857142857,
+            "worsen": 0.6428571428571429
+          },
+          "sum_independent_edit_error_deltas": 7
+        },
+        "gap_020": {
+          "candidates": 8,
+          "counts": {
+            "improve": 1,
+            "same": 2,
+            "worsen": 5
+          },
+          "fractions": {
+            "improve": 0.125,
+            "same": 0.25,
+            "worsen": 0.625
+          },
+          "sum_independent_edit_error_deltas": 3
+        },
+        "ratio_080": {
+          "candidates": 4,
+          "counts": {
+            "improve": 0,
+            "same": 2,
+            "worsen": 2
+          },
+          "fractions": {
+            "improve": 0.0,
+            "same": 0.5,
+            "worsen": 0.5
+          },
+          "sum_independent_edit_error_deltas": 2
+        },
+        "gap_rate_matched": {
+          "candidates": 12,
+          "counts": {
+            "improve": 1,
+            "same": 3,
+            "worsen": 8
+          },
+          "fractions": {
+            "improve": 0.08333333333333333,
+            "same": 0.25,
+            "worsen": 0.6666666666666666
+          },
+          "sum_independent_edit_error_deltas": 6
+        },
+        "gap_020_boundary": {
+          "candidates": 8,
+          "counts": {
+            "improve": 1,
+            "same": 2,
+            "worsen": 5
+          },
+          "fractions": {
+            "improve": 0.125,
+            "same": 0.25,
+            "worsen": 0.625
+          },
+          "sum_independent_edit_error_deltas": 3
+        }
+      }
+    },
+    "primock": {
+      "clips": 48,
+      "reference_words": 1031,
+      "methods": {
+        "no_branch": {
+          "candidates": 0,
+          "counts": {
+            "improve": 0,
+            "same": 0,
+            "worsen": 0
+          },
+          "fractions": {
+            "improve": null,
+            "same": null,
+            "worsen": null
+          },
+          "sum_independent_edit_error_deltas": 0
+        },
+        "probability": {
+          "candidates": 23,
+          "counts": {
+            "improve": 12,
+            "same": 5,
+            "worsen": 6
+          },
+          "fractions": {
+            "improve": 0.5217391304347826,
+            "same": 0.21739130434782608,
+            "worsen": 0.2608695652173913
+          },
+          "sum_independent_edit_error_deltas": -5
+        },
+        "gap_020": {
+          "candidates": 12,
+          "counts": {
+            "improve": 6,
+            "same": 3,
+            "worsen": 3
+          },
+          "fractions": {
+            "improve": 0.5,
+            "same": 0.25,
+            "worsen": 0.25
+          },
+          "sum_independent_edit_error_deltas": -5
+        },
+        "ratio_080": {
+          "candidates": 7,
+          "counts": {
+            "improve": 4,
+            "same": 1,
+            "worsen": 2
+          },
+          "fractions": {
+            "improve": 0.5714285714285714,
+            "same": 0.14285714285714285,
+            "worsen": 0.2857142857142857
+          },
+          "sum_independent_edit_error_deltas": -4
+        },
+        "gap_rate_matched": {
+          "candidates": 22,
+          "counts": {
+            "improve": 11,
+            "same": 5,
+            "worsen": 6
+          },
+          "fractions": {
+            "improve": 0.5,
+            "same": 0.22727272727272727,
+            "worsen": 0.2727272727272727
+          },
+          "sum_independent_edit_error_deltas": -4
+        },
+        "gap_020_boundary": {
+          "candidates": 12,
+          "counts": {
+            "improve": 6,
+            "same": 3,
+            "worsen": 3
+          },
+          "fractions": {
+            "improve": 0.5,
+            "same": 0.25,
+            "worsen": 0.25
+          },
+          "sum_independent_edit_error_deltas": -5
+        }
+      }
+    }
+  },
+  "strict_audit_method": "gap_020",
+  "strict_audit_summary": {
+    "all": {
+      "candidates": 26,
+      "counts": {
+        "exact": 7,
+        "partial_improvement": 2,
+        "mismatch": 17
+      },
+      "not_exact": 19,
+      "strict_phrase_error_fraction": 0.7307692307692307,
+      "original_region_breakdown": {
+        "match": {
+          "candidates": 10,
+          "candidate_status": {
+            "mismatch": 10
+          },
+          "wer_effect": {
+            "candidates": 10,
+            "counts": {
+              "improve": 0,
+              "same": 0,
+              "worsen": 10
+            },
+            "fractions": {
+              "improve": 0.0,
+              "same": 0.0,
+              "worsen": 1.0
+            },
+            "sum_independent_edit_error_deltas": 10
+          }
+        },
+        "mismatch": {
+          "candidates": 16,
+          "candidate_status": {
+            "exact": 7,
+            "mismatch": 7,
+            "partial_improvement": 2
+          },
+          "wer_effect": {
+            "candidates": 16,
+            "counts": {
+              "improve": 9,
+              "same": 7,
+              "worsen": 0
+            },
+            "fractions": {
+              "improve": 0.5625,
+              "same": 0.4375,
+              "worsen": 0.0
+            },
+            "sum_independent_edit_error_deltas": -12
+          }
+        }
+      },
+      "primary_plus_alternative_exact_coverage": {
+        "covered": 17,
+        "uncovered": 9,
+        "denominator": 26,
+        "scope": "Only regions that produced a displayed candidate; not corpus-wide error recall."
+      }
+    },
+    "dev": {
+      "candidates": 12,
+      "counts": {
+        "exact": 3,
+        "partial_improvement": 2,
+        "mismatch": 7
+      },
+      "not_exact": 9,
+      "strict_phrase_error_fraction": 0.75,
+      "original_region_breakdown": {
+        "match": {
+          "candidates": 4,
+          "candidate_status": {
+            "mismatch": 4
+          },
+          "wer_effect": {
+            "candidates": 4,
+            "counts": {
+              "improve": 0,
+              "same": 0,
+              "worsen": 4
+            },
+            "fractions": {
+              "improve": 0.0,
+              "same": 0.0,
+              "worsen": 1.0
+            },
+            "sum_independent_edit_error_deltas": 4
+          }
+        },
+        "mismatch": {
+          "candidates": 8,
+          "candidate_status": {
+            "exact": 3,
+            "mismatch": 3,
+            "partial_improvement": 2
+          },
+          "wer_effect": {
+            "candidates": 8,
+            "counts": {
+              "improve": 5,
+              "same": 3,
+              "worsen": 0
+            },
+            "fractions": {
+              "improve": 0.625,
+              "same": 0.375,
+              "worsen": 0.0
+            },
+            "sum_independent_edit_error_deltas": -6
+          }
+        }
+      },
+      "primary_plus_alternative_exact_coverage": {
+        "covered": 7,
+        "uncovered": 5,
+        "denominator": 12,
+        "scope": "Only regions that produced a displayed candidate; not corpus-wide error recall."
+      }
+    },
+    "eval": {
+      "candidates": 14,
+      "counts": {
+        "exact": 4,
+        "partial_improvement": 0,
+        "mismatch": 10
+      },
+      "not_exact": 10,
+      "strict_phrase_error_fraction": 0.7142857142857143,
+      "original_region_breakdown": {
+        "match": {
+          "candidates": 6,
+          "candidate_status": {
+            "mismatch": 6
+          },
+          "wer_effect": {
+            "candidates": 6,
+            "counts": {
+              "improve": 0,
+              "same": 0,
+              "worsen": 6
+            },
+            "fractions": {
+              "improve": 0.0,
+              "same": 0.0,
+              "worsen": 1.0
+            },
+            "sum_independent_edit_error_deltas": 6
+          }
+        },
+        "mismatch": {
+          "candidates": 8,
+          "candidate_status": {
+            "mismatch": 4,
+            "exact": 4
+          },
+          "wer_effect": {
+            "candidates": 8,
+            "counts": {
+              "improve": 4,
+              "same": 4,
+              "worsen": 0
+            },
+            "fractions": {
+              "improve": 0.5,
+              "same": 0.5,
+              "worsen": 0.0
+            },
+            "sum_independent_edit_error_deltas": -6
+          }
+        }
+      },
+      "primary_plus_alternative_exact_coverage": {
+        "covered": 10,
+        "uncovered": 4,
+        "denominator": 14,
+        "scope": "Only regions that produced a displayed candidate; not corpus-wide error recall."
+      }
+    },
+    "libri_clean": {
+      "candidates": 3,
+      "counts": {
+        "exact": 1,
+        "partial_improvement": 0,
+        "mismatch": 2
+      },
+      "not_exact": 2,
+      "strict_phrase_error_fraction": 0.6666666666666666,
+      "original_region_breakdown": {
+        "match": {
+          "candidates": 1,
+          "candidate_status": {
+            "mismatch": 1
+          },
+          "wer_effect": {
+            "candidates": 1,
+            "counts": {
+              "improve": 0,
+              "same": 0,
+              "worsen": 1
+            },
+            "fractions": {
+              "improve": 0.0,
+              "same": 0.0,
+              "worsen": 1.0
+            },
+            "sum_independent_edit_error_deltas": 1
+          }
+        },
+        "mismatch": {
+          "candidates": 2,
+          "candidate_status": {
+            "mismatch": 1,
+            "exact": 1
+          },
+          "wer_effect": {
+            "candidates": 2,
+            "counts": {
+              "improve": 1,
+              "same": 1,
+              "worsen": 0
+            },
+            "fractions": {
+              "improve": 0.5,
+              "same": 0.5,
+              "worsen": 0.0
+            },
+            "sum_independent_edit_error_deltas": -1
+          }
+        }
+      },
+      "primary_plus_alternative_exact_coverage": {
+        "covered": 2,
+        "uncovered": 1,
+        "denominator": 3,
+        "scope": "Only regions that produced a displayed candidate; not corpus-wide error recall."
+      }
+    },
+    "libri_other": {
+      "candidates": 3,
+      "counts": {
+        "exact": 1,
+        "partial_improvement": 0,
+        "mismatch": 2
+      },
+      "not_exact": 2,
+      "strict_phrase_error_fraction": 0.6666666666666666,
+      "original_region_breakdown": {
+        "match": {
+          "candidates": 1,
+          "candidate_status": {
+            "mismatch": 1
+          },
+          "wer_effect": {
+            "candidates": 1,
+            "counts": {
+              "improve": 0,
+              "same": 0,
+              "worsen": 1
+            },
+            "fractions": {
+              "improve": 0.0,
+              "same": 0.0,
+              "worsen": 1.0
+            },
+            "sum_independent_edit_error_deltas": 1
+          }
+        },
+        "mismatch": {
+          "candidates": 2,
+          "candidate_status": {
+            "exact": 1,
+            "mismatch": 1
+          },
+          "wer_effect": {
+            "candidates": 2,
+            "counts": {
+              "improve": 1,
+              "same": 1,
+              "worsen": 0
+            },
+            "fractions": {
+              "improve": 0.5,
+              "same": 0.5,
+              "worsen": 0.0
+            },
+            "sum_independent_edit_error_deltas": -1
+          }
+        }
+      },
+      "primary_plus_alternative_exact_coverage": {
+        "covered": 2,
+        "uncovered": 1,
+        "denominator": 3,
+        "scope": "Only regions that produced a displayed candidate; not corpus-wide error recall."
+      }
+    },
+    "medical_lessons": {
+      "candidates": 8,
+      "counts": {
+        "exact": 1,
+        "partial_improvement": 0,
+        "mismatch": 7
+      },
+      "not_exact": 7,
+      "strict_phrase_error_fraction": 0.875,
+      "original_region_breakdown": {
+        "match": {
+          "candidates": 5,
+          "candidate_status": {
+            "mismatch": 5
+          },
+          "wer_effect": {
+            "candidates": 5,
+            "counts": {
+              "improve": 0,
+              "same": 0,
+              "worsen": 5
+            },
+            "fractions": {
+              "improve": 0.0,
+              "same": 0.0,
+              "worsen": 1.0
+            },
+            "sum_independent_edit_error_deltas": 5
+          }
+        },
+        "mismatch": {
+          "candidates": 3,
+          "candidate_status": {
+            "exact": 1,
+            "mismatch": 2
+          },
+          "wer_effect": {
+            "candidates": 3,
+            "counts": {
+              "improve": 1,
+              "same": 2,
+              "worsen": 0
+            },
+            "fractions": {
+              "improve": 0.3333333333333333,
+              "same": 0.6666666666666666,
+              "worsen": 0.0
+            },
+            "sum_independent_edit_error_deltas": -2
+          }
+        }
+      },
+      "primary_plus_alternative_exact_coverage": {
+        "covered": 6,
+        "uncovered": 2,
+        "denominator": 8,
+        "scope": "Only regions that produced a displayed candidate; not corpus-wide error recall."
+      }
+    },
+    "primock": {
+      "candidates": 12,
+      "counts": {
+        "exact": 4,
+        "partial_improvement": 2,
+        "mismatch": 6
+      },
+      "not_exact": 8,
+      "strict_phrase_error_fraction": 0.6666666666666666,
+      "original_region_breakdown": {
+        "match": {
+          "candidates": 3,
+          "candidate_status": {
+            "mismatch": 3
+          },
+          "wer_effect": {
+            "candidates": 3,
+            "counts": {
+              "improve": 0,
+              "same": 0,
+              "worsen": 3
+            },
+            "fractions": {
+              "improve": 0.0,
+              "same": 0.0,
+              "worsen": 1.0
+            },
+            "sum_independent_edit_error_deltas": 3
+          }
+        },
+        "mismatch": {
+          "candidates": 9,
+          "candidate_status": {
+            "exact": 4,
+            "mismatch": 3,
+            "partial_improvement": 2
+          },
+          "wer_effect": {
+            "candidates": 9,
+            "counts": {
+              "improve": 6,
+              "same": 3,
+              "worsen": 0
+            },
+            "fractions": {
+              "improve": 0.6666666666666666,
+              "same": 0.3333333333333333,
+              "worsen": 0.0
+            },
+            "sum_independent_edit_error_deltas": -8
+          }
+        }
+      },
+      "primary_plus_alternative_exact_coverage": {
+        "covered": 7,
+        "uncovered": 5,
+        "denominator": 12,
+        "scope": "Only regions that produced a displayed candidate; not corpus-wide error recall."
+      }
+    },
+    "excluding_surface_sensitive": {
+      "candidates": 23,
+      "counts": {
+        "exact": 5,
+        "partial_improvement": 2,
+        "mismatch": 16
+      },
+      "not_exact": 18,
+      "strict_phrase_error_fraction": 0.782608695652174,
+      "original_region_breakdown": {
+        "match": {
+          "candidates": 10,
+          "candidate_status": {
+            "mismatch": 10
+          },
+          "wer_effect": {
+            "candidates": 10,
+            "counts": {
+              "improve": 0,
+              "same": 0,
+              "worsen": 10
+            },
+            "fractions": {
+              "improve": 0.0,
+              "same": 0.0,
+              "worsen": 1.0
+            },
+            "sum_independent_edit_error_deltas": 10
+          }
+        },
+        "mismatch": {
+          "candidates": 13,
+          "candidate_status": {
+            "exact": 5,
+            "mismatch": 6,
+            "partial_improvement": 2
+          },
+          "wer_effect": {
+            "candidates": 13,
+            "counts": {
+              "improve": 7,
+              "same": 6,
+              "worsen": 0
+            },
+            "fractions": {
+              "improve": 0.5384615384615384,
+              "same": 0.46153846153846156,
+              "worsen": 0.0
+            },
+            "sum_independent_edit_error_deltas": -9
+          }
+        }
+      },
+      "primary_plus_alternative_exact_coverage": {
+        "covered": 15,
+        "uncovered": 8,
+        "denominator": 23,
+        "scope": "Only regions that produced a displayed candidate; not corpus-wide error recall."
+      }
+    }
+  }
+}

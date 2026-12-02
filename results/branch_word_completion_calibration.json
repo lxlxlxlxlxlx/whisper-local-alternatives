@@ -1,0 +1,10 @@
+{
+  "purpose": "Complete-word regression; fixed original gap threshold, no retuning",
+  "original_calibration": "results/branch_calibration.json",
+  "configurations": {
+    "gap_020": {
+      "trigger": "gap",
+      "gap_threshold": 0.2
+    }
+  }
+}

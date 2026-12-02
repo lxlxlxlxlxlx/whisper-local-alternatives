@@ -1,0 +1,258 @@
+{
+  "review": "Assistant reference-text audit only; no listening or independent human annotation.",
+  "unit": "Nonoverlapping overlap-components formed from the largest-gap candidates. Other gaps use this fixed partition. Each candidate is evaluated singly, with unchanged primary context padded to the region.",
+  "entries": [
+    {
+      "region_id": "primock_day2_consultation07_doctor_064:22:23",
+      "original": " that",
+      "reference_target": "the",
+      "reference_context": "he had the heart attack",
+      "surface_sensitive": false,
+      "note": "Evaluate only the span for “that”. An earlier omitted repetition of “he had” lies outside it.",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "primock_day2_consultation01_doctor_026:12:14",
+      "original": " irritable",
+      "reference_target": "ear at all",
+      "reference_context": "from the ear at all",
+      "surface_sensitive": false,
+      "note": "The candidate still misses the reference phrase.",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "primock_day4_consultation06_patient_039:10:11",
+      "original": " the",
+      "reference_target": "like the",
+      "reference_context": "when I move, like the thing",
+      "surface_sensitive": false,
+      "note": "Include the missing “like” before “the”. The original “the” is correctly spelled.",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "lesson_5_031:73:75",
+      "original": " a normal",
+      "reference_target": "an abnormal",
+      "reference_context": "myasthenia means an abnormal condition",
+      "surface_sensitive": false,
+      "note": "Use the final occurrence of “an abnormal”. Other omissions at the end of the clip fall outside this span.",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "libri_clean_4077-13751-0009:17:20",
+      "original": " kirtland",
+      "reference_target": "KIRTLAND",
+      "reference_context": "TOWN OF KIRTLAND OHIO",
+      "surface_sensitive": false,
+      "note": "",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "libri_other_4852-28319-0003:11:13",
+      "original": " worker's",
+      "reference_target": "WICKER'S",
+      "reference_context": "MISTER WICKER'S STUDY",
+      "surface_sensitive": false,
+      "note": "Evaluate only the first name occurrence.",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "primock_day5_consultation08_patient_057:0:3",
+      "original": " Oh, when",
+      "reference_target": "Ohh, um, when",
+      "reference_context": "Ohh, um, when I had asthma",
+      "surface_sensitive": true,
+      "note": "The reference retains “Ohh” and the normalizer removes “um”. The text review cannot resolve the acoustic difference between Oh and Ohh.",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "primock_day4_consultation06_doctor_118:0:1",
+      "original": " Alright",
+      "reference_target": "All right",
+      "reference_context": "All right. OK.",
+      "surface_sensitive": true,
+      "note": "Primarily the written forms Alright and All right.",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "primock_day2_consultation07_doctor_083:0:3",
+      "original": " Okay, so",
+      "reference_target": "OK, so",
+      "reference_context": "OK, so ambulance team",
+      "surface_sensitive": true,
+      "note": "Okay and OK differ under strict normalization. The alternative “So the” also misses “OK so”.",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "primock_day2_consultation07_doctor_083:3:4",
+      "original": " ambulance",
+      "reference_target": "ambulance",
+      "reference_context": "so ambulance team",
+      "surface_sensitive": false,
+      "note": "",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "lesson_5_005:55:57",
+      "original": " albumin",
+      "reference_target": "albumin",
+      "reference_context": "prefix is albumin or albumino",
+      "surface_sensitive": false,
+      "note": "",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "primock_day4_consultation03_doctor_107:16:17",
+      "original": " clock",
+      "reference_target": "clot",
+      "reference_context": "reduce the clot",
+      "surface_sensitive": false,
+      "note": "The candidate misses “clot”.",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "libri_other_4852-28319-0011:36:39",
+      "original": " but lost by",
+      "reference_target": "CLOSE BY",
+      "reference_context": "VOICE BOOMED CLOSE BY",
+      "surface_sensitive": false,
+      "note": "The fixed region covers “but lost by”. The earlier boom/BOOMED error lies outside it. Each alternative is applied independently. “but close by” still includes an extra “but”.",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "primock_day5_consultation08_patient_007:12:14",
+      "original": " shuttle breeze",
+      "reference_target": "short of breath",
+      "reference_context": "kind of short of breath",
+      "surface_sensitive": false,
+      "note": "The candidate improves the phrase but omits “of”.",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "primock_day2_consultation02_patient_092:13:15",
+      "original": " And if",
+      "reference_target": "And if",
+      "reference_context": "And if I see",
+      "surface_sensitive": false,
+      "note": "",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "libri_clean_61-70970-0001:8:11",
+      "original": " Fitzsuth",
+      "reference_target": "FITZOOTH",
+      "reference_context": "MISTRESS FITZOOTH ARGUING",
+      "surface_sensitive": false,
+      "note": "",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "libri_clean_7176-92135-0041:1:4",
+      "original": "-enther",
+      "reference_target": "ENTER",
+      "reference_context": "RE ENTER BUTLER",
+      "surface_sensitive": false,
+      "note": "Normalization removes the hyphen. The shared prefix “Re” lies outside the region.",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "primock_day1_consultation06_patient_028:4:6",
+      "original": " it's",
+      "reference_target": "it's",
+      "reference_context": "like, it's sort of swollen",
+      "surface_sensitive": false,
+      "note": "Use the second occurrence of “it's”. The primary matches the reference within this region.",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "lesson_0_022:57:59",
+      "original": " celio",
+      "reference_target": "celio",
+      "reference_context": "about is celio or laparo",
+      "surface_sensitive": false,
+      "note": "",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "lesson_0_022:60:62",
+      "original": " laparo",
+      "reference_target": "laparo",
+      "reference_context": "celio or laparo, which",
+      "surface_sensitive": false,
+      "note": "",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "lesson_1_024:68:69",
+      "original": " ul",
+      "reference_target": "oo",
+      "reference_context": "ovo, ovi, or oo, which",
+      "surface_sensitive": false,
+      "note": "",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "libri_other_2414-128292-0007:2:5",
+      "original": " artustra",
+      "reference_target": "ZARATHUSTRA",
+      "reference_context": "DOTH ZARATHUSTRA NEED",
+      "surface_sensitive": false,
+      "note": "",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "primock_day2_consultation03_doctor_071:0:1",
+      "original": " Okay",
+      "reference_target": "OK",
+      "reference_context": "OK. So you have",
+      "surface_sensitive": true,
+      "note": "Primarily the written forms Okay and OK.",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "lesson_5_034:10:13",
+      "original": " caucous",
+      "reference_target": "coccus",
+      "reference_context": "And coccus",
+      "surface_sensitive": false,
+      "note": "Use the first “coccus” after “And”. The later repetition falls outside the replacement region.",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "primock_day1_consultation06_patient_111:16:17",
+      "original": " go",
+      "reference_target": "go",
+      "reference_context": "I don't go running",
+      "surface_sensitive": false,
+      "note": "",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "lesson_1_029:2:5",
+      "original": " epidemis",
+      "reference_target": "epididymis",
+      "reference_context": "And the epididymis is just",
+      "surface_sensitive": false,
+      "note": "The candidate resembles a medical term but misses the reference “epididymis”.",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "lesson_1_029:54:57",
+      "original": " belenol",
+      "reference_target": "balano",
+      "reference_context": "last one is balano or phallo",
+      "surface_sensitive": false,
+      "note": "Evaluate only the region corresponding to “balano”. The later phalo/phallo error lies outside it.",
+      "review_status": "assistant_reference_text_reviewed"
+    },
+    {
+      "region_id": "libri_other_8461-281231-0011:3:4",
+      "original": " foremost",
+      "reference_target": "FOREMOST",
+      "reference_context": "OF THE FOREMOST INSTANTLY",
+      "surface_sensitive": false,
+      "note": "",
+      "review_status": "assistant_reference_text_reviewed"
+    }
+  ]
+}

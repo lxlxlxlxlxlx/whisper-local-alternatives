@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "method": "gap_020",
+  "source": "results/branch_alternatives_v2.jsonl",
+  "review": "Assistant comparison with reference text only; no listening or independent human annotation.",
+  "rule": "Compare the whole displayed alternative against an explicitly annotated local reference span after the existing EnglishTextNormalizer. Include adjacent reference deletions when the alternative attempts to restore them. Errors outside that span do not enter strict phrase correctness. Spans are exploratory annotations, not unique forced alignments.",
+  "entries": [
+    {
+      "id": "primock_day2_consultation07_doctor_064",
+      "original": "that",
+      "candidate": "the",
+      "reference_target": "the",
+      "reference_context": "he had the heart attack",
+      "surface_sensitive": false,
+      "note": "Evaluate only the span for “that”. An earlier omitted repetition of “he had” lies outside it."
+    },
+    {
+      "id": "primock_day2_consultation01_doctor_026",
+      "original": "irritable",
+      "candidate": "irritant",
+      "reference_target": "ear at all",
+      "reference_context": "from the ear at all",
+      "surface_sensitive": false,
+      "note": "The candidate still misses the reference phrase."
+    },
+    {
+      "id": "primock_day4_consultation06_patient_039",
+      "original": "the",
+      "candidate": "like the",
+      "reference_target": "like the",
+      "reference_context": "when I move, like the thing",
+      "surface_sensitive": false,
+      "note": "Include the missing “like” before “the”. The original “the” is correctly spelled."
+    },
+    {
+      "id": "lesson_5_031",
+      "original": "a normal",
+      "candidate": "an abnormal",
+      "reference_target": "an abnormal",
+      "reference_context": "myasthenia means an abnormal condition",
+      "surface_sensitive": false,
+      "note": "Use the final occurrence of “an abnormal”. Other omissions at the end of the clip fall outside this span."
+    },
+    {
+      "id": "libri_clean_4077-13751-0009",
+      "original": "kirtland",
+      "candidate": "girtland",
+      "reference_target": "KIRTLAND",
+      "reference_context": "TOWN OF KIRTLAND OHIO",
+      "surface_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": "libri_other_4852-28319-0003",
+      "original": "worker's",
+      "candidate": "wicker's",
+      "reference_target": "WICKER'S",
+      "reference_context": "MISTER WICKER'S STUDY",
+      "surface_sensitive": false,
+      "note": "Evaluate only the first name occurrence."
+    },
+    {
+      "id": "primock_day5_consultation08_patient_057",
+      "original": "Oh, when",
+      "candidate": "When",
+      "reference_target": "Ohh, um, when",
+      "reference_context": "Ohh, um, when I had asthma",
+      "surface_sensitive": true,
+      "note": "The reference retains “Ohh” and the normalizer removes “um”. The text review cannot resolve the acoustic difference between Oh and Ohh."
+    },
+    {
+      "id": "primock_day4_consultation06_doctor_118",
+      "original": "Alright",
+      "candidate": "All right",
+      "reference_target": "All right",
+      "reference_context": "All right. OK.",
+      "surface_sensitive": true,
+      "note": "Primarily the written forms Alright and All right."
+    },
+    {
+      "id": "primock_day2_consultation07_doctor_083",
+      "original": "ambulance",
+      "candidate": "the ambulance",
+      "reference_target": "ambulance",
+      "reference_context": "so ambulance team",
+      "surface_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": "lesson_5_005",
+      "original": "albumin",
+      "candidate": "albumen",
+      "reference_target": "albumin",
+      "reference_context": "prefix is albumin or albumino",
+      "surface_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": "primock_day4_consultation03_doctor_107",
+      "original": "clock",
+      "candidate": "cost",
+      "reference_target": "clot",
+      "reference_context": "reduce the clot",
+      "surface_sensitive": false,
+      "note": "The candidate misses “clot”."
+    },
+    {
+      "id": "primock_day5_consultation08_patient_007",
+      "original": "shuttle breeze",
+      "candidate": "short breath",
+      "reference_target": "short of breath",
+      "reference_context": "kind of short of breath",
+      "surface_sensitive": false,
+      "note": "The candidate improves the phrase but omits “of”."
+    },
+    {
+      "id": "primock_day2_consultation02_patient_092",
+      "original": "And if",
+      "candidate": "If",
+      "reference_target": "And if",
+      "reference_context": "And if I see",
+      "surface_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": "libri_clean_61-70970-0001",
+      "original": "Fitzsuth",
+      "candidate": "Fitzsooth",
+      "reference_target": "FITZOOTH",
+      "reference_context": "MISTRESS FITZOOTH ARGUING",
+      "surface_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": "primock_day2_consultation07_doctor_082",
+      "original": "it's",
+      "candidate": "we that is",
+      "reference_target": "we, that, it's",
+      "reference_context": "but we, that, it's our",
+      "surface_sensitive": false,
+      "note": "Include the missing “we that” before “it's”. The candidate still omits “it”."
+    },
+    {
+      "id": "libri_clean_7176-92135-0041",
+      "original": "-enther",
+      "candidate": "-enter",
+      "reference_target": "ENTER",
+      "reference_context": "RE ENTER BUTLER",
+      "surface_sensitive": false,
+      "note": "Normalization removes the hyphen. The shared prefix “Re” lies outside the region."
+    },
+    {
+      "id": "lesson_4_011",
+      "original": "you",
+      "candidate": "we",
+      "reference_target": "you",
+      "reference_context": "so you can think of keloid",
+      "surface_sensitive": false,
+      "note": "Use the “you” before “keloid”."
+    },
+    {
+      "id": "lesson_0_022",
+      "original": "celio",
+      "candidate": "coelial",
+      "reference_target": "celio",
+      "reference_context": "about is celio or laparo",
+      "surface_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": "lesson_0_022",
+      "original": "laparo",
+      "candidate": "lapro",
+      "reference_target": "laparo",
+      "reference_context": "celio or laparo, which",
+      "surface_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": "lesson_1_024",
+      "original": "ul",
+      "candidate": "uol",
+      "reference_target": "oo",
+      "reference_context": "ovo, ovi, or oo, which",
+      "surface_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": "libri_other_2414-128292-0007",
+      "original": "artustra",
+      "candidate": "artustras",
+      "reference_target": "ZARATHUSTRA",
+      "reference_context": "DOTH ZARATHUSTRA NEED",
+      "surface_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": "primock_day2_consultation03_doctor_071",
+      "original": "Okay",
+      "candidate": "OK",
+      "reference_target": "OK",
+      "reference_context": "OK. So you have",
+      "surface_sensitive": true,
+      "note": "Primarily the written forms Okay and OK."
+    },
+    {
+      "id": "lesson_0_032",
+      "original": "colono",
+      "candidate": "colano",
+      "reference_target": "colono",
+      "reference_context": "colo or colono, which",
+      "surface_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": "primock_day1_consultation06_patient_111",
+      "original": "go",
+      "candidate": "get",
+      "reference_target": "go",
+      "reference_context": "I don't go running",
+      "surface_sensitive": false,
+      "note": ""
+    },
+    {
+      "id": "lesson_1_029",
+      "original": "epidemis",
+      "candidate": "epidermis",
+      "reference_target": "epididymis",
+      "reference_context": "And the epididymis is just",
+      "surface_sensitive": false,
+      "note": "The candidate resembles a medical term but misses the reference “epididymis”."
+    },
+    {
+      "id": "libri_other_8461-281231-0011",
+      "original": "foremost",
+      "candidate": "former",
+      "reference_target": "FOREMOST",
+      "reference_context": "OF THE FOREMOST INSTANTLY",
+      "surface_sensitive": false,
+      "note": ""
+    }
+  ]
+}

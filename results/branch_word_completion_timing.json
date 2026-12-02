@@ -1,0 +1,849 @@
+{
+  "clips": 16,
+  "repeats": 3,
+  "timing": "Same 16 deterministic clips as branch_fresh_timing; rotate methods; CUDA synchronization; clear normalization cache before every decode; sum clip median decoder times plus shared encoder time. Excludes I/O, mel, loading, and reference scoring.",
+  "primary_verified_every_repeat": true,
+  "torch": "2.10.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "code_sha256": "917537b659f9e316bb231022348f232b637ecbe05c049219a6835b69ef712c88",
+  "legacy_code_sha256": "0a01c9824ab11d736e6cea15ddbacd6ad2c6cd7937954e641bd70320a9f5233f",
+  "seconds": {
+    "official": 2.5548335110070184,
+    "no_branch": 2.6495427870067942,
+    "legacy_gap_020": 2.720197687995096,
+    "complete_gap_020": 2.7628770290066313
+  },
+  "encoder_seconds": 1.003654464999272,
+  "total_ratios_vs_official": {
+    "official": 1.0,
+    "no_branch": 1.0266150333058224,
+    "legacy_gap_020": 1.0464703486714229,
+    "complete_gap_020": 1.0584640216300805
+  },
+  "total_ratios_vs_no_branch": {
+    "official": 0.9740749624324916,
+    "no_branch": 1.0,
+    "legacy_gap_020": 1.0193405655688326,
+    "complete_gap_020": 1.0310233021054644
+  },
+  "complete_vs_legacy_total": 1.011461072904631,
+  "complete_vs_legacy_decoder": 1.0156897938704563,
+  "records": [
+    {
+      "id": "libri_clean_3729-6852-0022",
+      "group": "libri_3729",
+      "corpus": "libri_clean",
+      "encoder_seconds": 0.07082659500156296,
+      "times": {
+        "official": [
+          0.12528108799961046,
+          0.128049672999623,
+          0.13130560200079344
+        ],
+        "no_branch": [
+          0.13635001800139435,
+          0.13522231400202145,
+          0.13391188899913686
+        ],
+        "legacy_gap_020": [
+          0.13385255799948936,
+          0.13788296500206343,
+          0.13643074500214425
+        ],
+        "complete_gap_020": [
+          0.13603951500044786,
+          0.13723675399887725,
+          0.1386645739985397
+        ]
+      },
+      "counts": {
+        "no_branch": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 27
+        },
+        "legacy_gap_020": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 27
+        },
+        "complete_gap_020": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 27
+        }
+      },
+      "medians": {
+        "official": 0.128049672999623,
+        "no_branch": 0.13522231400202145,
+        "legacy_gap_020": 0.13643074500214425,
+        "complete_gap_020": 0.13723675399887725
+      }
+    },
+    {
+      "id": "libri_clean_61-70970-0018",
+      "group": "libri_61",
+      "corpus": "libri_clean",
+      "encoder_seconds": 0.07122352900114493,
+      "times": {
+        "official": [
+          0.08523033000165015,
+          0.08377289800046128,
+          0.08326135800234624
+        ],
+        "no_branch": [
+          0.08926867800255422,
+          0.08544936300313566,
+          0.08410798800105113
+        ],
+        "legacy_gap_020": [
+          0.08541314100148156,
+          0.08723461699992185,
+          0.08609331999832648
+        ],
+        "complete_gap_020": [
+          0.08442432900119456,
+          0.08581819599930895,
+          0.08542731199850095
+        ]
+      },
+      "counts": {
+        "no_branch": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 18
+        },
+        "legacy_gap_020": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 18
+        },
+        "complete_gap_020": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 18
+        }
+      },
+      "medians": {
+        "official": 0.08377289800046128,
+        "no_branch": 0.08544936300313566,
+        "legacy_gap_020": 0.08609331999832648,
+        "complete_gap_020": 0.08542731199850095
+      }
+    },
+    {
+      "id": "libri_clean_61-70970-0001",
+      "group": "libri_61",
+      "corpus": "libri_clean",
+      "encoder_seconds": 0.0480015649991401,
+      "times": {
+        "official": [
+          0.11663279200001853,
+          0.1081513700009964,
+          0.11542265299794963
+        ],
+        "no_branch": [
+          0.11225730099977227,
+          0.11807934800162911,
+          0.11365752700294252
+        ],
+        "legacy_gap_020": [
+          0.13250274999882095,
+          0.12821767399873352,
+          0.12411326499932329
+        ],
+        "complete_gap_020": [
+          0.12815864900039742,
+          0.11960908300170559,
+          0.12860606799949892
+        ]
+      },
+      "counts": {
+        "legacy_gap_020": {
+          "forks": 1,
+          "alternatives": 1,
+          "decoder_rows": 27
+        },
+        "complete_gap_020": {
+          "forks": 1,
+          "alternatives": 1,
+          "decoder_rows": 27
+        },
+        "no_branch": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 25
+        }
+      },
+      "medians": {
+        "official": 0.11542265299794963,
+        "no_branch": 0.11365752700294252,
+        "legacy_gap_020": 0.12821767399873352,
+        "complete_gap_020": 0.12815864900039742
+      }
+    },
+    {
+      "id": "libri_clean_4077-13751-0009",
+      "group": "libri_4077",
+      "corpus": "libri_clean",
+      "encoder_seconds": 0.05920988499929081,
+      "times": {
+        "official": [
+          0.1811225800011016,
+          0.17667715799689176,
+          0.19066646799910814
+        ],
+        "no_branch": [
+          0.1831696830013243,
+          0.1866995419986779,
+          0.18425838500115788
+        ],
+        "legacy_gap_020": [
+          0.18762856399916927,
+          0.18877270399752888,
+          0.21521359200050938
+        ],
+        "complete_gap_020": [
+          0.19162216699987766,
+          0.19402495699978317,
+          0.22073001399985515
+        ]
+      },
+      "counts": {
+        "complete_gap_020": {
+          "forks": 1,
+          "alternatives": 1,
+          "decoder_rows": 43
+        },
+        "no_branch": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 40
+        },
+        "legacy_gap_020": {
+          "forks": 1,
+          "alternatives": 1,
+          "decoder_rows": 41
+        }
+      },
+      "medians": {
+        "official": 0.1811225800011016,
+        "no_branch": 0.18425838500115788,
+        "legacy_gap_020": 0.18877270399752888,
+        "complete_gap_020": 0.19402495699978317
+      }
+    },
+    {
+      "id": "libri_other_5764-299665-0033",
+      "group": "libri_5764",
+      "corpus": "libri_other",
+      "encoder_seconds": 0.0718717679992551,
+      "times": {
+        "official": [
+          0.050416057001712034,
+          0.048377884002547944,
+          0.05115074399873265
+        ],
+        "no_branch": [
+          0.053840607000893215,
+          0.05413447500177426,
+          0.05410121599925333
+        ],
+        "legacy_gap_020": [
+          0.05312054600290139,
+          0.051030415001150686,
+          0.05015289400034817
+        ],
+        "complete_gap_020": [
+          0.0528625259976252,
+          0.050995885001611896,
+          0.049283733998890966
+        ]
+      },
+      "counts": {
+        "no_branch": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 11
+        },
+        "legacy_gap_020": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 11
+        },
+        "complete_gap_020": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 11
+        }
+      },
+      "medians": {
+        "official": 0.050416057001712034,
+        "no_branch": 0.05410121599925333,
+        "legacy_gap_020": 0.051030415001150686,
+        "complete_gap_020": 0.050995885001611896
+      }
+    },
+    {
+      "id": "libri_other_8131-117016-0013",
+      "group": "libri_8131",
+      "corpus": "libri_other",
+      "encoder_seconds": 0.059751359000074444,
+      "times": {
+        "official": [
+          0.08504986800107872,
+          0.08165149600245059,
+          0.08813438799916185
+        ],
+        "no_branch": [
+          0.08588071100166417,
+          0.08541539900033968,
+          0.08512201799749164
+        ],
+        "legacy_gap_020": [
+          0.0853864609998709,
+          0.08750473799955216,
+          0.0865186189985252
+        ],
+        "complete_gap_020": [
+          0.09199334399818326,
+          0.08456972799831419,
+          0.08615822000137996
+        ]
+      },
+      "counts": {
+        "no_branch": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 19
+        },
+        "legacy_gap_020": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 19
+        },
+        "complete_gap_020": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 19
+        }
+      },
+      "medians": {
+        "official": 0.08504986800107872,
+        "no_branch": 0.08541539900033968,
+        "legacy_gap_020": 0.0865186189985252,
+        "complete_gap_020": 0.08615822000137996
+      }
+    },
+    {
+      "id": "libri_other_4852-28319-0003",
+      "group": "libri_4852",
+      "corpus": "libri_other",
+      "encoder_seconds": 0.05682972399881692,
+      "times": {
+        "official": [
+          0.20524623399978736,
+          0.1966013670025859,
+          0.2010776960014482
+        ],
+        "no_branch": [
+          0.20566691299973172,
+          0.20759885200095596,
+          0.20996354200178757
+        ],
+        "legacy_gap_020": [
+          0.21369784899798105,
+          0.21337568899980397,
+          0.22205468399988604
+        ],
+        "complete_gap_020": [
+          0.21603049500117777,
+          0.2206517660015379,
+          0.22708486299961805
+        ]
+      },
+      "counts": {
+        "legacy_gap_020": {
+          "forks": 2,
+          "alternatives": 1,
+          "decoder_rows": 48
+        },
+        "complete_gap_020": {
+          "forks": 2,
+          "alternatives": 1,
+          "decoder_rows": 49
+        },
+        "no_branch": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 45
+        }
+      },
+      "medians": {
+        "official": 0.2010776960014482,
+        "no_branch": 0.20759885200095596,
+        "legacy_gap_020": 0.21369784899798105,
+        "complete_gap_020": 0.2206517660015379
+      }
+    },
+    {
+      "id": "libri_other_2414-128292-0023",
+      "group": "libri_2414",
+      "corpus": "libri_other",
+      "encoder_seconds": 0.06754570399789372,
+      "times": {
+        "official": [
+          0.06816318499841145,
+          0.0605034500003967,
+          0.06237526400218485
+        ],
+        "no_branch": [
+          0.06466464899858693,
+          0.062152493999747094,
+          0.06634762600151589
+        ],
+        "legacy_gap_020": [
+          0.06961623800089001,
+          0.06963656999869272,
+          0.07113166300041485
+        ],
+        "complete_gap_020": [
+          0.0759563879983034,
+          0.06973884800027008,
+          0.07095924600071157
+        ]
+      },
+      "counts": {
+        "complete_gap_020": {
+          "forks": 2,
+          "alternatives": 0,
+          "decoder_rows": 16
+        },
+        "no_branch": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 14
+        },
+        "legacy_gap_020": {
+          "forks": 2,
+          "alternatives": 0,
+          "decoder_rows": 16
+        }
+      },
+      "medians": {
+        "official": 0.06237526400218485,
+        "no_branch": 0.06466464899858693,
+        "legacy_gap_020": 0.06963656999869272,
+        "complete_gap_020": 0.07095924600071157
+      }
+    },
+    {
+      "id": "lesson_0_015",
+      "group": "lessons_single_presenter",
+      "corpus": "medical_lessons",
+      "encoder_seconds": 0.05160565800179029,
+      "times": {
+        "official": [
+          0.37553173400010564,
+          0.3960174610001559,
+          0.38885479099917575
+        ],
+        "no_branch": [
+          0.3963068449993443,
+          0.4524430189994746,
+          0.4138290210030391
+        ],
+        "legacy_gap_020": [
+          0.41919786099970224,
+          0.4391414120000263,
+          0.42439205100163235
+        ],
+        "complete_gap_020": [
+          0.42623260999971535,
+          0.43237115100055235,
+          0.4274639030008984
+        ]
+      },
+      "counts": {
+        "no_branch": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 86
+        },
+        "legacy_gap_020": {
+          "forks": 3,
+          "alternatives": 0,
+          "decoder_rows": 91
+        },
+        "complete_gap_020": {
+          "forks": 3,
+          "alternatives": 0,
+          "decoder_rows": 92
+        }
+      },
+      "medians": {
+        "official": 0.38885479099917575,
+        "no_branch": 0.4138290210030391,
+        "legacy_gap_020": 0.42439205100163235,
+        "complete_gap_020": 0.4274639030008984
+      }
+    },
+    {
+      "id": "lesson_4_005",
+      "group": "lessons_single_presenter",
+      "corpus": "medical_lessons",
+      "encoder_seconds": 0.06539961700036656,
+      "times": {
+        "official": [
+          0.2239769810003054,
+          0.22020931299994118,
+          0.2327030679989548
+        ],
+        "no_branch": [
+          0.23469277800177224,
+          0.23625922000064747,
+          0.2381968119989324
+        ],
+        "legacy_gap_020": [
+          0.2437825930028339,
+          0.24109643700285233,
+          0.24828183600038756
+        ],
+        "complete_gap_020": [
+          0.25058657199770096,
+          0.23998398199910298,
+          0.2548919630025921
+        ]
+      },
+      "counts": {
+        "no_branch": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 50
+        },
+        "legacy_gap_020": {
+          "forks": 2,
+          "alternatives": 0,
+          "decoder_rows": 54
+        },
+        "complete_gap_020": {
+          "forks": 2,
+          "alternatives": 0,
+          "decoder_rows": 54
+        }
+      },
+      "medians": {
+        "official": 0.2239769810003054,
+        "no_branch": 0.23625922000064747,
+        "legacy_gap_020": 0.2437825930028339,
+        "complete_gap_020": 0.25058657199770096
+      }
+    },
+    {
+      "id": "lesson_1_029",
+      "group": "lessons_single_presenter",
+      "corpus": "medical_lessons",
+      "encoder_seconds": 0.06693389700012631,
+      "times": {
+        "official": [
+          0.3464324249980564,
+          0.3599230429972522,
+          0.35759893100112095
+        ],
+        "no_branch": [
+          0.356962552999903,
+          0.3801978150004288,
+          0.3734373270017386
+        ],
+        "legacy_gap_020": [
+          0.3773184609999589,
+          0.3965990650031017,
+          0.3867317299991555
+        ],
+        "complete_gap_020": [
+          0.3741884709997976,
+          0.39477209100004984,
+          0.38799241699962295
+        ]
+      },
+      "counts": {
+        "legacy_gap_020": {
+          "forks": 3,
+          "alternatives": 1,
+          "decoder_rows": 83
+        },
+        "complete_gap_020": {
+          "forks": 3,
+          "alternatives": 1,
+          "decoder_rows": 84
+        },
+        "no_branch": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 79
+        }
+      },
+      "medians": {
+        "official": 0.35759893100112095,
+        "no_branch": 0.3734373270017386,
+        "legacy_gap_020": 0.3867317299991555,
+        "complete_gap_020": 0.38799241699962295
+      }
+    },
+    {
+      "id": "lesson_3_007",
+      "group": "lessons_single_presenter",
+      "corpus": "medical_lessons",
+      "encoder_seconds": 0.06519916000252124,
+      "times": {
+        "official": [
+          0.22044040400214726,
+          0.22159014999851934,
+          0.2307880299995304
+        ],
+        "no_branch": [
+          0.2316879389982205,
+          0.22502141099903383,
+          0.24142562099950737
+        ],
+        "legacy_gap_020": [
+          0.2318969299994933,
+          0.2290432570007397,
+          0.24345044399888138
+        ],
+        "complete_gap_020": [
+          0.2297850710019702,
+          0.2407936760027951,
+          0.24243284600015613
+        ]
+      },
+      "counts": {
+        "complete_gap_020": {
+          "forks": 1,
+          "alternatives": 0,
+          "decoder_rows": 52
+        },
+        "no_branch": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 51
+        },
+        "legacy_gap_020": {
+          "forks": 1,
+          "alternatives": 0,
+          "decoder_rows": 52
+        }
+      },
+      "medians": {
+        "official": 0.22159014999851934,
+        "no_branch": 0.2316879389982205,
+        "legacy_gap_020": 0.2318969299994933,
+        "complete_gap_020": 0.2407936760027951
+      }
+    },
+    {
+      "id": "primock_day1_consultation06_doctor_160",
+      "group": "day1_consultation06",
+      "corpus": "primock",
+      "encoder_seconds": 0.0661015209989273,
+      "times": {
+        "official": [
+          0.14036153299821308,
+          0.14204291199712316,
+          0.14106514600280207
+        ],
+        "no_branch": [
+          0.14159329399990384,
+          0.14132981000147993,
+          0.14569323899922892
+        ],
+        "legacy_gap_020": [
+          0.14317826100159436,
+          0.14209372099867323,
+          0.14344213900039904
+        ],
+        "complete_gap_020": [
+          0.1448331129977305,
+          0.14297860100123216,
+          0.1450784279986692
+        ]
+      },
+      "counts": {
+        "no_branch": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 32
+        },
+        "legacy_gap_020": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 32
+        },
+        "complete_gap_020": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 32
+        }
+      },
+      "medians": {
+        "official": 0.14106514600280207,
+        "no_branch": 0.14159329399990384,
+        "legacy_gap_020": 0.14317826100159436,
+        "complete_gap_020": 0.1448331129977305
+      }
+    },
+    {
+      "id": "primock_day2_consultation03_doctor_027",
+      "group": "day2_consultation03",
+      "corpus": "primock",
+      "encoder_seconds": 0.06764337699860334,
+      "times": {
+        "official": [
+          0.09975097099959385,
+          0.10333589200308779,
+          0.10235383200051729
+        ],
+        "no_branch": [
+          0.10427832699861028,
+          0.10442421200059471,
+          0.1041733829988516
+        ],
+        "legacy_gap_020": [
+          0.10377775500091957,
+          0.10299579200000153,
+          0.10376997099956498
+        ],
+        "complete_gap_020": [
+          0.10345170400250936,
+          0.10758778499803157,
+          0.1044637220002187
+        ]
+      },
+      "counts": {
+        "no_branch": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 23
+        },
+        "legacy_gap_020": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 23
+        },
+        "complete_gap_020": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 23
+        }
+      },
+      "medians": {
+        "official": 0.10235383200051729,
+        "no_branch": 0.10427832699861028,
+        "legacy_gap_020": 0.10376997099956498,
+        "complete_gap_020": 0.1044637220002187
+      }
+    },
+    {
+      "id": "primock_day4_consultation06_doctor_086",
+      "group": "day4_consultation06",
+      "corpus": "primock",
+      "encoder_seconds": 0.05306828500033589,
+      "times": {
+        "official": [
+          0.10833078300129273,
+          0.11136015800002497,
+          0.1115357220005535
+        ],
+        "no_branch": [
+          0.11363828199682757,
+          0.1152473359979922,
+          0.11365930899773957
+        ],
+        "legacy_gap_020": [
+          0.11782554300225456,
+          0.11756540100031998,
+          0.11630722300105845
+        ],
+        "complete_gap_020": [
+          0.1162561570017715,
+          0.1156029080011649,
+          0.11654908199852798
+        ]
+      },
+      "counts": {
+        "legacy_gap_020": {
+          "forks": 1,
+          "alternatives": 0,
+          "decoder_rows": 26
+        },
+        "complete_gap_020": {
+          "forks": 1,
+          "alternatives": 0,
+          "decoder_rows": 26
+        },
+        "no_branch": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 25
+        }
+      },
+      "medians": {
+        "official": 0.11136015800002497,
+        "no_branch": 0.11365930899773957,
+        "legacy_gap_020": 0.11756540100031998,
+        "complete_gap_020": 0.1162561570017715
+      }
+    },
+    {
+      "id": "primock_day2_consultation02_doctor_071",
+      "group": "day2_consultation02",
+      "corpus": "primock",
+      "encoder_seconds": 0.06244282099942211,
+      "times": {
+        "official": [
+          0.10125097499985714,
+          0.10074683299899334,
+          0.09980691300006583
+        ],
+        "no_branch": [
+          0.10443064499850152,
+          0.10366998700192198,
+          0.11114423000253737
+        ],
+        "legacy_gap_020": [
+          0.1087564139997994,
+          0.10848285499741905,
+          0.10593165200043586
+        ],
+        "complete_gap_020": [
+          0.11687468000309309,
+          0.11723588699896936,
+          0.10968076300196117
+        ]
+      },
+      "counts": {
+        "complete_gap_020": {
+          "forks": 1,
+          "alternatives": 0,
+          "decoder_rows": 25
+        },
+        "no_branch": {
+          "forks": 0,
+          "alternatives": 0,
+          "decoder_rows": 23
+        },
+        "legacy_gap_020": {
+          "forks": 1,
+          "alternatives": 0,
+          "decoder_rows": 24
+        }
+      },
+      "medians": {
+        "official": 0.10074683299899334,
+        "no_branch": 0.10443064499850152,
+        "legacy_gap_020": 0.10848285499741905,
+        "complete_gap_020": 0.11687468000309309
+      }
+    }
+  ]
+}

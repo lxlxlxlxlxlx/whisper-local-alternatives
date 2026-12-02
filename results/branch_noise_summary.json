@@ -1,0 +1,3406 @@
+{
+  "all": {
+    "clips": 36,
+    "words": 954,
+    "baseline_errors": 118,
+    "baseline_wer": 0.12368972746331237,
+    "audio_seconds": 351.166125,
+    "primary_verified": true,
+    "encoder_seconds": 2.1937284030009323,
+    "no_branch_decoder_seconds": 6.0544701460039505,
+    "official_decoder_seconds_single_repeat": 5.819066353005837,
+    "source_clusters": 9,
+    "methods": {
+      "no_branch": {
+        "forks": 0,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {},
+        "alternative_status": {},
+        "rejoin_fraction": null,
+        "branch_tokens_mean": null,
+        "branch_tokens_median": null,
+        "branch_tokens_p95": null,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 118,
+        "oracle_wer": 0.12368972746331237,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 21,
+          "matched_terms": 17,
+          "missed_terms": 4,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 6.0544701460039505,
+        "decoder_ratio": 1.0,
+        "decoder_ratio_cluster_ci95": [
+          1.0,
+          1.0
+        ],
+        "encoder_decoder_ratio": 1.0,
+        "versus_official_decoder_ratio_single_repeat": 1.0404538767420164,
+        "versus_official_total_ratio_single_repeat": 1.029378487801855,
+        "encoder_decoder_rtf": 0.023488024504085873,
+        "decoder_rows": 1194,
+        "extra_decoder_rows": 0
+      },
+      "probability": {
+        "forks": 67,
+        "alternatives": 31,
+        "alternative_clips": 21,
+        "stop_reasons": {
+          "rejoined": 67
+        },
+        "alternative_status": {
+          "normalization_equivalent": 7,
+          "recorded": 31,
+          "nonlexical_fork": 18,
+          "changed_left_boundary": 6,
+          "invalid_or_empty": 5
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.6865671641791047,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 5.0,
+        "shared_word_suffix_alternatives": 4,
+        "oracle_errors": 110,
+        "oracle_wer": 0.11530398322851153,
+        "oracle_gain": 8,
+        "oracle_delta_pp_ci95": [
+          -1.950354609929078,
+          -0.32124023249547734
+        ],
+        "oracle_terms": {
+          "reference_terms": 21,
+          "matched_terms": 18,
+          "missed_terms": 3,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 6,
+        "individually_improving_alternatives": 6,
+        "decoder_seconds": 6.378943881009036,
+        "decoder_ratio": 1.0535924246350845,
+        "decoder_ratio_cluster_ci95": [
+          1.0137659950512594,
+          1.0943050846714681
+        ],
+        "encoder_decoder_ratio": 1.0393387396141467,
+        "versus_official_decoder_ratio_single_repeat": 1.0962143227175944,
+        "versus_official_total_ratio_single_repeat": 1.0698729400978964,
+        "encoder_decoder_rtf": 0.024412013784102803,
+        "decoder_rows": 1307,
+        "extra_decoder_rows": 113
+      },
+      "gap_020": {
+        "forks": 47,
+        "alternatives": 17,
+        "alternative_clips": 13,
+        "stop_reasons": {
+          "rejoined": 47
+        },
+        "alternative_status": {
+          "changed_left_boundary": 8,
+          "nonlexical_fork": 14,
+          "recorded": 17,
+          "normalization_equivalent": 3,
+          "invalid_or_empty": 5
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.765957446808511,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 5.0,
+        "shared_word_suffix_alternatives": 3,
+        "oracle_errors": 110,
+        "oracle_wer": 0.11530398322851153,
+        "oracle_gain": 8,
+        "oracle_delta_pp_ci95": [
+          -1.9607843137254901,
+          -0.29888722803521045
+        ],
+        "oracle_terms": {
+          "reference_terms": 21,
+          "matched_terms": 18,
+          "missed_terms": 3,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 6,
+        "individually_improving_alternatives": 6,
+        "decoder_seconds": 6.403054012998837,
+        "decoder_ratio": 1.0575746280993652,
+        "decoder_ratio_cluster_ci95": [
+          1.0256565282557124,
+          1.1258181402997092
+        ],
+        "encoder_decoder_ratio": 1.0422618181320262,
+        "versus_official_decoder_ratio_single_repeat": 1.1003576217499806,
+        "versus_official_total_ratio_single_repeat": 1.0728818942423572,
+        "encoder_decoder_rtf": 0.02448067112395812,
+        "decoder_rows": 1277,
+        "extra_decoder_rows": 83
+      },
+      "gap_rate_matched": {
+        "forks": 68,
+        "alternatives": 29,
+        "alternative_clips": 21,
+        "stop_reasons": {
+          "rejoined": 68
+        },
+        "alternative_status": {
+          "recorded": 29,
+          "nonlexical_fork": 19,
+          "normalization_equivalent": 7,
+          "changed_left_boundary": 9,
+          "invalid_or_empty": 4
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.6176470588235294,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 5.0,
+        "shared_word_suffix_alternatives": 3,
+        "oracle_errors": 107,
+        "oracle_wer": 0.11215932914046121,
+        "oracle_gain": 11,
+        "oracle_delta_pp_ci95": [
+          -2.652051172098342,
+          -0.34011441726817965
+        ],
+        "oracle_terms": {
+          "reference_terms": 21,
+          "matched_terms": 18,
+          "missed_terms": 3,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 7,
+        "individually_improving_alternatives": 9,
+        "decoder_seconds": 6.449005346994454,
+        "decoder_ratio": 1.0651642821710672,
+        "decoder_ratio_cluster_ci95": [
+          1.0447773318491445,
+          1.117471368762804
+        ],
+        "encoder_decoder_ratio": 1.0478328932852985,
+        "versus_official_decoder_ratio_single_repeat": 1.1082543067520139,
+        "versus_official_total_ratio_single_repeat": 1.078616639159063,
+        "encoder_decoder_rtf": 0.024611524673672284,
+        "decoder_rows": 1304,
+        "extra_decoder_rows": 110
+      }
+    }
+  },
+  "dev": {
+    "clips": 9,
+    "words": 174,
+    "baseline_errors": 42,
+    "baseline_wer": 0.2413793103448276,
+    "audio_seconds": 65.0068125,
+    "primary_verified": true,
+    "encoder_seconds": 0.6045862830014812,
+    "no_branch_decoder_seconds": 1.0850674109969987,
+    "official_decoder_seconds_single_repeat": 1.0574822210001003,
+    "source_clusters": 3,
+    "methods": {
+      "no_branch": {
+        "forks": 0,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {},
+        "alternative_status": {},
+        "rejoin_fraction": null,
+        "branch_tokens_mean": null,
+        "branch_tokens_median": null,
+        "branch_tokens_p95": null,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 42,
+        "oracle_wer": 0.2413793103448276,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 1.0850674109969987,
+        "decoder_ratio": 1.0,
+        "decoder_ratio_cluster_ci95": [
+          1.0,
+          1.0
+        ],
+        "encoder_decoder_ratio": 1.0,
+        "versus_official_decoder_ratio_single_repeat": 1.026085724609923,
+        "versus_official_total_ratio_single_repeat": 1.0165969031544033,
+        "encoder_decoder_rtf": 0.025991948059266558,
+        "decoder_rows": 204,
+        "extra_decoder_rows": 0
+      },
+      "probability": {
+        "forks": 19,
+        "alternatives": 9,
+        "alternative_clips": 6,
+        "stop_reasons": {
+          "rejoined": 19
+        },
+        "alternative_status": {
+          "normalization_equivalent": 1,
+          "recorded": 9,
+          "nonlexical_fork": 6,
+          "changed_left_boundary": 2,
+          "invalid_or_empty": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.9473684210526314,
+        "branch_tokens_median": 3.0,
+        "branch_tokens_p95": 5.0,
+        "shared_word_suffix_alternatives": 2,
+        "oracle_errors": 37,
+        "oracle_wer": 0.21264367816091953,
+        "oracle_gain": 5,
+        "oracle_delta_pp_ci95": [
+          -4.761904761904762,
+          -2.083333333333333
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 4,
+        "individually_improving_alternatives": 4,
+        "decoder_seconds": 1.165955208003652,
+        "decoder_ratio": 1.0745463334230365,
+        "decoder_ratio_cluster_ci95": [
+          1.0173882709006916,
+          1.214231205215683
+        ],
+        "encoder_decoder_ratio": 1.0478724115444251,
+        "versus_official_decoder_ratio_single_repeat": 1.1025766531573125,
+        "versus_official_total_ratio_single_repeat": 1.065263848476999,
+        "encoder_decoder_rtf": 0.027236245293601087,
+        "decoder_rows": 241,
+        "extra_decoder_rows": 37
+      },
+      "gap_020": {
+        "forks": 17,
+        "alternatives": 7,
+        "alternative_clips": 5,
+        "stop_reasons": {
+          "rejoined": 17
+        },
+        "alternative_status": {
+          "changed_left_boundary": 3,
+          "nonlexical_fork": 6,
+          "recorded": 7,
+          "invalid_or_empty": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 3.176470588235294,
+        "branch_tokens_median": 3.0,
+        "branch_tokens_p95": 5.0,
+        "shared_word_suffix_alternatives": 3,
+        "oracle_errors": 37,
+        "oracle_wer": 0.21264367816091953,
+        "oracle_gain": 5,
+        "oracle_delta_pp_ci95": [
+          -3.571428571428571,
+          -2.083333333333333
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 4,
+        "individually_improving_alternatives": 4,
+        "decoder_seconds": 1.2646808499994222,
+        "decoder_ratio": 1.1655320555958715,
+        "decoder_ratio_cluster_ci95": [
+          1.0567683527148806,
+          1.297921875074982
+        ],
+        "encoder_decoder_ratio": 1.1063019242584422,
+        "versus_official_decoder_ratio_single_repeat": 1.195935803822183,
+        "versus_official_total_ratio_single_repeat": 1.1246631101548898,
+        "encoder_decoder_rtf": 0.028754942153192076,
+        "decoder_rows": 241,
+        "extra_decoder_rows": 37
+      },
+      "gap_rate_matched": {
+        "forks": 20,
+        "alternatives": 9,
+        "alternative_clips": 6,
+        "stop_reasons": {
+          "rejoined": 20
+        },
+        "alternative_status": {
+          "recorded": 9,
+          "nonlexical_fork": 7,
+          "changed_left_boundary": 3,
+          "invalid_or_empty": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 3.05,
+        "branch_tokens_median": 3.0,
+        "branch_tokens_p95": 5.0,
+        "shared_word_suffix_alternatives": 2,
+        "oracle_errors": 37,
+        "oracle_wer": 0.21264367816091953,
+        "oracle_gain": 5,
+        "oracle_delta_pp_ci95": [
+          -4.761904761904762,
+          -2.083333333333333
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 4,
+        "individually_improving_alternatives": 4,
+        "decoder_seconds": 1.2293232429983618,
+        "decoder_ratio": 1.1329464239174005,
+        "decoder_ratio_cluster_ci95": [
+          1.066617683831818,
+          1.2980412234038756
+        ],
+        "encoder_decoder_ratio": 1.0853759752745482,
+        "versus_official_decoder_ratio_single_repeat": 1.1625001523295069,
+        "versus_official_total_ratio_single_repeat": 1.103389855222296,
+        "encoder_decoder_rtf": 0.02821103597411184,
+        "decoder_rows": 245,
+        "extra_decoder_rows": 41
+      }
+    }
+  },
+  "eval": {
+    "clips": 27,
+    "words": 780,
+    "baseline_errors": 76,
+    "baseline_wer": 0.09743589743589744,
+    "audio_seconds": 286.1593125,
+    "primary_verified": true,
+    "encoder_seconds": 1.589142119999451,
+    "no_branch_decoder_seconds": 4.969402735006952,
+    "official_decoder_seconds_single_repeat": 4.761584132005737,
+    "source_clusters": 6,
+    "methods": {
+      "gap_rate_matched": {
+        "forks": 48,
+        "alternatives": 20,
+        "alternative_clips": 15,
+        "stop_reasons": {
+          "rejoined": 48
+        },
+        "alternative_status": {
+          "nonlexical_fork": 12,
+          "recorded": 20,
+          "normalization_equivalent": 7,
+          "changed_left_boundary": 6,
+          "invalid_or_empty": 3
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.4375,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 4.299999999999997,
+        "shared_word_suffix_alternatives": 1,
+        "oracle_errors": 70,
+        "oracle_wer": 0.08974358974358974,
+        "oracle_gain": 6,
+        "oracle_delta_pp_ci95": [
+          -2.4166488184479187,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 21,
+          "matched_terms": 18,
+          "missed_terms": 3,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 3,
+        "individually_improving_alternatives": 5,
+        "decoder_seconds": 5.219682103996092,
+        "decoder_ratio": 1.0503640743838385,
+        "decoder_ratio_cluster_ci95": [
+          1.0344356026198682,
+          1.0721707107428131
+        ],
+        "encoder_decoder_ratio": 1.0381608076977764,
+        "versus_official_decoder_ratio_single_repeat": 1.0962070519580192,
+        "versus_official_total_ratio_single_repeat": 1.0721331630135553,
+        "encoder_decoder_rtf": 0.023793823672942825,
+        "decoder_rows": 1059,
+        "extra_decoder_rows": 69
+      },
+      "no_branch": {
+        "forks": 0,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {},
+        "alternative_status": {},
+        "rejoin_fraction": null,
+        "branch_tokens_mean": null,
+        "branch_tokens_median": null,
+        "branch_tokens_p95": null,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 76,
+        "oracle_wer": 0.09743589743589744,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 21,
+          "matched_terms": 17,
+          "missed_terms": 4,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 4.969402735006952,
+        "decoder_ratio": 1.0,
+        "decoder_ratio_cluster_ci95": [
+          1.0,
+          1.0
+        ],
+        "encoder_decoder_ratio": 1.0,
+        "versus_official_decoder_ratio_single_repeat": 1.0436448453371494,
+        "versus_official_total_ratio_single_repeat": 1.032723596444674,
+        "encoder_decoder_rtf": 0.022919208177110795,
+        "decoder_rows": 990,
+        "extra_decoder_rows": 0
+      },
+      "probability": {
+        "forks": 48,
+        "alternatives": 22,
+        "alternative_clips": 15,
+        "stop_reasons": {
+          "rejoined": 48
+        },
+        "alternative_status": {
+          "nonlexical_fork": 12,
+          "recorded": 22,
+          "normalization_equivalent": 6,
+          "changed_left_boundary": 4,
+          "invalid_or_empty": 4
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.5833333333333335,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 4.649999999999999,
+        "shared_word_suffix_alternatives": 2,
+        "oracle_errors": 73,
+        "oracle_wer": 0.09358974358974359,
+        "oracle_gain": 3,
+        "oracle_delta_pp_ci95": [
+          -0.9666595273791675,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 21,
+          "matched_terms": 18,
+          "missed_terms": 3,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 2,
+        "individually_improving_alternatives": 2,
+        "decoder_seconds": 5.212988673005384,
+        "decoder_ratio": 1.04901714571904,
+        "decoder_ratio_cluster_ci95": [
+          0.9973460271763865,
+          1.0861464258840603
+        ],
+        "encoder_decoder_ratio": 1.037140241224773,
+        "versus_official_decoder_ratio_single_repeat": 1.0948013367999654,
+        "versus_official_total_ratio_single_repeat": 1.0710791999351443,
+        "encoder_decoder_rtf": 0.02377043309748948,
+        "decoder_rows": 1066,
+        "extra_decoder_rows": 76
+      },
+      "gap_020": {
+        "forks": 30,
+        "alternatives": 10,
+        "alternative_clips": 8,
+        "stop_reasons": {
+          "rejoined": 30
+        },
+        "alternative_status": {
+          "nonlexical_fork": 8,
+          "recorded": 10,
+          "normalization_equivalent": 3,
+          "changed_left_boundary": 5,
+          "invalid_or_empty": 4
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.533333333333333,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 4.099999999999994,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 73,
+        "oracle_wer": 0.09358974358974359,
+        "oracle_gain": 3,
+        "oracle_delta_pp_ci95": [
+          -0.9666595273791675,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 21,
+          "matched_terms": 18,
+          "missed_terms": 3,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 2,
+        "individually_improving_alternatives": 2,
+        "decoder_seconds": 5.1383731629994145,
+        "decoder_ratio": 1.0340021602198088,
+        "decoder_ratio_cluster_ci95": [
+          1.0139157682852664,
+          1.0681832554520645
+        ],
+        "encoder_decoder_ratio": 1.0257634020545703,
+        "versus_official_decoder_ratio_single_repeat": 1.0791310245808807,
+        "versus_official_total_ratio_single_repeat": 1.0593300696711199,
+        "encoder_decoder_rtf": 0.02350968495215009,
+        "decoder_rows": 1036,
+        "extra_decoder_rows": 46
+      }
+    }
+  },
+  "libri_clean_global0": {
+    "clips": 3,
+    "words": 54,
+    "baseline_errors": 10,
+    "baseline_wer": 0.18518518518518517,
+    "audio_seconds": 18.005000000000003,
+    "primary_verified": true,
+    "encoder_seconds": 0.15991187499821535,
+    "no_branch_decoder_seconds": 0.3279283669999131,
+    "official_decoder_seconds_single_repeat": 0.32830701599959866,
+    "source_clusters": 3,
+    "methods": {
+      "probability": {
+        "forks": 5,
+        "alternatives": 4,
+        "alternative_clips": 2,
+        "stop_reasons": {
+          "rejoined": 5
+        },
+        "alternative_status": {
+          "recorded": 4,
+          "nonlexical_fork": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.8,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 4.6,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 9,
+        "oracle_wer": 0.16666666666666666,
+        "oracle_gain": 1,
+        "oracle_delta_pp_ci95": [
+          -7.142857142857142,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 1,
+        "individually_improving_alternatives": 1,
+        "decoder_seconds": 0.34929045399803726,
+        "decoder_ratio": 1.0651425407126485,
+        "decoder_ratio_cluster_ci95": [
+          1.0189439144222692,
+          1.1674832680856628
+        ],
+        "encoder_decoder_ratio": 1.043789103807074,
+        "versus_official_decoder_ratio_single_repeat": 1.0639140712072515,
+        "versus_official_total_ratio_single_repeat": 1.0429795699948294,
+        "encoder_decoder_rtf": 0.028281162399125384,
+        "decoder_rows": 78,
+        "extra_decoder_rows": 9
+      },
+      "gap_020": {
+        "forks": 4,
+        "alternatives": 3,
+        "alternative_clips": 1,
+        "stop_reasons": {
+          "rejoined": 4
+        },
+        "alternative_status": {
+          "recorded": 3,
+          "nonlexical_fork": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 3.5,
+        "branch_tokens_median": 3.5,
+        "branch_tokens_p95": 5.0,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 9,
+        "oracle_wer": 0.16666666666666666,
+        "oracle_gain": 1,
+        "oracle_delta_pp_ci95": [
+          -7.142857142857142,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 1,
+        "individually_improving_alternatives": 1,
+        "decoder_seconds": 0.36926385299921094,
+        "decoder_ratio": 1.1260503517199802,
+        "decoder_ratio_cluster_ci95": [
+          1.0370189429719512,
+          1.3315618763195263
+        ],
+        "encoder_decoder_ratio": 1.0847316035880787,
+        "versus_official_decoder_ratio_single_repeat": 1.1247516349137734,
+        "versus_official_total_ratio_single_repeat": 1.0838903159111795,
+        "encoder_decoder_rtf": 0.029390487531098373,
+        "decoder_rows": 79,
+        "extra_decoder_rows": 10
+      },
+      "gap_rate_matched": {
+        "forks": 5,
+        "alternatives": 4,
+        "alternative_clips": 2,
+        "stop_reasons": {
+          "rejoined": 5
+        },
+        "alternative_status": {
+          "recorded": 4,
+          "nonlexical_fork": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.8,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 4.6,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 9,
+        "oracle_wer": 0.16666666666666666,
+        "oracle_gain": 1,
+        "oracle_delta_pp_ci95": [
+          -7.142857142857142,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 1,
+        "individually_improving_alternatives": 1,
+        "decoder_seconds": 0.37223903100129974,
+        "decoder_ratio": 1.1351229977655406,
+        "decoder_ratio_cluster_ci95": [
+          1.0221094426581379,
+          1.2647291347207252
+        ],
+        "encoder_decoder_ratio": 1.090830276362393,
+        "versus_official_decoder_ratio_single_repeat": 1.1338138171307153,
+        "versus_official_total_ratio_single_repeat": 1.089984258724429,
+        "encoder_decoder_rtf": 0.02955572929739045,
+        "decoder_rows": 78,
+        "extra_decoder_rows": 9
+      },
+      "no_branch": {
+        "forks": 0,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {},
+        "alternative_status": {},
+        "rejoin_fraction": null,
+        "branch_tokens_mean": null,
+        "branch_tokens_median": null,
+        "branch_tokens_p95": null,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 10,
+        "oracle_wer": 0.18518518518518517,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.3279283669999131,
+        "decoder_ratio": 1.0,
+        "decoder_ratio_cluster_ci95": [
+          1.0,
+          1.0
+        ],
+        "encoder_decoder_ratio": 1.0,
+        "versus_official_decoder_ratio_single_repeat": 0.9988466618706497,
+        "versus_official_total_ratio_single_repeat": 0.9992244277993593,
+        "encoder_decoder_rtf": 0.027094709358407576,
+        "decoder_rows": 69,
+        "extra_decoder_rows": 0
+      }
+    }
+  },
+  "libri_clean_global10": {
+    "clips": 3,
+    "words": 54,
+    "baseline_errors": 5,
+    "baseline_wer": 0.09259259259259259,
+    "audio_seconds": 18.005000000000003,
+    "primary_verified": true,
+    "encoder_seconds": 0.1637825130001147,
+    "no_branch_decoder_seconds": 0.3521461799991812,
+    "official_decoder_seconds_single_repeat": 0.3367999160018371,
+    "source_clusters": 3,
+    "methods": {
+      "no_branch": {
+        "forks": 0,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {},
+        "alternative_status": {},
+        "rejoin_fraction": null,
+        "branch_tokens_mean": null,
+        "branch_tokens_median": null,
+        "branch_tokens_p95": null,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 5,
+        "oracle_wer": 0.09259259259259259,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.3521461799991812,
+        "decoder_ratio": 1.0,
+        "decoder_ratio_cluster_ci95": [
+          1.0,
+          1.0
+        ],
+        "encoder_decoder_ratio": 1.0,
+        "versus_official_decoder_ratio_single_repeat": 1.0455649282206483,
+        "versus_official_total_ratio_single_repeat": 1.03065681715585,
+        "encoder_decoder_rtf": 0.028654745515095576,
+        "decoder_rows": 73,
+        "extra_decoder_rows": 0
+      },
+      "probability": {
+        "forks": 5,
+        "alternatives": 1,
+        "alternative_clips": 1,
+        "stop_reasons": {
+          "rejoined": 5
+        },
+        "alternative_status": {
+          "normalization_equivalent": 1,
+          "recorded": 1,
+          "nonlexical_fork": 3
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 3.0,
+        "branch_tokens_median": 3.0,
+        "branch_tokens_p95": 4.6,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 4,
+        "oracle_wer": 0.07407407407407407,
+        "oracle_gain": 1,
+        "oracle_delta_pp_ci95": [
+          -7.142857142857142,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 1,
+        "individually_improving_alternatives": 1,
+        "decoder_seconds": 0.3818998680017103,
+        "decoder_ratio": 1.0844924343708577,
+        "decoder_ratio_cluster_ci95": [
+          0.980506722705852,
+          1.2930755780679157
+        ],
+        "encoder_decoder_ratio": 1.057670155597587,
+        "versus_official_decoder_ratio_single_repeat": 1.133907254298802,
+        "versus_official_total_ratio_single_repeat": 1.0900949561689415,
+        "encoder_decoder_rtf": 0.030307269147560396,
+        "decoder_rows": 83,
+        "extra_decoder_rows": 10
+      },
+      "gap_020": {
+        "forks": 4,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {
+          "rejoined": 4
+        },
+        "alternative_status": {
+          "changed_left_boundary": 1,
+          "nonlexical_fork": 3
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 3.75,
+        "branch_tokens_median": 3.5,
+        "branch_tokens_p95": 4.85,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 5,
+        "oracle_wer": 0.09259259259259259,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.39124764500047604,
+        "decoder_ratio": 1.111037595243503,
+        "decoder_ratio_cluster_ci95": [
+          0.9174594421758938,
+          1.3929851284732433
+        ],
+        "encoder_decoder_ratio": 1.0757885063030372,
+        "versus_official_decoder_ratio_single_repeat": 1.161661943521215,
+        "versus_official_total_ratio_single_repeat": 1.1087687578391343,
+        "encoder_decoder_rtf": 0.030826445876178322,
+        "decoder_rows": 84,
+        "extra_decoder_rows": 11
+      },
+      "gap_rate_matched": {
+        "forks": 5,
+        "alternatives": 1,
+        "alternative_clips": 1,
+        "stop_reasons": {
+          "rejoined": 5
+        },
+        "alternative_status": {
+          "recorded": 1,
+          "nonlexical_fork": 4
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 3.6,
+        "branch_tokens_median": 3.0,
+        "branch_tokens_p95": 5.0,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 4,
+        "oracle_wer": 0.07407407407407407,
+        "oracle_gain": 1,
+        "oracle_delta_pp_ci95": [
+          -7.142857142857142,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 1,
+        "individually_improving_alternatives": 1,
+        "decoder_seconds": 0.3915600430009363,
+        "decoder_ratio": 1.1119247211537173,
+        "decoder_ratio_cluster_ci95": [
+          0.9591754826460007,
+          1.3755024688835467
+        ],
+        "encoder_decoder_ratio": 1.0763940124605724,
+        "versus_official_decoder_ratio_single_repeat": 1.1625894912598507,
+        "versus_official_total_ratio_single_repeat": 1.1093928268882278,
+        "encoder_decoder_rtf": 0.03084379650103032,
+        "decoder_rows": 86,
+        "extra_decoder_rows": 13
+      }
+    }
+  },
+  "libri_clean_local0": {
+    "clips": 3,
+    "words": 54,
+    "baseline_errors": 4,
+    "baseline_wer": 0.07407407407407407,
+    "audio_seconds": 18.005000000000003,
+    "primary_verified": true,
+    "encoder_seconds": 0.15498065300016606,
+    "no_branch_decoder_seconds": 0.3304298460006976,
+    "official_decoder_seconds_single_repeat": 0.33714703700024984,
+    "source_clusters": 3,
+    "methods": {
+      "gap_020": {
+        "forks": 2,
+        "alternatives": 1,
+        "alternative_clips": 1,
+        "stop_reasons": {
+          "rejoined": 2
+        },
+        "alternative_status": {
+          "nonlexical_fork": 1,
+          "recorded": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 3.0,
+        "branch_tokens_median": 3.0,
+        "branch_tokens_p95": 3.9,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 4,
+        "oracle_wer": 0.07407407407407407,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.34809487299935427,
+        "decoder_ratio": 1.0534607488169194,
+        "decoder_ratio_cluster_ci95": [
+          0.9809621705382205,
+          1.167487182774759
+        ],
+        "encoder_decoder_ratio": 1.0363919343216044,
+        "versus_official_decoder_ratio_single_repeat": 1.0324719923286656,
+        "versus_official_total_ratio_single_repeat": 1.0222459256440035,
+        "encoder_decoder_rtf": 0.027940878978035003,
+        "decoder_rows": 75,
+        "extra_decoder_rows": 4
+      },
+      "gap_rate_matched": {
+        "forks": 3,
+        "alternatives": 2,
+        "alternative_clips": 2,
+        "stop_reasons": {
+          "rejoined": 3
+        },
+        "alternative_status": {
+          "recorded": 2,
+          "nonlexical_fork": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 3.0,
+        "branch_tokens_median": 3.0,
+        "branch_tokens_p95": 3.9,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 4,
+        "oracle_wer": 0.07407407407407407,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.3577488889968663,
+        "decoder_ratio": 1.0826772863493421,
+        "decoder_ratio_cluster_ci95": [
+          0.9879270357958788,
+          1.249484288906243
+        ],
+        "encoder_decoder_ratio": 1.0562802886472387,
+        "versus_official_decoder_ratio_single_repeat": 1.0611064305352362,
+        "versus_official_total_ratio_single_repeat": 1.0418628181572125,
+        "encoder_decoder_rtf": 0.02847706425976297,
+        "decoder_rows": 77,
+        "extra_decoder_rows": 6
+      },
+      "no_branch": {
+        "forks": 0,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {},
+        "alternative_status": {},
+        "rejoin_fraction": null,
+        "branch_tokens_mean": null,
+        "branch_tokens_median": null,
+        "branch_tokens_p95": null,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 4,
+        "oracle_wer": 0.07407407407407407,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.3304298460006976,
+        "decoder_ratio": 1.0,
+        "decoder_ratio_cluster_ci95": [
+          1.0,
+          1.0
+        ],
+        "encoder_decoder_ratio": 1.0,
+        "versus_official_decoder_ratio_single_repeat": 0.9800763754019073,
+        "versus_official_total_ratio_single_repeat": 0.9863507151984344,
+        "encoder_decoder_rtf": 0.026959761121958543,
+        "decoder_rows": 71,
+        "extra_decoder_rows": 0
+      },
+      "probability": {
+        "forks": 3,
+        "alternatives": 2,
+        "alternative_clips": 2,
+        "stop_reasons": {
+          "rejoined": 3
+        },
+        "alternative_status": {
+          "recorded": 2,
+          "nonlexical_fork": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 3.0,
+        "branch_tokens_median": 3.0,
+        "branch_tokens_p95": 3.9,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 4,
+        "oracle_wer": 0.07407407407407407,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.35536618900005124,
+        "decoder_ratio": 1.075466375998314,
+        "decoder_ratio_cluster_ci95": [
+          0.9897082193300135,
+          1.1770145315120668
+        ],
+        "encoder_decoder_ratio": 1.051371659761544,
+        "versus_official_decoder_ratio_single_repeat": 1.0540391876550523,
+        "versus_official_total_ratio_single_repeat": 1.037021188545164,
+        "encoder_decoder_rtf": 0.0283447287975683,
+        "decoder_rows": 77,
+        "extra_decoder_rows": 6
+      }
+    }
+  },
+  "libri_other_global0": {
+    "clips": 3,
+    "words": 51,
+    "baseline_errors": 6,
+    "baseline_wer": 0.11764705882352941,
+    "audio_seconds": 18.98,
+    "primary_verified": true,
+    "encoder_seconds": 0.15519686000152433,
+    "no_branch_decoder_seconds": 0.27944846299942583,
+    "official_decoder_seconds_single_repeat": 0.27470959900165326,
+    "source_clusters": 3,
+    "methods": {
+      "gap_020": {
+        "forks": 6,
+        "alternatives": 3,
+        "alternative_clips": 3,
+        "stop_reasons": {
+          "rejoined": 6
+        },
+        "alternative_status": {
+          "recorded": 3,
+          "normalization_equivalent": 1,
+          "nonlexical_fork": 1,
+          "changed_left_boundary": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.1666666666666665,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 2.75,
+        "shared_word_suffix_alternatives": 1,
+        "oracle_errors": 5,
+        "oracle_wer": 0.09803921568627451,
+        "oracle_gain": 1,
+        "oracle_delta_pp_ci95": [
+          -6.25,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 1,
+        "individually_improving_alternatives": 1,
+        "decoder_seconds": 0.3114048279985582,
+        "decoder_ratio": 1.1143551288711078,
+        "decoder_ratio_cluster_ci95": [
+          1.093886263107186,
+          1.1243174016771469
+        ],
+        "encoder_decoder_ratio": 1.0735228548612785,
+        "versus_official_decoder_ratio_single_repeat": 1.1335782554750993,
+        "versus_official_total_ratio_single_repeat": 1.0853563100261159,
+        "encoder_decoder_rtf": 0.02458386132771773,
+        "decoder_rows": 70,
+        "extra_decoder_rows": 7
+      },
+      "gap_rate_matched": {
+        "forks": 7,
+        "alternatives": 3,
+        "alternative_clips": 3,
+        "stop_reasons": {
+          "rejoined": 7
+        },
+        "alternative_status": {
+          "normalization_equivalent": 2,
+          "recorded": 3,
+          "nonlexical_fork": 1,
+          "changed_left_boundary": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.142857142857143,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 2.6999999999999993,
+        "shared_word_suffix_alternatives": 1,
+        "oracle_errors": 5,
+        "oracle_wer": 0.09803921568627451,
+        "oracle_gain": 1,
+        "oracle_delta_pp_ci95": [
+          -6.25,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 1,
+        "individually_improving_alternatives": 1,
+        "decoder_seconds": 0.3072360270016361,
+        "decoder_ratio": 1.0994371688573839,
+        "decoder_ratio_cluster_ci95": [
+          1.0838112838096288,
+          1.16196432525709
+        ],
+        "encoder_decoder_ratio": 1.063931584056524,
+        "versus_official_decoder_ratio_single_repeat": 1.1184029539491522,
+        "versus_official_total_ratio_single_repeat": 1.075659314529495,
+        "encoder_decoder_rtf": 0.024364219547057978,
+        "decoder_rows": 71,
+        "extra_decoder_rows": 8
+      },
+      "no_branch": {
+        "forks": 0,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {},
+        "alternative_status": {},
+        "rejoin_fraction": null,
+        "branch_tokens_mean": null,
+        "branch_tokens_median": null,
+        "branch_tokens_p95": null,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 6,
+        "oracle_wer": 0.11764705882352941,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.27944846299942583,
+        "decoder_ratio": 1.0,
+        "decoder_ratio_cluster_ci95": [
+          1.0,
+          1.0
+        ],
+        "encoder_decoder_ratio": 1.0,
+        "versus_official_decoder_ratio_single_repeat": 1.0172504492562127,
+        "versus_official_total_ratio_single_repeat": 1.0110230118634658,
+        "encoder_decoder_rtf": 0.02290017507908062,
+        "decoder_rows": 63,
+        "extra_decoder_rows": 0
+      },
+      "probability": {
+        "forks": 7,
+        "alternatives": 4,
+        "alternative_clips": 3,
+        "stop_reasons": {
+          "rejoined": 7
+        },
+        "alternative_status": {
+          "normalization_equivalent": 2,
+          "recorded": 4,
+          "changed_left_boundary": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.142857142857143,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 2.6999999999999993,
+        "shared_word_suffix_alternatives": 1,
+        "oracle_errors": 5,
+        "oracle_wer": 0.09803921568627451,
+        "oracle_gain": 1,
+        "oracle_delta_pp_ci95": [
+          -6.25,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 1,
+        "individually_improving_alternatives": 1,
+        "decoder_seconds": 0.31890060099976836,
+        "decoder_ratio": 1.141178582901791,
+        "decoder_ratio_cluster_ci95": [
+          1.1021403820486515,
+          1.1650383670679207
+        ],
+        "encoder_decoder_ratio": 1.0907685782236205,
+        "versus_official_decoder_ratio_single_repeat": 1.1608644261384151,
+        "versus_official_total_ratio_single_repeat": 1.102792133201675,
+        "encoder_decoder_rtf": 0.02497879141208075,
+        "decoder_rows": 71,
+        "extra_decoder_rows": 8
+      }
+    }
+  },
+  "libri_other_global10": {
+    "clips": 3,
+    "words": 51,
+    "baseline_errors": 2,
+    "baseline_wer": 0.0392156862745098,
+    "audio_seconds": 18.98,
+    "primary_verified": true,
+    "encoder_seconds": 0.16673300499860488,
+    "no_branch_decoder_seconds": 0.3138574469994637,
+    "official_decoder_seconds_single_repeat": 0.3063106979989243,
+    "source_clusters": 3,
+    "methods": {
+      "probability": {
+        "forks": 3,
+        "alternatives": 2,
+        "alternative_clips": 1,
+        "stop_reasons": {
+          "rejoined": 3
+        },
+        "alternative_status": {
+          "normalization_equivalent": 1,
+          "recorded": 2
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 3.6666666666666665,
+        "branch_tokens_median": 4.0,
+        "branch_tokens_p95": 4.9,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 2,
+        "oracle_wer": 0.0392156862745098,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.3411927180004568,
+        "decoder_ratio": 1.08709454327856,
+        "decoder_ratio_cluster_ci95": [
+          0.9762619742987113,
+          1.1518126302180578
+        ],
+        "encoder_decoder_ratio": 1.056878514517602,
+        "versus_official_decoder_ratio_single_repeat": 1.1138779031532715,
+        "versus_official_total_ratio_single_repeat": 1.0737395293088061,
+        "encoder_decoder_rtf": 0.026761102370867318,
+        "decoder_rows": 78,
+        "extra_decoder_rows": 8
+      },
+      "gap_020": {
+        "forks": 1,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {
+          "rejoined": 1
+        },
+        "alternative_status": {
+          "normalization_equivalent": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 5.0,
+        "branch_tokens_median": 5.0,
+        "branch_tokens_p95": 5.0,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 2,
+        "oracle_wer": 0.0392156862745098,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.3212502670012327,
+        "decoder_ratio": 1.0235547063561683,
+        "decoder_ratio_cluster_ci95": [
+          0.9556595871623954,
+          1.0493849602050382
+        ],
+        "encoder_decoder_ratio": 1.015382785844024,
+        "versus_official_decoder_ratio_single_repeat": 1.048772599520376,
+        "versus_official_total_ratio_single_repeat": 1.0315817944677015,
+        "encoder_decoder_rtf": 0.025710393677546763,
+        "decoder_rows": 74,
+        "extra_decoder_rows": 4
+      },
+      "gap_rate_matched": {
+        "forks": 3,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {
+          "rejoined": 3
+        },
+        "alternative_status": {
+          "normalization_equivalent": 2,
+          "nonlexical_fork": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 3.0,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 4.699999999999999,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 2,
+        "oracle_wer": 0.0392156862745098,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.3391455950004456,
+        "decoder_ratio": 1.080572082143474,
+        "decoder_ratio_cluster_ci95": [
+          1.02350732142233,
+          1.098384020598131
+        ],
+        "encoder_decoder_ratio": 1.0526189147034564,
+        "versus_official_decoder_ratio_single_repeat": 1.1071947444735888,
+        "versus_official_total_ratio_single_repeat": 1.0694119735522467,
+        "encoder_decoder_rtf": 0.02665324552155166,
+        "decoder_rows": 76,
+        "extra_decoder_rows": 6
+      },
+      "no_branch": {
+        "forks": 0,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {},
+        "alternative_status": {},
+        "rejoin_fraction": null,
+        "branch_tokens_mean": null,
+        "branch_tokens_median": null,
+        "branch_tokens_p95": null,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 2,
+        "oracle_wer": 0.0392156862745098,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.3138574469994637,
+        "decoder_ratio": 1.0,
+        "decoder_ratio_cluster_ci95": [
+          1.0,
+          1.0
+        ],
+        "encoder_decoder_ratio": 1.0,
+        "versus_official_decoder_ratio_single_repeat": 1.024637562611561,
+        "versus_official_total_ratio_single_repeat": 1.0159535978445924,
+        "encoder_decoder_rtf": 0.02532088788187927,
+        "decoder_rows": 70,
+        "extra_decoder_rows": 0
+      }
+    }
+  },
+  "libri_other_local0": {
+    "clips": 3,
+    "words": 51,
+    "baseline_errors": 1,
+    "baseline_wer": 0.0196078431372549,
+    "audio_seconds": 18.98,
+    "primary_verified": true,
+    "encoder_seconds": 0.15302123200126516,
+    "no_branch_decoder_seconds": 0.3134274190015276,
+    "official_decoder_seconds_single_repeat": 0.304103380000015,
+    "source_clusters": 3,
+    "methods": {
+      "gap_rate_matched": {
+        "forks": 3,
+        "alternatives": 1,
+        "alternative_clips": 1,
+        "stop_reasons": {
+          "rejoined": 3
+        },
+        "alternative_status": {
+          "normalization_equivalent": 1,
+          "recorded": 1,
+          "changed_left_boundary": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 3.0,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 4.699999999999999,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 1,
+        "oracle_wer": 0.0196078431372549,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.33346963899930415,
+        "decoder_ratio": 1.0639453308253126,
+        "decoder_ratio_cluster_ci95": [
+          0.9864392824796357,
+          1.0911930520066442
+        ],
+        "encoder_decoder_ratio": 1.0429676877716096,
+        "versus_official_decoder_ratio_single_repeat": 1.0965666971517636,
+        "versus_official_total_ratio_single_repeat": 1.064241255509574,
+        "encoder_decoder_rtf": 0.025631763487911977,
+        "decoder_rows": 76,
+        "extra_decoder_rows": 6
+      },
+      "no_branch": {
+        "forks": 0,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {},
+        "alternative_status": {},
+        "rejoin_fraction": null,
+        "branch_tokens_mean": null,
+        "branch_tokens_median": null,
+        "branch_tokens_p95": null,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 1,
+        "oracle_wer": 0.0196078431372549,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.3134274190015276,
+        "decoder_ratio": 1.0,
+        "decoder_ratio_cluster_ci95": [
+          1.0,
+          1.0
+        ],
+        "encoder_decoder_ratio": 1.0,
+        "versus_official_decoder_ratio_single_repeat": 1.030660754252426,
+        "versus_official_total_ratio_single_repeat": 1.0203971493914803,
+        "encoder_decoder_rtf": 0.024575798261474855,
+        "decoder_rows": 70,
+        "extra_decoder_rows": 0
+      },
+      "probability": {
+        "forks": 2,
+        "alternatives": 1,
+        "alternative_clips": 1,
+        "stop_reasons": {
+          "rejoined": 2
+        },
+        "alternative_status": {
+          "normalization_equivalent": 1,
+          "recorded": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 3.5,
+        "branch_tokens_median": 3.5,
+        "branch_tokens_p95": 4.85,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 1,
+        "oracle_wer": 0.0196078431372549,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.33291299500160676,
+        "decoder_ratio": 1.0621693407110122,
+        "decoder_ratio_cluster_ci95": [
+          0.9697155146495801,
+          1.1247502271343681
+        ],
+        "encoder_decoder_ratio": 1.0417743216926196,
+        "versus_official_decoder_ratio_single_repeat": 1.094736253841014,
+        "versus_official_total_ratio_single_repeat": 1.0630235481643922,
+        "encoder_decoder_rtf": 0.02560243556390263,
+        "decoder_rows": 75,
+        "extra_decoder_rows": 5
+      },
+      "gap_020": {
+        "forks": 1,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {
+          "rejoined": 1
+        },
+        "alternative_status": {
+          "normalization_equivalent": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 5.0,
+        "branch_tokens_median": 5.0,
+        "branch_tokens_p95": 5.0,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 1,
+        "oracle_wer": 0.0196078431372549,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.3310727220014087,
+        "decoder_ratio": 1.056297892048159,
+        "decoder_ratio_cluster_ci95": [
+          0.9924617823811807,
+          1.0719968038338876
+        ],
+        "encoder_decoder_ratio": 1.0378290364050715,
+        "versus_official_decoder_ratio_single_repeat": 1.0886847821336032,
+        "versus_official_total_ratio_single_repeat": 1.0589977903034418,
+        "encoder_decoder_rtf": 0.025505477028591877,
+        "decoder_rows": 74,
+        "extra_decoder_rows": 4
+      }
+    }
+  },
+  "medical_lessons_global0": {
+    "clips": 3,
+    "words": 138,
+    "baseline_errors": 23,
+    "baseline_wer": 0.16666666666666666,
+    "audio_seconds": 55.760000000000005,
+    "primary_verified": true,
+    "encoder_seconds": 0.17392616299912333,
+    "no_branch_decoder_seconds": 0.7997218020009313,
+    "official_decoder_seconds_single_repeat": 0.7591417109997565,
+    "source_clusters": 1,
+    "methods": {
+      "gap_rate_matched": {
+        "forks": 8,
+        "alternatives": 5,
+        "alternative_clips": 3,
+        "stop_reasons": {
+          "rejoined": 8
+        },
+        "alternative_status": {
+          "changed_left_boundary": 2,
+          "recorded": 5,
+          "invalid_or_empty": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.5,
+        "branch_tokens_median": 2.5,
+        "branch_tokens_p95": 3.0,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 22,
+        "oracle_wer": 0.15942028985507245,
+        "oracle_gain": 1,
+        "oracle_delta_pp_ci95": [
+          null,
+          null
+        ],
+        "oracle_terms": {
+          "reference_terms": 7,
+          "matched_terms": 4,
+          "missed_terms": 3,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 1,
+        "individually_improving_alternatives": 1,
+        "decoder_seconds": 0.8344125109979359,
+        "decoder_ratio": 1.0433784710010496,
+        "decoder_ratio_cluster_ci95": [
+          null,
+          null
+        ],
+        "encoder_decoder_ratio": 1.0356296220441468,
+        "versus_official_decoder_ratio_single_repeat": 1.0991525019736448,
+        "versus_official_total_ratio_single_repeat": 1.0806702299968691,
+        "encoder_decoder_rtf": 0.018083548672831046,
+        "decoder_rows": 172,
+        "extra_decoder_rows": 12
+      },
+      "no_branch": {
+        "forks": 0,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {},
+        "alternative_status": {},
+        "rejoin_fraction": null,
+        "branch_tokens_mean": null,
+        "branch_tokens_median": null,
+        "branch_tokens_p95": null,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 23,
+        "oracle_wer": 0.16666666666666666,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          null,
+          null
+        ],
+        "oracle_terms": {
+          "reference_terms": 7,
+          "matched_terms": 3,
+          "missed_terms": 4,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.7997218020009313,
+        "decoder_ratio": 1.0,
+        "decoder_ratio_cluster_ci95": [
+          null,
+          null
+        ],
+        "encoder_decoder_ratio": 1.0,
+        "versus_official_decoder_ratio_single_repeat": 1.0534552250432039,
+        "versus_official_total_ratio_single_repeat": 1.0434910386821694,
+        "encoder_decoder_rtf": 0.017461405398135843,
+        "decoder_rows": 160,
+        "extra_decoder_rows": 0
+      },
+      "probability": {
+        "forks": 9,
+        "alternatives": 5,
+        "alternative_clips": 3,
+        "stop_reasons": {
+          "rejoined": 9
+        },
+        "alternative_status": {
+          "changed_left_boundary": 2,
+          "recorded": 5,
+          "nonlexical_fork": 1,
+          "invalid_or_empty": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.4444444444444446,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 3.0,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 22,
+        "oracle_wer": 0.15942028985507245,
+        "oracle_gain": 1,
+        "oracle_delta_pp_ci95": [
+          null,
+          null
+        ],
+        "oracle_terms": {
+          "reference_terms": 7,
+          "matched_terms": 4,
+          "missed_terms": 3,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 1,
+        "individually_improving_alternatives": 1,
+        "decoder_seconds": 0.8648859030017775,
+        "decoder_ratio": 1.0814834619211373,
+        "decoder_ratio_cluster_ci95": [
+          null,
+          null
+        ],
+        "encoder_decoder_ratio": 1.0669277843155995,
+        "versus_official_decoder_ratio_single_repeat": 1.139294403758635,
+        "versus_official_total_ratio_single_repeat": 1.1133295818543507,
+        "encoder_decoder_rtf": 0.018630058572469525,
+        "decoder_rows": 173,
+        "extra_decoder_rows": 13
+      },
+      "gap_020": {
+        "forks": 7,
+        "alternatives": 4,
+        "alternative_clips": 3,
+        "stop_reasons": {
+          "rejoined": 7
+        },
+        "alternative_status": {
+          "changed_left_boundary": 2,
+          "recorded": 4,
+          "invalid_or_empty": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.4285714285714284,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 3.0,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 22,
+        "oracle_wer": 0.15942028985507245,
+        "oracle_gain": 1,
+        "oracle_delta_pp_ci95": [
+          null,
+          null
+        ],
+        "oracle_terms": {
+          "reference_terms": 7,
+          "matched_terms": 4,
+          "missed_terms": 3,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 1,
+        "individually_improving_alternatives": 1,
+        "decoder_seconds": 0.8463162469997769,
+        "decoder_ratio": 1.0582633171713771,
+        "decoder_ratio_cluster_ci95": [
+          null,
+          null
+        ],
+        "encoder_decoder_ratio": 1.0478555357519213,
+        "versus_official_decoder_ratio_single_repeat": 1.1148330209457407,
+        "versus_official_total_ratio_single_repeat": 1.0934278613906336,
+        "encoder_decoder_rtf": 0.018297030308445126,
+        "decoder_rows": 170,
+        "extra_decoder_rows": 10
+      }
+    }
+  },
+  "medical_lessons_global10": {
+    "clips": 3,
+    "words": 138,
+    "baseline_errors": 2,
+    "baseline_wer": 0.014492753623188406,
+    "audio_seconds": 55.760000000000005,
+    "primary_verified": true,
+    "encoder_seconds": 0.15741963300024508,
+    "no_branch_decoder_seconds": 0.8872039699981542,
+    "official_decoder_seconds_single_repeat": 0.858978427000693,
+    "source_clusters": 1,
+    "methods": {
+      "gap_020": {
+        "forks": 3,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {
+          "rejoined": 3
+        },
+        "alternative_status": {
+          "changed_left_boundary": 2,
+          "invalid_or_empty": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.0,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 2.0,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 2,
+        "oracle_wer": 0.014492753623188406,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          null,
+          null
+        ],
+        "oracle_terms": {
+          "reference_terms": 7,
+          "matched_terms": 7,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.8799154900007125,
+        "decoder_ratio": 0.9917848879807685,
+        "decoder_ratio_cluster_ci95": [
+          null,
+          null
+        ],
+        "encoder_decoder_ratio": 0.9930228649089284,
+        "versus_official_decoder_ratio_single_repeat": 1.0243743758188733,
+        "versus_official_total_ratio_single_repeat": 1.0205992748549717,
+        "encoder_decoder_rtf": 0.018603571072470543,
+        "decoder_rows": 186,
+        "extra_decoder_rows": 3
+      },
+      "gap_rate_matched": {
+        "forks": 6,
+        "alternatives": 2,
+        "alternative_clips": 2,
+        "stop_reasons": {
+          "rejoined": 6
+        },
+        "alternative_status": {
+          "changed_left_boundary": 2,
+          "recorded": 2,
+          "invalid_or_empty": 1,
+          "normalization_equivalent": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.1666666666666665,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 2.75,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 2,
+        "oracle_wer": 0.014492753623188406,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          null,
+          null
+        ],
+        "oracle_terms": {
+          "reference_terms": 7,
+          "matched_terms": 7,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.8914637459984078,
+        "decoder_ratio": 1.004801349119597,
+        "decoder_ratio_cluster_ci95": [
+          null,
+          null
+        ],
+        "encoder_decoder_ratio": 1.004077809450243,
+        "versus_official_decoder_ratio_single_repeat": 1.0378185504741304,
+        "versus_official_total_ratio_single_repeat": 1.0319612170429415,
+        "encoder_decoder_rtf": 0.018810677528670244,
+        "decoder_rows": 190,
+        "extra_decoder_rows": 7
+      },
+      "no_branch": {
+        "forks": 0,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {},
+        "alternative_status": {},
+        "rejoin_fraction": null,
+        "branch_tokens_mean": null,
+        "branch_tokens_median": null,
+        "branch_tokens_p95": null,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 2,
+        "oracle_wer": 0.014492753623188406,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          null,
+          null
+        ],
+        "oracle_terms": {
+          "reference_terms": 7,
+          "matched_terms": 7,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.8872039699981542,
+        "decoder_ratio": 1.0,
+        "decoder_ratio_cluster_ci95": [
+          null,
+          null
+        ],
+        "encoder_decoder_ratio": 1.0,
+        "versus_official_decoder_ratio_single_repeat": 1.032859431750826,
+        "versus_official_total_ratio_single_repeat": 1.0277701661467507,
+        "encoder_decoder_rtf": 0.01873428269365852,
+        "decoder_rows": 183,
+        "extra_decoder_rows": 0
+      },
+      "probability": {
+        "forks": 7,
+        "alternatives": 1,
+        "alternative_clips": 1,
+        "stop_reasons": {
+          "rejoined": 7
+        },
+        "alternative_status": {
+          "changed_left_boundary": 1,
+          "invalid_or_empty": 2,
+          "normalization_equivalent": 1,
+          "nonlexical_fork": 2,
+          "recorded": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.2857142857142856,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 3.0,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 2,
+        "oracle_wer": 0.014492753623188406,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          null,
+          null
+        ],
+        "oracle_terms": {
+          "reference_terms": 7,
+          "matched_terms": 7,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.9527076989998022,
+        "decoder_ratio": 1.073831645502876,
+        "decoder_ratio_cluster_ci95": [
+          null,
+          null
+        ],
+        "encoder_decoder_ratio": 1.0627055800899305,
+        "versus_official_decoder_ratio_single_repeat": 1.109117143170155,
+        "versus_official_total_ratio_single_repeat": 1.092217090614107,
+        "encoder_decoder_rtf": 0.019909026757533126,
+        "decoder_rows": 192,
+        "extra_decoder_rows": 9
+      }
+    }
+  },
+  "medical_lessons_local0": {
+    "clips": 3,
+    "words": 138,
+    "baseline_errors": 3,
+    "baseline_wer": 0.021739130434782608,
+    "audio_seconds": 55.760000000000005,
+    "primary_verified": true,
+    "encoder_seconds": 0.17746840800100472,
+    "no_branch_decoder_seconds": 0.966809789000763,
+    "official_decoder_seconds_single_repeat": 0.9495412449996365,
+    "source_clusters": 1,
+    "methods": {
+      "no_branch": {
+        "forks": 0,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {},
+        "alternative_status": {},
+        "rejoin_fraction": null,
+        "branch_tokens_mean": null,
+        "branch_tokens_median": null,
+        "branch_tokens_p95": null,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 3,
+        "oracle_wer": 0.021739130434782608,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          null,
+          null
+        ],
+        "oracle_terms": {
+          "reference_terms": 7,
+          "matched_terms": 7,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.966809789000763,
+        "decoder_ratio": 1.0,
+        "decoder_ratio_cluster_ci95": [
+          null,
+          null
+        ],
+        "encoder_decoder_ratio": 1.0,
+        "versus_official_decoder_ratio_single_repeat": 1.0181861968524948,
+        "versus_official_total_ratio_single_repeat": 1.015322445513354,
+        "encoder_decoder_rtf": 0.020521488468467856,
+        "decoder_rows": 182,
+        "extra_decoder_rows": 0
+      },
+      "probability": {
+        "forks": 5,
+        "alternatives": 1,
+        "alternative_clips": 1,
+        "stop_reasons": {
+          "rejoined": 5
+        },
+        "alternative_status": {
+          "normalization_equivalent": 1,
+          "nonlexical_fork": 3,
+          "recorded": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.8,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 4.6,
+        "shared_word_suffix_alternatives": 1,
+        "oracle_errors": 3,
+        "oracle_wer": 0.021739130434782608,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          null,
+          null
+        ],
+        "oracle_terms": {
+          "reference_terms": 7,
+          "matched_terms": 7,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 1.000680901002852,
+        "decoder_ratio": 1.0350338943476112,
+        "decoder_ratio_cluster_ci95": [
+          null,
+          null
+        ],
+        "encoder_decoder_ratio": 1.0296004171807502,
+        "versus_official_decoder_ratio_single_repeat": 1.053857224499221,
+        "versus_official_total_ratio_single_repeat": 1.0453764134735288,
+        "encoder_decoder_rtf": 0.021128933088304457,
+        "decoder_rows": 191,
+        "extra_decoder_rows": 9
+      },
+      "gap_020": {
+        "forks": 3,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {
+          "rejoined": 3
+        },
+        "alternative_status": {
+          "nonlexical_fork": 3
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.3333333333333335,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 2.9,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 3,
+        "oracle_wer": 0.021739130434782608,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          null,
+          null
+        ],
+        "oracle_terms": {
+          "reference_terms": 7,
+          "matched_terms": 7,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.9753102920003585,
+        "decoder_ratio": 1.0087923220227022,
+        "decoder_ratio_cluster_ci95": [
+          null,
+          null
+        ],
+        "encoder_decoder_ratio": 1.0074287031089717,
+        "versus_official_decoder_ratio_single_repeat": 1.0271384177742924,
+        "versus_official_total_ratio_single_repeat": 1.022864974520948,
+        "encoder_decoder_rtf": 0.020673936513654286,
+        "decoder_rows": 186,
+        "extra_decoder_rows": 4
+      },
+      "gap_rate_matched": {
+        "forks": 7,
+        "alternatives": 1,
+        "alternative_clips": 1,
+        "stop_reasons": {
+          "rejoined": 7
+        },
+        "alternative_status": {
+          "changed_left_boundary": 1,
+          "normalization_equivalent": 1,
+          "nonlexical_fork": 4,
+          "recorded": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.5714285714285716,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 4.399999999999999,
+        "shared_word_suffix_alternatives": 1,
+        "oracle_errors": 3,
+        "oracle_wer": 0.021739130434782608,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          null,
+          null
+        ],
+        "oracle_terms": {
+          "reference_terms": 7,
+          "matched_terms": 7,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 1.0465045399996598,
+        "decoder_ratio": 1.0824306413790705,
+        "decoder_ratio_cluster_ci95": [
+          null,
+          null
+        ],
+        "encoder_decoder_ratio": 1.0696463073470355,
+        "versus_official_decoder_ratio_single_repeat": 1.1021159381023626,
+        "versus_official_total_ratio_single_repeat": 1.0860359046099208,
+        "encoder_decoder_rtf": 0.021950734361561412,
+        "decoder_rows": 193,
+        "extra_decoder_rows": 11
+      }
+    }
+  },
+  "primock_global0": {
+    "clips": 3,
+    "words": 75,
+    "baseline_errors": 30,
+    "baseline_wer": 0.4,
+    "audio_seconds": 24.310375,
+    "primary_verified": true,
+    "encoder_seconds": 0.29889125599947874,
+    "no_branch_decoder_seconds": 0.4408032080009434,
+    "official_decoder_seconds_single_repeat": 0.42120988500028034,
+    "source_clusters": 2,
+    "methods": {
+      "no_branch": {
+        "forks": 0,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {},
+        "alternative_status": {},
+        "rejoin_fraction": null,
+        "branch_tokens_mean": null,
+        "branch_tokens_median": null,
+        "branch_tokens_p95": null,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 30,
+        "oracle_wer": 0.4,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.4408032080009434,
+        "decoder_ratio": 1.0,
+        "decoder_ratio_cluster_ci95": [
+          1.0,
+          1.0
+        ],
+        "encoder_decoder_ratio": 1.0,
+        "versus_official_decoder_ratio_single_repeat": 1.046516769188952,
+        "versus_official_total_ratio_single_repeat": 1.0272091264477938,
+        "encoder_decoder_rtf": 0.03042711040041226,
+        "decoder_rows": 84,
+        "extra_decoder_rows": 0
+      },
+      "probability": {
+        "forks": 9,
+        "alternatives": 6,
+        "alternative_clips": 3,
+        "stop_reasons": {
+          "rejoined": 9
+        },
+        "alternative_status": {
+          "nonlexical_fork": 1,
+          "recorded": 6,
+          "invalid_or_empty": 2
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.6666666666666665,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 4.0,
+        "shared_word_suffix_alternatives": 1,
+        "oracle_errors": 28,
+        "oracle_wer": 0.37333333333333335,
+        "oracle_gain": 2,
+        "oracle_delta_pp_ci95": [
+          -4.25531914893617,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 1,
+        "individually_improving_alternatives": 1,
+        "decoder_seconds": 0.5530275820019597,
+        "decoder_ratio": 1.2545906471732757,
+        "decoder_ratio_cluster_ci95": [
+          1.1946155973420234,
+          1.351492884676996
+        ],
+        "encoder_decoder_ratio": 1.1517172014429895,
+        "versus_official_decoder_ratio_single_repeat": 1.312950150734453,
+        "versus_official_total_ratio_single_repeat": 1.183054420409151,
+        "encoder_decoder_rtf": 0.03504342643835969,
+        "decoder_rows": 99,
+        "extra_decoder_rows": 15
+      },
+      "gap_020": {
+        "forks": 8,
+        "alternatives": 4,
+        "alternative_clips": 3,
+        "stop_reasons": {
+          "rejoined": 8
+        },
+        "alternative_status": {
+          "nonlexical_fork": 2,
+          "recorded": 4,
+          "invalid_or_empty": 2
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.625,
+        "branch_tokens_median": 2.5,
+        "branch_tokens_p95": 3.6499999999999995,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 28,
+        "oracle_wer": 0.37333333333333335,
+        "oracle_gain": 2,
+        "oracle_delta_pp_ci95": [
+          -4.25531914893617,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 1,
+        "individually_improving_alternatives": 1,
+        "decoder_seconds": 0.5006673640018562,
+        "decoder_ratio": 1.135806988048927,
+        "decoder_ratio_cluster_ci95": [
+          1.0743794340046267,
+          1.2350560499175112
+        ],
+        "encoder_decoder_ratio": 1.0809309233939037,
+        "versus_official_decoder_ratio_single_repeat": 1.1886410595551977,
+        "versus_official_total_ratio_single_repeat": 1.110342109569859,
+        "encoder_decoder_rtf": 0.03288960454132587,
+        "decoder_rows": 97,
+        "extra_decoder_rows": 13
+      },
+      "gap_rate_matched": {
+        "forks": 9,
+        "alternatives": 5,
+        "alternative_clips": 3,
+        "stop_reasons": {
+          "rejoined": 9
+        },
+        "alternative_status": {
+          "nonlexical_fork": 2,
+          "recorded": 5,
+          "invalid_or_empty": 2
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.5555555555555554,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 3.5999999999999996,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 27,
+        "oracle_wer": 0.36,
+        "oracle_gain": 3,
+        "oracle_delta_pp_ci95": [
+          -6.382978723404255,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 1,
+        "individually_improving_alternatives": 2,
+        "decoder_seconds": 0.5696913899992069,
+        "decoder_ratio": 1.2923939292156594,
+        "decoder_ratio_cluster_ci95": [
+          1.212771715399569,
+          1.421040269576986
+        ],
+        "encoder_decoder_ratio": 1.174245162389359,
+        "versus_official_decoder_ratio_single_repeat": 1.352511919322187,
+        "versus_official_total_ratio_single_repeat": 1.2061953474935214,
+        "encoder_decoder_rtf": 0.03572888719317105,
+        "decoder_rows": 98,
+        "extra_decoder_rows": 14
+      }
+    }
+  },
+  "primock_global10": {
+    "clips": 3,
+    "words": 75,
+    "baseline_errors": 21,
+    "baseline_wer": 0.28,
+    "audio_seconds": 24.310375,
+    "primary_verified": true,
+    "encoder_seconds": 0.16130110199992487,
+    "no_branch_decoder_seconds": 0.5409140010033298,
+    "official_decoder_seconds_single_repeat": 0.4784129439995013,
+    "source_clusters": 2,
+    "methods": {
+      "gap_rate_matched": {
+        "forks": 8,
+        "alternatives": 5,
+        "alternative_clips": 3,
+        "stop_reasons": {
+          "rejoined": 8
+        },
+        "alternative_status": {
+          "nonlexical_fork": 2,
+          "recorded": 5,
+          "changed_left_boundary": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.25,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 3.299999999999999,
+        "shared_word_suffix_alternatives": 1,
+        "oracle_errors": 17,
+        "oracle_wer": 0.22666666666666666,
+        "oracle_gain": 4,
+        "oracle_delta_pp_ci95": [
+          -7.142857142857142,
+          -4.25531914893617
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 2,
+        "individually_improving_alternatives": 3,
+        "decoder_seconds": 0.473020749999705,
+        "decoder_ratio": 0.8744842047392173,
+        "decoder_ratio_cluster_ci95": [
+          0.8422007912694328,
+          0.8915156542520011
+        ],
+        "encoder_decoder_ratio": 0.903315592738953,
+        "versus_official_decoder_ratio_single_repeat": 0.9887289964299086,
+        "versus_official_total_ratio_single_repeat": 0.9915709307408249,
+        "encoder_decoder_rtf": 0.02609263954174421,
+        "decoder_rows": 91,
+        "extra_decoder_rows": 10
+      },
+      "no_branch": {
+        "forks": 0,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {},
+        "alternative_status": {},
+        "rejoin_fraction": null,
+        "branch_tokens_mean": null,
+        "branch_tokens_median": null,
+        "branch_tokens_p95": null,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 21,
+        "oracle_wer": 0.28,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.5409140010033298,
+        "decoder_ratio": 1.0,
+        "decoder_ratio_cluster_ci95": [
+          1.0,
+          1.0
+        ],
+        "encoder_decoder_ratio": 1.0,
+        "versus_official_decoder_ratio_single_repeat": 1.1306424873903362,
+        "versus_official_total_ratio_single_repeat": 1.097701554928629,
+        "encoder_decoder_rtf": 0.028885408102641553,
+        "decoder_rows": 81,
+        "extra_decoder_rows": 0
+      },
+      "probability": {
+        "forks": 7,
+        "alternatives": 3,
+        "alternative_clips": 2,
+        "stop_reasons": {
+          "rejoined": 7
+        },
+        "alternative_status": {
+          "nonlexical_fork": 3,
+          "recorded": 3,
+          "changed_left_boundary": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.4285714285714284,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 3.6999999999999993,
+        "shared_word_suffix_alternatives": 1,
+        "oracle_errors": 19,
+        "oracle_wer": 0.25333333333333335,
+        "oracle_gain": 2,
+        "oracle_delta_pp_ci95": [
+          -7.142857142857142,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 1,
+        "individually_improving_alternatives": 1,
+        "decoder_seconds": 0.4401521629988565,
+        "decoder_ratio": 0.8137193013721733,
+        "decoder_ratio_cluster_ci95": [
+          0.7863241283158204,
+          0.8656473359291086
+        ],
+        "encoder_decoder_ratio": 0.8565085860820538,
+        "versus_official_decoder_ratio_single_repeat": 0.9200256149409606,
+        "versus_official_total_ratio_single_repeat": 0.940190806751992,
+        "encoder_decoder_rtf": 0.024740600052396616,
+        "decoder_rows": 91,
+        "extra_decoder_rows": 10
+      },
+      "gap_020": {
+        "forks": 4,
+        "alternatives": 1,
+        "alternative_clips": 1,
+        "stop_reasons": {
+          "rejoined": 4
+        },
+        "alternative_status": {
+          "nonlexical_fork": 1,
+          "recorded": 1,
+          "changed_left_boundary": 1,
+          "invalid_or_empty": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.5,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 3.6999999999999993,
+        "shared_word_suffix_alternatives": 1,
+        "oracle_errors": 19,
+        "oracle_wer": 0.25333333333333335,
+        "oracle_gain": 2,
+        "oracle_delta_pp_ci95": [
+          -7.142857142857142,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 1,
+        "individually_improving_alternatives": 1,
+        "decoder_seconds": 0.5199746829985088,
+        "decoder_ratio": 0.9612890071878689,
+        "decoder_ratio_cluster_ci95": [
+          0.9008135117210306,
+          1.0759213773499376
+        ],
+        "encoder_decoder_ratio": 0.9701810486341478,
+        "versus_official_decoder_ratio_single_repeat": 1.0868741941878788,
+        "versus_official_total_ratio_single_repeat": 1.0649692456479918,
+        "encoder_decoder_rtf": 0.028024075523246088,
+        "decoder_rows": 87,
+        "extra_decoder_rows": 6
+      }
+    }
+  },
+  "primock_local0": {
+    "clips": 3,
+    "words": 75,
+    "baseline_errors": 11,
+    "baseline_wer": 0.14666666666666667,
+    "audio_seconds": 24.310375,
+    "primary_verified": true,
+    "encoder_seconds": 0.27109570300126506,
+    "no_branch_decoder_seconds": 0.5017796539996198,
+    "official_decoder_seconds_single_repeat": 0.4644044950036914,
+    "source_clusters": 2,
+    "methods": {
+      "probability": {
+        "forks": 5,
+        "alternatives": 1,
+        "alternative_clips": 1,
+        "stop_reasons": {
+          "rejoined": 5
+        },
+        "alternative_status": {
+          "nonlexical_fork": 3,
+          "changed_left_boundary": 1,
+          "recorded": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 3.2,
+        "branch_tokens_median": 3.0,
+        "branch_tokens_p95": 4.0,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 11,
+        "oracle_wer": 0.14666666666666667,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.4879268080021575,
+        "decoder_ratio": 0.9723925713467195,
+        "decoder_ratio_cluster_ci95": [
+          0.8702497226385727,
+          1.0346411888012224
+        ],
+        "encoder_decoder_ratio": 0.9820762224180394,
+        "versus_official_decoder_ratio_single_repeat": 1.0506504851945482,
+        "versus_official_total_ratio_single_repeat": 1.0319813822787136,
+        "encoder_decoder_rtf": 0.031222163829370073,
+        "decoder_rows": 99,
+        "extra_decoder_rows": 11
+      },
+      "gap_020": {
+        "forks": 4,
+        "alternatives": 1,
+        "alternative_clips": 1,
+        "stop_reasons": {
+          "rejoined": 4
+        },
+        "alternative_status": {
+          "nonlexical_fork": 2,
+          "changed_left_boundary": 1,
+          "recorded": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.75,
+        "branch_tokens_median": 3.0,
+        "branch_tokens_p95": 3.0,
+        "shared_word_suffix_alternatives": 1,
+        "oracle_errors": 10,
+        "oracle_wer": 0.13333333333333333,
+        "oracle_gain": 1,
+        "oracle_delta_pp_ci95": [
+          -3.571428571428571,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 1,
+        "individually_improving_alternatives": 1,
+        "decoder_seconds": 0.608535748997383,
+        "decoder_ratio": 1.2127549296724658,
+        "decoder_ratio_cluster_ci95": [
+          1.1112956133411036,
+          1.2745869839903579
+        ],
+        "encoder_decoder_ratio": 1.1381284757377004,
+        "versus_official_decoder_ratio_single_repeat": 1.3103571467208688,
+        "versus_official_total_ratio_single_repeat": 1.195963582857826,
+        "encoder_decoder_rtf": 0.03618337652128559,
+        "decoder_rows": 95,
+        "extra_decoder_rows": 7
+      },
+      "gap_rate_matched": {
+        "forks": 4,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {
+          "rejoined": 4
+        },
+        "alternative_status": {
+          "nonlexical_fork": 3,
+          "changed_left_boundary": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 3.0,
+        "branch_tokens_median": 3.0,
+        "branch_tokens_p95": 3.8499999999999996,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 11,
+        "oracle_wer": 0.14666666666666667,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.5325131859990506,
+        "decoder_ratio": 1.0612490597306166,
+        "decoder_ratio_cluster_ci95": [
+          0.9729128640989738,
+          1.1150835289940697
+        ],
+        "encoder_decoder_ratio": 1.0397651855775183,
+        "versus_official_decoder_ratio_single_repeat": 1.1466581218056855,
+        "versus_official_total_ratio_single_repeat": 1.0926018662946713,
+        "encoder_decoder_rtf": 0.033056211144431774,
+        "decoder_rows": 96,
+        "extra_decoder_rows": 8
+      },
+      "no_branch": {
+        "forks": 0,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {},
+        "alternative_status": {},
+        "rejoin_fraction": null,
+        "branch_tokens_mean": null,
+        "branch_tokens_median": null,
+        "branch_tokens_p95": null,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 11,
+        "oracle_wer": 0.14666666666666667,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 0,
+          "matched_terms": 0,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 0.5017796539996198,
+        "decoder_ratio": 1.0,
+        "decoder_ratio_cluster_ci95": [
+          1.0,
+          1.0
+        ],
+        "encoder_decoder_ratio": 1.0,
+        "versus_official_decoder_ratio_single_repeat": 1.080479752883596,
+        "versus_official_total_ratio_single_repeat": 1.0508159740776528,
+        "encoder_decoder_rtf": 0.031791996503586835,
+        "decoder_rows": 88,
+        "extra_decoder_rows": 0
+      }
+    }
+  },
+  "global0": {
+    "clips": 12,
+    "words": 318,
+    "baseline_errors": 69,
+    "baseline_wer": 0.2169811320754717,
+    "audio_seconds": 117.055375,
+    "primary_verified": true,
+    "encoder_seconds": 0.7879261539983418,
+    "no_branch_decoder_seconds": 1.8479018400012137,
+    "official_decoder_seconds_single_repeat": 1.7833682110012887,
+    "source_clusters": 9,
+    "methods": {
+      "probability": {
+        "forks": 30,
+        "alternatives": 19,
+        "alternative_clips": 11,
+        "stop_reasons": {
+          "rejoined": 30
+        },
+        "alternative_status": {
+          "recorded": 19,
+          "nonlexical_fork": 3,
+          "normalization_equivalent": 2,
+          "changed_left_boundary": 3,
+          "invalid_or_empty": 3
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.5,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 4.0,
+        "shared_word_suffix_alternatives": 2,
+        "oracle_errors": 64,
+        "oracle_wer": 0.20125786163522014,
+        "oracle_gain": 5,
+        "oracle_delta_pp_ci95": [
+          -3.535552374135051,
+          -0.49504950495049505
+        ],
+        "oracle_terms": {
+          "reference_terms": 7,
+          "matched_terms": 4,
+          "missed_terms": 3,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 4,
+        "individually_improving_alternatives": 4,
+        "decoder_seconds": 2.0861045400015428,
+        "decoder_ratio": 1.1289044119357403,
+        "decoder_ratio_cluster_ci95": [
+          1.0787273336758592,
+          1.2173109475389046
+        ],
+        "encoder_decoder_ratio": 1.0903711093981079,
+        "versus_official_decoder_ratio_single_repeat": 1.1697553691563674,
+        "versus_official_total_ratio_single_repeat": 1.1177369394656211,
+        "encoder_decoder_rtf": 0.024552744322931645,
+        "decoder_rows": 421,
+        "extra_decoder_rows": 45
+      },
+      "gap_020": {
+        "forks": 25,
+        "alternatives": 14,
+        "alternative_clips": 10,
+        "stop_reasons": {
+          "rejoined": 25
+        },
+        "alternative_status": {
+          "recorded": 14,
+          "nonlexical_fork": 4,
+          "normalization_equivalent": 1,
+          "changed_left_boundary": 3,
+          "invalid_or_empty": 3
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.6,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 4.799999999999997,
+        "shared_word_suffix_alternatives": 1,
+        "oracle_errors": 64,
+        "oracle_wer": 0.20125786163522014,
+        "oracle_gain": 5,
+        "oracle_delta_pp_ci95": [
+          -3.535552374135051,
+          -0.49504950495049505
+        ],
+        "oracle_terms": {
+          "reference_terms": 7,
+          "matched_terms": 4,
+          "missed_terms": 3,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 4,
+        "individually_improving_alternatives": 4,
+        "decoder_seconds": 2.0276522919994022,
+        "decoder_ratio": 1.0972727274291099,
+        "decoder_ratio_cluster_ci95": [
+          1.0625298957503106,
+          1.175576971206325
+        ],
+        "encoder_decoder_ratio": 1.0681950614408031,
+        "versus_official_decoder_ratio_single_repeat": 1.1369790486850486,
+        "versus_official_total_ratio_single_repeat": 1.0950043232401936,
+        "encoder_decoder_rtf": 0.02405338879993972,
+        "decoder_rows": 416,
+        "extra_decoder_rows": 40
+      },
+      "gap_rate_matched": {
+        "forks": 29,
+        "alternatives": 17,
+        "alternative_clips": 11,
+        "stop_reasons": {
+          "rejoined": 29
+        },
+        "alternative_status": {
+          "recorded": 17,
+          "nonlexical_fork": 4,
+          "normalization_equivalent": 2,
+          "changed_left_boundary": 3,
+          "invalid_or_empty": 3
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.4827586206896552,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 3.599999999999998,
+        "shared_word_suffix_alternatives": 1,
+        "oracle_errors": 63,
+        "oracle_wer": 0.19811320754716982,
+        "oracle_gain": 6,
+        "oracle_delta_pp_ci95": [
+          -4.471696396068438,
+          -0.49504950495049505
+        ],
+        "oracle_terms": {
+          "reference_terms": 7,
+          "matched_terms": 4,
+          "missed_terms": 3,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 4,
+        "individually_improving_alternatives": 5,
+        "decoder_seconds": 2.0835789590000786,
+        "decoder_ratio": 1.127537682953284,
+        "decoder_ratio_cluster_ci95": [
+          1.0625006409685516,
+          1.249705499466831
+        ],
+        "encoder_decoder_ratio": 1.0894129357209128,
+        "versus_official_decoder_ratio_single_repeat": 1.1683391832078434,
+        "versus_official_total_ratio_single_repeat": 1.1167547178126505,
+        "encoder_decoder_rtf": 0.024531168372220587,
+        "decoder_rows": 419,
+        "extra_decoder_rows": 43
+      },
+      "no_branch": {
+        "forks": 0,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {},
+        "alternative_status": {},
+        "rejoin_fraction": null,
+        "branch_tokens_mean": null,
+        "branch_tokens_median": null,
+        "branch_tokens_p95": null,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 69,
+        "oracle_wer": 0.2169811320754717,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 7,
+          "matched_terms": 3,
+          "missed_terms": 4,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 1.8479018400012137,
+        "decoder_ratio": 1.0,
+        "decoder_ratio_cluster_ci95": [
+          1.0,
+          1.0
+        ],
+        "encoder_decoder_ratio": 1.0,
+        "versus_official_decoder_ratio_single_repeat": 1.0361863739646295,
+        "versus_official_total_ratio_single_repeat": 1.0250977211626777,
+        "encoder_decoder_rtf": 0.022517786936307328,
+        "decoder_rows": 376,
+        "extra_decoder_rows": 0
+      }
+    }
+  },
+  "global10": {
+    "clips": 12,
+    "words": 318,
+    "baseline_errors": 30,
+    "baseline_wer": 0.09433962264150944,
+    "audio_seconds": 117.055375,
+    "primary_verified": true,
+    "encoder_seconds": 0.6492362529988895,
+    "no_branch_decoder_seconds": 2.094121598000129,
+    "official_decoder_seconds_single_repeat": 1.9805019850009558,
+    "source_clusters": 9,
+    "methods": {
+      "no_branch": {
+        "forks": 0,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {},
+        "alternative_status": {},
+        "rejoin_fraction": null,
+        "branch_tokens_mean": null,
+        "branch_tokens_median": null,
+        "branch_tokens_p95": null,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 30,
+        "oracle_wer": 0.09433962264150944,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 7,
+          "matched_terms": 7,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 2.094121598000129,
+        "decoder_ratio": 1.0,
+        "decoder_ratio_cluster_ci95": [
+          1.0,
+          1.0
+        ],
+        "encoder_decoder_ratio": 1.0,
+        "versus_official_decoder_ratio_single_repeat": 1.0573690982688504,
+        "versus_official_total_ratio_single_repeat": 1.043205673993466,
+        "encoder_decoder_rtf": 0.023436410767117857,
+        "decoder_rows": 407,
+        "extra_decoder_rows": 0
+      },
+      "probability": {
+        "forks": 22,
+        "alternatives": 7,
+        "alternative_clips": 5,
+        "stop_reasons": {
+          "rejoined": 22
+        },
+        "alternative_status": {
+          "normalization_equivalent": 3,
+          "recorded": 7,
+          "nonlexical_fork": 8,
+          "changed_left_boundary": 2,
+          "invalid_or_empty": 2
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.6818181818181817,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 4.949999999999999,
+        "shared_word_suffix_alternatives": 1,
+        "oracle_errors": 27,
+        "oracle_wer": 0.08490566037735849,
+        "oracle_gain": 3,
+        "oracle_delta_pp_ci95": [
+          -3.3493491219160143,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 7,
+          "matched_terms": 7,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 2,
+        "individually_improving_alternatives": 2,
+        "decoder_seconds": 2.115952448000826,
+        "decoder_ratio": 1.0104248244330918,
+        "decoder_ratio_cluster_ci95": [
+          0.8831144105560266,
+          1.0959644561592354
+        ],
+        "encoder_decoder_ratio": 1.0079577113837872,
+        "versus_official_decoder_ratio_single_repeat": 1.0683919854792798,
+        "versus_official_total_ratio_single_repeat": 1.0515072036610353,
+        "encoder_decoder_rtf": 0.023622910959874465,
+        "decoder_rows": 444,
+        "extra_decoder_rows": 37
+      },
+      "gap_020": {
+        "forks": 12,
+        "alternatives": 1,
+        "alternative_clips": 1,
+        "stop_reasons": {
+          "rejoined": 12
+        },
+        "alternative_status": {
+          "changed_left_boundary": 4,
+          "nonlexical_fork": 4,
+          "normalization_equivalent": 1,
+          "invalid_or_empty": 2,
+          "recorded": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 3.0,
+        "branch_tokens_median": 2.5,
+        "branch_tokens_p95": 5.0,
+        "shared_word_suffix_alternatives": 1,
+        "oracle_errors": 28,
+        "oracle_wer": 0.0880503144654088,
+        "oracle_gain": 2,
+        "oracle_delta_pp_ci95": [
+          -2.608837737993748,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 7,
+          "matched_terms": 7,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 1,
+        "individually_improving_alternatives": 1,
+        "decoder_seconds": 2.11238808500093,
+        "decoder_ratio": 1.0087227441893754,
+        "decoder_ratio_cluster_ci95": [
+          0.958348540134371,
+          1.1042916581289544
+        ],
+        "encoder_decoder_ratio": 1.00665844122164,
+        "versus_official_decoder_ratio_single_repeat": 1.0665922584268002,
+        "versus_official_total_ratio_single_repeat": 1.0501517976558328,
+        "encoder_decoder_rtf": 0.02359246073065692,
+        "decoder_rows": 431,
+        "extra_decoder_rows": 24
+      },
+      "gap_rate_matched": {
+        "forks": 22,
+        "alternatives": 8,
+        "alternative_clips": 6,
+        "stop_reasons": {
+          "rejoined": 22
+        },
+        "alternative_status": {
+          "recorded": 8,
+          "nonlexical_fork": 7,
+          "normalization_equivalent": 3,
+          "changed_left_boundary": 3,
+          "invalid_or_empty": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.6363636363636362,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 5.0,
+        "shared_word_suffix_alternatives": 1,
+        "oracle_errors": 25,
+        "oracle_wer": 0.07861635220125786,
+        "oracle_gain": 5,
+        "oracle_delta_pp_ci95": [
+          -4.149377593360995,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 7,
+          "matched_terms": 7,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 3,
+        "individually_improving_alternatives": 4,
+        "decoder_seconds": 2.0951901339994947,
+        "decoder_ratio": 1.0005102549920626,
+        "decoder_ratio_cluster_ci95": [
+          0.9323148880743899,
+          1.0939055189741589
+        ],
+        "encoder_decoder_ratio": 1.0003894993133968,
+        "versus_official_decoder_ratio_single_repeat": 1.0579086261296948,
+        "versus_official_total_ratio_single_repeat": 1.0436120018872181,
+        "encoder_decoder_rtf": 0.023445539233020136,
+        "decoder_rows": 443,
+        "extra_decoder_rows": 36
+      }
+    }
+  },
+  "local0": {
+    "clips": 12,
+    "words": 318,
+    "baseline_errors": 19,
+    "baseline_wer": 0.059748427672955975,
+    "audio_seconds": 117.055375,
+    "primary_verified": true,
+    "encoder_seconds": 0.756565996003701,
+    "no_branch_decoder_seconds": 2.112446708002608,
+    "official_decoder_seconds_single_repeat": 2.055196157003593,
+    "source_clusters": 9,
+    "methods": {
+      "gap_020": {
+        "forks": 10,
+        "alternatives": 2,
+        "alternative_clips": 2,
+        "stop_reasons": {
+          "rejoined": 10
+        },
+        "alternative_status": {
+          "nonlexical_fork": 6,
+          "recorded": 2,
+          "normalization_equivalent": 1,
+          "changed_left_boundary": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.9,
+        "branch_tokens_median": 3.0,
+        "branch_tokens_p95": 4.549999999999999,
+        "shared_word_suffix_alternatives": 1,
+        "oracle_errors": 18,
+        "oracle_wer": 0.05660377358490566,
+        "oracle_gain": 1,
+        "oracle_delta_pp_ci95": [
+          -1.304418868996874,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 7,
+          "matched_terms": 7,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 1,
+        "individually_improving_alternatives": 1,
+        "decoder_seconds": 2.2630136359985045,
+        "decoder_ratio": 1.0712760835222503,
+        "decoder_ratio_cluster_ci95": [
+          1.0175971800921955,
+          1.1829195390954197
+        ],
+        "encoder_decoder_ratio": 1.0524803977987423,
+        "versus_official_decoder_ratio_single_repeat": 1.101118074927652,
+        "versus_official_total_ratio_single_repeat": 1.0739100491741957,
+        "encoder_decoder_rtf": 0.025796163841277732,
+        "decoder_rows": 430,
+        "extra_decoder_rows": 19
+      },
+      "gap_rate_matched": {
+        "forks": 17,
+        "alternatives": 4,
+        "alternative_clips": 4,
+        "stop_reasons": {
+          "rejoined": 17
+        },
+        "alternative_status": {
+          "recorded": 4,
+          "nonlexical_fork": 8,
+          "normalization_equivalent": 2,
+          "changed_left_boundary": 3
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 2.823529411764706,
+        "branch_tokens_median": 2.0,
+        "branch_tokens_p95": 5.0,
+        "shared_word_suffix_alternatives": 1,
+        "oracle_errors": 19,
+        "oracle_wer": 0.059748427672955975,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 7,
+          "matched_terms": 7,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 2.270236253994881,
+        "decoder_ratio": 1.0746951605427568,
+        "decoder_ratio_cluster_ci95": [
+          1.0276531964274933,
+          1.1090173966276813
+        ],
+        "encoder_decoder_ratio": 1.0549978554545731,
+        "versus_official_decoder_ratio_single_repeat": 1.1046323954326625,
+        "versus_official_total_ratio_single_repeat": 1.076478765019756,
+        "encoder_decoder_rtf": 0.02585786641577614,
+        "decoder_rows": 442,
+        "extra_decoder_rows": 31
+      },
+      "no_branch": {
+        "forks": 0,
+        "alternatives": 0,
+        "alternative_clips": 0,
+        "stop_reasons": {},
+        "alternative_status": {},
+        "rejoin_fraction": null,
+        "branch_tokens_mean": null,
+        "branch_tokens_median": null,
+        "branch_tokens_p95": null,
+        "shared_word_suffix_alternatives": 0,
+        "oracle_errors": 19,
+        "oracle_wer": 0.059748427672955975,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 7,
+          "matched_terms": 7,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 2.112446708002608,
+        "decoder_ratio": 1.0,
+        "decoder_ratio_cluster_ci95": [
+          1.0,
+          1.0
+        ],
+        "encoder_decoder_ratio": 1.0,
+        "versus_official_decoder_ratio_single_repeat": 1.027856489904343,
+        "versus_official_total_ratio_single_repeat": 1.0203610931094522,
+        "encoder_decoder_rtf": 0.024509875808832435,
+        "decoder_rows": 411,
+        "extra_decoder_rows": 0
+      },
+      "probability": {
+        "forks": 15,
+        "alternatives": 5,
+        "alternative_clips": 5,
+        "stop_reasons": {
+          "rejoined": 15
+        },
+        "alternative_status": {
+          "recorded": 5,
+          "nonlexical_fork": 7,
+          "normalization_equivalent": 2,
+          "changed_left_boundary": 1
+        },
+        "rejoin_fraction": 1.0,
+        "branch_tokens_mean": 3.066666666666667,
+        "branch_tokens_median": 3.0,
+        "branch_tokens_p95": 5.0,
+        "shared_word_suffix_alternatives": 1,
+        "oracle_errors": 19,
+        "oracle_wer": 0.059748427672955975,
+        "oracle_gain": 0,
+        "oracle_delta_pp_ci95": [
+          0.0,
+          0.0
+        ],
+        "oracle_terms": {
+          "reference_terms": 7,
+          "matched_terms": 7,
+          "missed_terms": 0,
+          "false_terms": 0
+        },
+        "improved_oracle_clips": 0,
+        "individually_improving_alternatives": 0,
+        "decoder_seconds": 2.1768868930066674,
+        "decoder_ratio": 1.0305049991367545,
+        "decoder_ratio_cluster_ci95": [
+          0.9778036837830467,
+          1.0742179441760373
+        ],
+        "encoder_decoder_ratio": 1.0224607527579348,
+        "versus_official_decoder_ratio_single_repeat": 1.0592112512415826,
+        "versus_official_total_ratio_single_repeat": 1.0432791713455996,
+        "encoder_decoder_rtf": 0.025060386069502307,
+        "decoder_rows": 442,
+        "extra_decoder_rows": 31
+      }
+    }
+  }
+}

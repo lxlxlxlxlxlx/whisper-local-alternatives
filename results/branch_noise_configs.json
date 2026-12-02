@@ -1,0 +1,62 @@
+{
+  "dev_clips": 36,
+  "dev_tokens": 1321,
+  "target_token_opportunities": 94,
+  "matched_gap_threshold": 0.3300034105777741,
+  "matched_token_opportunities": 94,
+  "configurations": {
+    "probability": {
+      "trigger": "probability",
+      "probability_threshold": 0.6
+    },
+    "gap_020": {
+      "trigger": "gap",
+      "gap_threshold": 0.2
+    },
+    "gap_rate_matched": {
+      "trigger": "gap",
+      "gap_threshold": 0.3300034105777741
+    }
+  },
+  "calibration": "Greedy DEV token opportunity counts only; no labels. Live fork counts need not match.",
+  "dev_ids": [
+    "primock_day5_consultation08_doctor_095",
+    "primock_day2_consultation07_doctor_064",
+    "primock_day2_consultation07_patient_068",
+    "primock_day2_consultation07_patient_017",
+    "lesson_1_017",
+    "lesson_0_019",
+    "primock_day5_consultation08_patient_029",
+    "libri_clean_7176-92135-0005",
+    "libri_other_4852-28319-0003",
+    "primock_day5_consultation08_doctor_131",
+    "primock_day5_consultation08_patient_057",
+    "libri_clean_7021-79740-0014",
+    "libri_clean_3729-6852-0041",
+    "primock_day2_consultation07_doctor_083",
+    "libri_other_8131-117016-0013",
+    "libri_other_4852-28319-0011",
+    "lesson_1_030",
+    "primock_day5_consultation08_patient_007",
+    "libri_clean_3729-6852-0022",
+    "primock_day2_consultation07_doctor_082",
+    "libri_other_6432-63722-0038",
+    "libri_other_8131-117029-0003",
+    "libri_clean_7176-92135-0041",
+    "lesson_0_022",
+    "libri_clean_8230-279154-0016",
+    "libri_other_5484-24317-0004",
+    "lesson_1_024",
+    "libri_other_6432-63723-0012",
+    "libri_clean_8230-279154-0033",
+    "lesson_0_015",
+    "libri_clean_7021-79730-0009",
+    "libri_other_5484-24318-0032",
+    "lesson_0_032",
+    "lesson_1_029",
+    "primock_day5_consultation08_doctor_065",
+    "primock_day2_consultation07_patient_029"
+  ],
+  "source_trace_sha256": "54e154c4e0e9c0f97a40fc13793ff35bb3df2e7f74ad65d66fb21624b6c552bf",
+  "scope": "Noise follow-up uses three frozen trigger configurations; no new calibration."
+}

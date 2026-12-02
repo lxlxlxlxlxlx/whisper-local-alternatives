@@ -1,0 +1,21 @@
+{
+  "before": "results/branch_alternatives_v2.jsonl",
+  "after": "results/branch_word_completion.jsonl",
+  "clips": 120,
+  "primary_identical_to_before_and_official": true,
+  "displayed_candidates_provenance_checked": 26,
+  "candidates_with_independently_verified_tail": 5,
+  "unverified_borrowed_suffixes": 0,
+  "candidate_spans_and_tokens_identical": true,
+  "before_effects": {
+    "improve": 9,
+    "same": 7,
+    "worsen": 10
+  },
+  "after_effects": {
+    "improve": 9,
+    "same": 7,
+    "worsen": 10
+  },
+  "changed_clips": []
+}

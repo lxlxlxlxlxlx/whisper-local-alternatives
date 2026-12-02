@@ -1,0 +1,3125 @@
+{
+  "input": "results/all_gap.jsonl",
+  "regions": "results/all_gap_regions.json",
+  "method": "Exact event/source-event filtering. Cap excludes main. Fixed largest-pool regions.",
+  "subsets": {
+    "all": [
+      {
+        "gap": 0.1,
+        "side_cap": 1,
+        "branches": 80,
+        "extra_decoder_rows": 148,
+        "regions": 19,
+        "alternatives": 19,
+        "covered_words": 21,
+        "primary_words": 3286,
+        "ground_truth": {
+          "primary_correct": 7,
+          "alternative_rescue": 6,
+          "neither_correct": 6,
+          "primary_correct_fraction": 0.3684210526315789,
+          "alternative_rescue_fraction_all_regions": 0.3157894736842105,
+          "rescue_fraction_when_primary_wrong": 0.5,
+          "neither_correct_fraction": 0.3157894736842105,
+          "correct_alternatives": 6,
+          "alternative_precision": 0.3157894736842105,
+          "neither_but_partial_improvement": 1
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 7,
+          "alternative_rescue": 6,
+          "neither_correct": 6,
+          "primary_correct_fraction": 0.3684210526315789,
+          "alternative_rescue_fraction_all_regions": 0.3157894736842105,
+          "rescue_fraction_when_primary_wrong": 0.5,
+          "neither_correct_fraction": 0.3157894736842105,
+          "correct_alternatives": 6,
+          "alternative_precision": 0.3157894736842105,
+          "neither_but_partial_improvement": 1
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 7,
+          "alternative_rescue": 6,
+          "neither_correct": 6,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          6,
+          6
+        ],
+        "single_edit_effects": {
+          "improve": 7,
+          "same": 5,
+          "worsen": 7
+        },
+        "best_one_edit_per_clip_oracle_errors": 159,
+        "clips_with_any_improvement": 7,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "primock_day4_consultation06_patient_039:10:11",
+          "libri_other_4852-28319-0003:11:13",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "libri_clean_7176-92135-0041:1:4",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.1,
+        "side_cap": 2,
+        "branches": 86,
+        "extra_decoder_rows": 159,
+        "regions": 20,
+        "alternatives": 23,
+        "covered_words": 23,
+        "primary_words": 3286,
+        "ground_truth": {
+          "primary_correct": 7,
+          "alternative_rescue": 6,
+          "neither_correct": 7,
+          "primary_correct_fraction": 0.35,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.46153846153846156,
+          "neither_correct_fraction": 0.35,
+          "correct_alternatives": 6,
+          "alternative_precision": 0.2608695652173913,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 7,
+          "alternative_rescue": 6,
+          "neither_correct": 7,
+          "primary_correct_fraction": 0.35,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.46153846153846156,
+          "neither_correct_fraction": 0.35,
+          "correct_alternatives": 6,
+          "alternative_precision": 0.2608695652173913,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 7,
+          "alternative_rescue": 6,
+          "neither_correct": 7,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          6,
+          6
+        ],
+        "single_edit_effects": {
+          "improve": 8,
+          "same": 7,
+          "worsen": 8
+        },
+        "best_one_edit_per_clip_oracle_errors": 158,
+        "clips_with_any_improvement": 8,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "primock_day4_consultation06_patient_039:10:11",
+          "libri_other_4852-28319-0003:11:13",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "libri_clean_7176-92135-0041:1:4",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.1,
+        "side_cap": 3,
+        "branches": 87,
+        "extra_decoder_rows": 161,
+        "regions": 20,
+        "alternatives": 23,
+        "covered_words": 23,
+        "primary_words": 3286,
+        "ground_truth": {
+          "primary_correct": 7,
+          "alternative_rescue": 6,
+          "neither_correct": 7,
+          "primary_correct_fraction": 0.35,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.46153846153846156,
+          "neither_correct_fraction": 0.35,
+          "correct_alternatives": 6,
+          "alternative_precision": 0.2608695652173913,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 7,
+          "alternative_rescue": 6,
+          "neither_correct": 7,
+          "primary_correct_fraction": 0.35,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.46153846153846156,
+          "neither_correct_fraction": 0.35,
+          "correct_alternatives": 6,
+          "alternative_precision": 0.2608695652173913,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 7,
+          "alternative_rescue": 6,
+          "neither_correct": 7,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          6,
+          6
+        ],
+        "single_edit_effects": {
+          "improve": 8,
+          "same": 7,
+          "worsen": 8
+        },
+        "best_one_edit_per_clip_oracle_errors": 158,
+        "clips_with_any_improvement": 8,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "primock_day4_consultation06_patient_039:10:11",
+          "libri_other_4852-28319-0003:11:13",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "libri_clean_7176-92135-0041:1:4",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.1,
+        "side_cap": 4,
+        "branches": 87,
+        "extra_decoder_rows": 161,
+        "regions": 20,
+        "alternatives": 23,
+        "covered_words": 23,
+        "primary_words": 3286,
+        "ground_truth": {
+          "primary_correct": 7,
+          "alternative_rescue": 6,
+          "neither_correct": 7,
+          "primary_correct_fraction": 0.35,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.46153846153846156,
+          "neither_correct_fraction": 0.35,
+          "correct_alternatives": 6,
+          "alternative_precision": 0.2608695652173913,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 7,
+          "alternative_rescue": 6,
+          "neither_correct": 7,
+          "primary_correct_fraction": 0.35,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.46153846153846156,
+          "neither_correct_fraction": 0.35,
+          "correct_alternatives": 6,
+          "alternative_precision": 0.2608695652173913,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 7,
+          "alternative_rescue": 6,
+          "neither_correct": 7,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          6,
+          6
+        ],
+        "single_edit_effects": {
+          "improve": 8,
+          "same": 7,
+          "worsen": 8
+        },
+        "best_one_edit_per_clip_oracle_errors": 158,
+        "clips_with_any_improvement": 8,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "primock_day4_consultation06_patient_039:10:11",
+          "libri_other_4852-28319-0003:11:13",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "libri_clean_7176-92135-0041:1:4",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.1,
+        "side_cap": 8,
+        "branches": 87,
+        "extra_decoder_rows": 161,
+        "regions": 20,
+        "alternatives": 23,
+        "covered_words": 23,
+        "primary_words": 3286,
+        "ground_truth": {
+          "primary_correct": 7,
+          "alternative_rescue": 6,
+          "neither_correct": 7,
+          "primary_correct_fraction": 0.35,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.46153846153846156,
+          "neither_correct_fraction": 0.35,
+          "correct_alternatives": 6,
+          "alternative_precision": 0.2608695652173913,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 7,
+          "alternative_rescue": 6,
+          "neither_correct": 7,
+          "primary_correct_fraction": 0.35,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.46153846153846156,
+          "neither_correct_fraction": 0.35,
+          "correct_alternatives": 6,
+          "alternative_precision": 0.2608695652173913,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 7,
+          "alternative_rescue": 6,
+          "neither_correct": 7,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          6,
+          6
+        ],
+        "single_edit_effects": {
+          "improve": 8,
+          "same": 7,
+          "worsen": 8
+        },
+        "best_one_edit_per_clip_oracle_errors": 158,
+        "clips_with_any_improvement": 8,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "primock_day4_consultation06_patient_039:10:11",
+          "libri_other_4852-28319-0003:11:13",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "libri_clean_7176-92135-0041:1:4",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.1,
+        "side_cap": null,
+        "branches": 87,
+        "extra_decoder_rows": 161,
+        "regions": 20,
+        "alternatives": 23,
+        "covered_words": 23,
+        "primary_words": 3286,
+        "ground_truth": {
+          "primary_correct": 7,
+          "alternative_rescue": 6,
+          "neither_correct": 7,
+          "primary_correct_fraction": 0.35,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.46153846153846156,
+          "neither_correct_fraction": 0.35,
+          "correct_alternatives": 6,
+          "alternative_precision": 0.2608695652173913,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 7,
+          "alternative_rescue": 6,
+          "neither_correct": 7,
+          "primary_correct_fraction": 0.35,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.46153846153846156,
+          "neither_correct_fraction": 0.35,
+          "correct_alternatives": 6,
+          "alternative_precision": 0.2608695652173913,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 7,
+          "alternative_rescue": 6,
+          "neither_correct": 7,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          6,
+          6
+        ],
+        "single_edit_effects": {
+          "improve": 8,
+          "same": 7,
+          "worsen": 8
+        },
+        "best_one_edit_per_clip_oracle_errors": 158,
+        "clips_with_any_improvement": 8,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "primock_day4_consultation06_patient_039:10:11",
+          "libri_other_4852-28319-0003:11:13",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "libri_clean_7176-92135-0041:1:4",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.125,
+        "side_cap": 1,
+        "branches": 96,
+        "extra_decoder_rows": 179,
+        "regions": 24,
+        "alternatives": 24,
+        "covered_words": 28,
+        "primary_words": 3286,
+        "ground_truth": {
+          "primary_correct": 7,
+          "alternative_rescue": 7,
+          "neither_correct": 10,
+          "primary_correct_fraction": 0.2916666666666667,
+          "alternative_rescue_fraction_all_regions": 0.2916666666666667,
+          "rescue_fraction_when_primary_wrong": 0.4117647058823529,
+          "neither_correct_fraction": 0.4166666666666667,
+          "correct_alternatives": 7,
+          "alternative_precision": 0.2916666666666667,
+          "neither_but_partial_improvement": 1
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 7,
+          "alternative_rescue": 7,
+          "neither_correct": 10,
+          "primary_correct_fraction": 0.2916666666666667,
+          "alternative_rescue_fraction_all_regions": 0.2916666666666667,
+          "rescue_fraction_when_primary_wrong": 0.4117647058823529,
+          "neither_correct_fraction": 0.4166666666666667,
+          "correct_alternatives": 7,
+          "alternative_precision": 0.2916666666666667,
+          "neither_but_partial_improvement": 1
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 7,
+          "alternative_rescue": 7,
+          "neither_correct": 10,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          7,
+          7
+        ],
+        "single_edit_effects": {
+          "improve": 8,
+          "same": 9,
+          "worsen": 7
+        },
+        "best_one_edit_per_clip_oracle_errors": 157,
+        "clips_with_any_improvement": 8,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "primock_day4_consultation06_patient_039:10:11",
+          "lesson_5_031:73:75",
+          "libri_other_4852-28319-0003:11:13",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "libri_clean_7176-92135-0041:1:4",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.125,
+        "side_cap": 2,
+        "branches": 107,
+        "extra_decoder_rows": 200,
+        "regions": 27,
+        "alternatives": 31,
+        "covered_words": 33,
+        "primary_words": 3286,
+        "ground_truth": {
+          "primary_correct": 8,
+          "alternative_rescue": 7,
+          "neither_correct": 12,
+          "primary_correct_fraction": 0.2962962962962963,
+          "alternative_rescue_fraction_all_regions": 0.25925925925925924,
+          "rescue_fraction_when_primary_wrong": 0.3684210526315789,
+          "neither_correct_fraction": 0.4444444444444444,
+          "correct_alternatives": 7,
+          "alternative_precision": 0.22580645161290322,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 8,
+          "alternative_rescue": 7,
+          "neither_correct": 12,
+          "primary_correct_fraction": 0.2962962962962963,
+          "alternative_rescue_fraction_all_regions": 0.25925925925925924,
+          "rescue_fraction_when_primary_wrong": 0.3684210526315789,
+          "neither_correct_fraction": 0.4444444444444444,
+          "correct_alternatives": 7,
+          "alternative_precision": 0.22580645161290322,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 8,
+          "alternative_rescue": 7,
+          "neither_correct": 12,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          7,
+          7
+        ],
+        "single_edit_effects": {
+          "improve": 9,
+          "same": 12,
+          "worsen": 10
+        },
+        "best_one_edit_per_clip_oracle_errors": 156,
+        "clips_with_any_improvement": 9,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "primock_day4_consultation06_patient_039:10:11",
+          "lesson_5_031:73:75",
+          "libri_other_4852-28319-0003:11:13",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "libri_clean_7176-92135-0041:1:4",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.125,
+        "side_cap": 3,
+        "branches": 109,
+        "extra_decoder_rows": 204,
+        "regions": 27,
+        "alternatives": 32,
+        "covered_words": 34,
+        "primary_words": 3286,
+        "ground_truth": {
+          "primary_correct": 8,
+          "alternative_rescue": 7,
+          "neither_correct": 12,
+          "primary_correct_fraction": 0.2962962962962963,
+          "alternative_rescue_fraction_all_regions": 0.25925925925925924,
+          "rescue_fraction_when_primary_wrong": 0.3684210526315789,
+          "neither_correct_fraction": 0.4444444444444444,
+          "correct_alternatives": 7,
+          "alternative_precision": 0.21875,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 8,
+          "alternative_rescue": 7,
+          "neither_correct": 12,
+          "primary_correct_fraction": 0.2962962962962963,
+          "alternative_rescue_fraction_all_regions": 0.25925925925925924,
+          "rescue_fraction_when_primary_wrong": 0.3684210526315789,
+          "neither_correct_fraction": 0.4444444444444444,
+          "correct_alternatives": 7,
+          "alternative_precision": 0.21875,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 8,
+          "alternative_rescue": 7,
+          "neither_correct": 12,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          7,
+          7
+        ],
+        "single_edit_effects": {
+          "improve": 9,
+          "same": 12,
+          "worsen": 11
+        },
+        "best_one_edit_per_clip_oracle_errors": 156,
+        "clips_with_any_improvement": 9,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "primock_day4_consultation06_patient_039:10:11",
+          "lesson_5_031:73:75",
+          "libri_other_4852-28319-0003:11:13",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "libri_clean_7176-92135-0041:1:4",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.125,
+        "side_cap": 4,
+        "branches": 110,
+        "extra_decoder_rows": 206,
+        "regions": 27,
+        "alternatives": 32,
+        "covered_words": 34,
+        "primary_words": 3286,
+        "ground_truth": {
+          "primary_correct": 8,
+          "alternative_rescue": 7,
+          "neither_correct": 12,
+          "primary_correct_fraction": 0.2962962962962963,
+          "alternative_rescue_fraction_all_regions": 0.25925925925925924,
+          "rescue_fraction_when_primary_wrong": 0.3684210526315789,
+          "neither_correct_fraction": 0.4444444444444444,
+          "correct_alternatives": 7,
+          "alternative_precision": 0.21875,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 8,
+          "alternative_rescue": 7,
+          "neither_correct": 12,
+          "primary_correct_fraction": 0.2962962962962963,
+          "alternative_rescue_fraction_all_regions": 0.25925925925925924,
+          "rescue_fraction_when_primary_wrong": 0.3684210526315789,
+          "neither_correct_fraction": 0.4444444444444444,
+          "correct_alternatives": 7,
+          "alternative_precision": 0.21875,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 8,
+          "alternative_rescue": 7,
+          "neither_correct": 12,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          7,
+          7
+        ],
+        "single_edit_effects": {
+          "improve": 9,
+          "same": 12,
+          "worsen": 11
+        },
+        "best_one_edit_per_clip_oracle_errors": 156,
+        "clips_with_any_improvement": 9,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "primock_day4_consultation06_patient_039:10:11",
+          "lesson_5_031:73:75",
+          "libri_other_4852-28319-0003:11:13",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "libri_clean_7176-92135-0041:1:4",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.125,
+        "side_cap": 8,
+        "branches": 114,
+        "extra_decoder_rows": 210,
+        "regions": 27,
+        "alternatives": 35,
+        "covered_words": 34,
+        "primary_words": 3286,
+        "ground_truth": {
+          "primary_correct": 8,
+          "alternative_rescue": 7,
+          "neither_correct": 12,
+          "primary_correct_fraction": 0.2962962962962963,
+          "alternative_rescue_fraction_all_regions": 0.25925925925925924,
+          "rescue_fraction_when_primary_wrong": 0.3684210526315789,
+          "neither_correct_fraction": 0.4444444444444444,
+          "correct_alternatives": 7,
+          "alternative_precision": 0.2,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 8,
+          "alternative_rescue": 7,
+          "neither_correct": 12,
+          "primary_correct_fraction": 0.2962962962962963,
+          "alternative_rescue_fraction_all_regions": 0.25925925925925924,
+          "rescue_fraction_when_primary_wrong": 0.3684210526315789,
+          "neither_correct_fraction": 0.4444444444444444,
+          "correct_alternatives": 7,
+          "alternative_precision": 0.2,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 8,
+          "alternative_rescue": 7,
+          "neither_correct": 12,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          7,
+          7
+        ],
+        "single_edit_effects": {
+          "improve": 9,
+          "same": 15,
+          "worsen": 11
+        },
+        "best_one_edit_per_clip_oracle_errors": 156,
+        "clips_with_any_improvement": 9,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "primock_day4_consultation06_patient_039:10:11",
+          "lesson_5_031:73:75",
+          "libri_other_4852-28319-0003:11:13",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "libri_clean_7176-92135-0041:1:4",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.125,
+        "side_cap": null,
+        "branches": 119,
+        "extra_decoder_rows": 217,
+        "regions": 27,
+        "alternatives": 40,
+        "covered_words": 34,
+        "primary_words": 3286,
+        "ground_truth": {
+          "primary_correct": 8,
+          "alternative_rescue": 7,
+          "neither_correct": 12,
+          "primary_correct_fraction": 0.2962962962962963,
+          "alternative_rescue_fraction_all_regions": 0.25925925925925924,
+          "rescue_fraction_when_primary_wrong": 0.3684210526315789,
+          "neither_correct_fraction": 0.4444444444444444,
+          "correct_alternatives": 7,
+          "alternative_precision": 0.175,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 8,
+          "alternative_rescue": 7,
+          "neither_correct": 12,
+          "primary_correct_fraction": 0.2962962962962963,
+          "alternative_rescue_fraction_all_regions": 0.25925925925925924,
+          "rescue_fraction_when_primary_wrong": 0.3684210526315789,
+          "neither_correct_fraction": 0.4444444444444444,
+          "correct_alternatives": 7,
+          "alternative_precision": 0.175,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 8,
+          "alternative_rescue": 7,
+          "neither_correct": 12,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          7,
+          7
+        ],
+        "single_edit_effects": {
+          "improve": 9,
+          "same": 19,
+          "worsen": 12
+        },
+        "best_one_edit_per_clip_oracle_errors": 156,
+        "clips_with_any_improvement": 9,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "primock_day4_consultation06_patient_039:10:11",
+          "lesson_5_031:73:75",
+          "libri_other_4852-28319-0003:11:13",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "libri_clean_7176-92135-0041:1:4",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.135,
+        "side_cap": 1,
+        "branches": 99,
+        "extra_decoder_rows": 184,
+        "regions": 25,
+        "alternatives": 25,
+        "covered_words": 29,
+        "primary_words": 3286,
+        "ground_truth": {
+          "primary_correct": 8,
+          "alternative_rescue": 7,
+          "neither_correct": 10,
+          "primary_correct_fraction": 0.32,
+          "alternative_rescue_fraction_all_regions": 0.28,
+          "rescue_fraction_when_primary_wrong": 0.4117647058823529,
+          "neither_correct_fraction": 0.4,
+          "correct_alternatives": 7,
+          "alternative_precision": 0.28,
+          "neither_but_partial_improvement": 1
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 8,
+          "alternative_rescue": 7,
+          "neither_correct": 10,
+          "primary_correct_fraction": 0.32,
+          "alternative_rescue_fraction_all_regions": 0.28,
+          "rescue_fraction_when_primary_wrong": 0.4117647058823529,
+          "neither_correct_fraction": 0.4,
+          "correct_alternatives": 7,
+          "alternative_precision": 0.28,
+          "neither_but_partial_improvement": 1
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 8,
+          "alternative_rescue": 7,
+          "neither_correct": 10,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          7,
+          7
+        ],
+        "single_edit_effects": {
+          "improve": 8,
+          "same": 9,
+          "worsen": 8
+        },
+        "best_one_edit_per_clip_oracle_errors": 157,
+        "clips_with_any_improvement": 8,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "primock_day4_consultation06_patient_039:10:11",
+          "lesson_5_031:73:75",
+          "libri_other_4852-28319-0003:11:13",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "libri_clean_7176-92135-0041:1:4",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.135,
+        "side_cap": 2,
+        "branches": 111,
+        "extra_decoder_rows": 208,
+        "regions": 28,
+        "alternatives": 33,
+        "covered_words": 34,
+        "primary_words": 3286,
+        "ground_truth": {
+          "primary_correct": 9,
+          "alternative_rescue": 8,
+          "neither_correct": 11,
+          "primary_correct_fraction": 0.32142857142857145,
+          "alternative_rescue_fraction_all_regions": 0.2857142857142857,
+          "rescue_fraction_when_primary_wrong": 0.42105263157894735,
+          "neither_correct_fraction": 0.39285714285714285,
+          "correct_alternatives": 8,
+          "alternative_precision": 0.24242424242424243,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 9,
+          "alternative_rescue": 8,
+          "neither_correct": 11,
+          "primary_correct_fraction": 0.32142857142857145,
+          "alternative_rescue_fraction_all_regions": 0.2857142857142857,
+          "rescue_fraction_when_primary_wrong": 0.42105263157894735,
+          "neither_correct_fraction": 0.39285714285714285,
+          "correct_alternatives": 8,
+          "alternative_precision": 0.24242424242424243,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 9,
+          "alternative_rescue": 8,
+          "neither_correct": 11,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          8,
+          8
+        ],
+        "single_edit_effects": {
+          "improve": 10,
+          "same": 12,
+          "worsen": 11
+        },
+        "best_one_edit_per_clip_oracle_errors": 155,
+        "clips_with_any_improvement": 10,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "primock_day4_consultation06_patient_039:10:11",
+          "lesson_5_031:73:75",
+          "libri_other_4852-28319-0003:11:13",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "libri_clean_7176-92135-0041:1:4",
+          "primock_day2_consultation03_doctor_071:0:1",
+          "lesson_1_029:2:5"
+        ]
+      },
+      {
+        "gap": 0.135,
+        "side_cap": 3,
+        "branches": 114,
+        "extra_decoder_rows": 214,
+        "regions": 28,
+        "alternatives": 35,
+        "covered_words": 35,
+        "primary_words": 3286,
+        "ground_truth": {
+          "primary_correct": 9,
+          "alternative_rescue": 8,
+          "neither_correct": 11,
+          "primary_correct_fraction": 0.32142857142857145,
+          "alternative_rescue_fraction_all_regions": 0.2857142857142857,
+          "rescue_fraction_when_primary_wrong": 0.42105263157894735,
+          "neither_correct_fraction": 0.39285714285714285,
+          "correct_alternatives": 8,
+          "alternative_precision": 0.22857142857142856,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 9,
+          "alternative_rescue": 8,
+          "neither_correct": 11,
+          "primary_correct_fraction": 0.32142857142857145,
+          "alternative_rescue_fraction_all_regions": 0.2857142857142857,
+          "rescue_fraction_when_primary_wrong": 0.42105263157894735,
+          "neither_correct_fraction": 0.39285714285714285,
+          "correct_alternatives": 8,
+          "alternative_precision": 0.22857142857142856,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 9,
+          "alternative_rescue": 8,
+          "neither_correct": 11,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          8,
+          8
+        ],
+        "single_edit_effects": {
+          "improve": 10,
+          "same": 13,
+          "worsen": 12
+        },
+        "best_one_edit_per_clip_oracle_errors": 155,
+        "clips_with_any_improvement": 10,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "primock_day4_consultation06_patient_039:10:11",
+          "lesson_5_031:73:75",
+          "libri_other_4852-28319-0003:11:13",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "libri_clean_7176-92135-0041:1:4",
+          "primock_day2_consultation03_doctor_071:0:1",
+          "lesson_1_029:2:5"
+        ]
+      },
+      {
+        "gap": 0.135,
+        "side_cap": 4,
+        "branches": 115,
+        "extra_decoder_rows": 216,
+        "regions": 28,
+        "alternatives": 35,
+        "covered_words": 35,
+        "primary_words": 3286,
+        "ground_truth": {
+          "primary_correct": 9,
+          "alternative_rescue": 8,
+          "neither_correct": 11,
+          "primary_correct_fraction": 0.32142857142857145,
+          "alternative_rescue_fraction_all_regions": 0.2857142857142857,
+          "rescue_fraction_when_primary_wrong": 0.42105263157894735,
+          "neither_correct_fraction": 0.39285714285714285,
+          "correct_alternatives": 8,
+          "alternative_precision": 0.22857142857142856,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 9,
+          "alternative_rescue": 8,
+          "neither_correct": 11,
+          "primary_correct_fraction": 0.32142857142857145,
+          "alternative_rescue_fraction_all_regions": 0.2857142857142857,
+          "rescue_fraction_when_primary_wrong": 0.42105263157894735,
+          "neither_correct_fraction": 0.39285714285714285,
+          "correct_alternatives": 8,
+          "alternative_precision": 0.22857142857142856,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 9,
+          "alternative_rescue": 8,
+          "neither_correct": 11,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          8,
+          8
+        ],
+        "single_edit_effects": {
+          "improve": 10,
+          "same": 13,
+          "worsen": 12
+        },
+        "best_one_edit_per_clip_oracle_errors": 155,
+        "clips_with_any_improvement": 10,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "primock_day4_consultation06_patient_039:10:11",
+          "lesson_5_031:73:75",
+          "libri_other_4852-28319-0003:11:13",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "libri_clean_7176-92135-0041:1:4",
+          "primock_day2_consultation03_doctor_071:0:1",
+          "lesson_1_029:2:5"
+        ]
+      },
+      {
+        "gap": 0.135,
+        "side_cap": 8,
+        "branches": 119,
+        "extra_decoder_rows": 220,
+        "regions": 28,
+        "alternatives": 38,
+        "covered_words": 35,
+        "primary_words": 3286,
+        "ground_truth": {
+          "primary_correct": 9,
+          "alternative_rescue": 8,
+          "neither_correct": 11,
+          "primary_correct_fraction": 0.32142857142857145,
+          "alternative_rescue_fraction_all_regions": 0.2857142857142857,
+          "rescue_fraction_when_primary_wrong": 0.42105263157894735,
+          "neither_correct_fraction": 0.39285714285714285,
+          "correct_alternatives": 8,
+          "alternative_precision": 0.21052631578947367,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 9,
+          "alternative_rescue": 8,
+          "neither_correct": 11,
+          "primary_correct_fraction": 0.32142857142857145,
+          "alternative_rescue_fraction_all_regions": 0.2857142857142857,
+          "rescue_fraction_when_primary_wrong": 0.42105263157894735,
+          "neither_correct_fraction": 0.39285714285714285,
+          "correct_alternatives": 8,
+          "alternative_precision": 0.21052631578947367,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 9,
+          "alternative_rescue": 8,
+          "neither_correct": 11,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          8,
+          8
+        ],
+        "single_edit_effects": {
+          "improve": 10,
+          "same": 16,
+          "worsen": 12
+        },
+        "best_one_edit_per_clip_oracle_errors": 155,
+        "clips_with_any_improvement": 10,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "primock_day4_consultation06_patient_039:10:11",
+          "lesson_5_031:73:75",
+          "libri_other_4852-28319-0003:11:13",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "libri_clean_7176-92135-0041:1:4",
+          "primock_day2_consultation03_doctor_071:0:1",
+          "lesson_1_029:2:5"
+        ]
+      },
+      {
+        "gap": 0.135,
+        "side_cap": null,
+        "branches": 143,
+        "extra_decoder_rows": 252,
+        "regions": 28,
+        "alternatives": 55,
+        "covered_words": 35,
+        "primary_words": 3286,
+        "ground_truth": {
+          "primary_correct": 9,
+          "alternative_rescue": 8,
+          "neither_correct": 11,
+          "primary_correct_fraction": 0.32142857142857145,
+          "alternative_rescue_fraction_all_regions": 0.2857142857142857,
+          "rescue_fraction_when_primary_wrong": 0.42105263157894735,
+          "neither_correct_fraction": 0.39285714285714285,
+          "correct_alternatives": 8,
+          "alternative_precision": 0.14545454545454545,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 9,
+          "alternative_rescue": 8,
+          "neither_correct": 11,
+          "primary_correct_fraction": 0.32142857142857145,
+          "alternative_rescue_fraction_all_regions": 0.2857142857142857,
+          "rescue_fraction_when_primary_wrong": 0.42105263157894735,
+          "neither_correct_fraction": 0.39285714285714285,
+          "correct_alternatives": 8,
+          "alternative_precision": 0.14545454545454545,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 9,
+          "alternative_rescue": 8,
+          "neither_correct": 11,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          8,
+          8
+        ],
+        "single_edit_effects": {
+          "improve": 11,
+          "same": 30,
+          "worsen": 14
+        },
+        "best_one_edit_per_clip_oracle_errors": 155,
+        "clips_with_any_improvement": 10,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "primock_day4_consultation06_patient_039:10:11",
+          "lesson_5_031:73:75",
+          "libri_other_4852-28319-0003:11:13",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "libri_clean_7176-92135-0041:1:4",
+          "primock_day2_consultation03_doctor_071:0:1",
+          "lesson_1_029:2:5"
+        ]
+      }
+    ],
+    "dev": [
+      {
+        "gap": 0.1,
+        "side_cap": 1,
+        "branches": 36,
+        "extra_decoder_rows": 73,
+        "regions": 9,
+        "alternatives": 9,
+        "covered_words": 10,
+        "primary_words": 1080,
+        "ground_truth": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 3,
+          "primary_correct_fraction": 0.3333333333333333,
+          "alternative_rescue_fraction_all_regions": 0.3333333333333333,
+          "rescue_fraction_when_primary_wrong": 0.5,
+          "neither_correct_fraction": 0.3333333333333333,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.3333333333333333,
+          "neither_but_partial_improvement": 1
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 3,
+          "primary_correct_fraction": 0.3333333333333333,
+          "alternative_rescue_fraction_all_regions": 0.3333333333333333,
+          "rescue_fraction_when_primary_wrong": 0.5,
+          "neither_correct_fraction": 0.3333333333333333,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.3333333333333333,
+          "neither_but_partial_improvement": 1
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 3,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          3,
+          3
+        ],
+        "single_edit_effects": {
+          "improve": 4,
+          "same": 2,
+          "worsen": 3
+        },
+        "best_one_edit_per_clip_oracle_errors": 56,
+        "clips_with_any_improvement": 4,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "libri_other_4852-28319-0003:11:13",
+          "libri_clean_7176-92135-0041:1:4"
+        ]
+      },
+      {
+        "gap": 0.1,
+        "side_cap": 2,
+        "branches": 40,
+        "extra_decoder_rows": 81,
+        "regions": 10,
+        "alternatives": 12,
+        "covered_words": 12,
+        "primary_words": 1080,
+        "ground_truth": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 4,
+          "primary_correct_fraction": 0.3,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.42857142857142855,
+          "neither_correct_fraction": 0.4,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.25,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 4,
+          "primary_correct_fraction": 0.3,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.42857142857142855,
+          "neither_correct_fraction": 0.4,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.25,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 4,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          3,
+          3
+        ],
+        "single_edit_effects": {
+          "improve": 5,
+          "same": 3,
+          "worsen": 4
+        },
+        "best_one_edit_per_clip_oracle_errors": 55,
+        "clips_with_any_improvement": 5,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "libri_other_4852-28319-0003:11:13",
+          "libri_clean_7176-92135-0041:1:4"
+        ]
+      },
+      {
+        "gap": 0.1,
+        "side_cap": 3,
+        "branches": 41,
+        "extra_decoder_rows": 83,
+        "regions": 10,
+        "alternatives": 12,
+        "covered_words": 12,
+        "primary_words": 1080,
+        "ground_truth": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 4,
+          "primary_correct_fraction": 0.3,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.42857142857142855,
+          "neither_correct_fraction": 0.4,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.25,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 4,
+          "primary_correct_fraction": 0.3,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.42857142857142855,
+          "neither_correct_fraction": 0.4,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.25,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 4,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          3,
+          3
+        ],
+        "single_edit_effects": {
+          "improve": 5,
+          "same": 3,
+          "worsen": 4
+        },
+        "best_one_edit_per_clip_oracle_errors": 55,
+        "clips_with_any_improvement": 5,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "libri_other_4852-28319-0003:11:13",
+          "libri_clean_7176-92135-0041:1:4"
+        ]
+      },
+      {
+        "gap": 0.1,
+        "side_cap": 4,
+        "branches": 41,
+        "extra_decoder_rows": 83,
+        "regions": 10,
+        "alternatives": 12,
+        "covered_words": 12,
+        "primary_words": 1080,
+        "ground_truth": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 4,
+          "primary_correct_fraction": 0.3,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.42857142857142855,
+          "neither_correct_fraction": 0.4,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.25,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 4,
+          "primary_correct_fraction": 0.3,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.42857142857142855,
+          "neither_correct_fraction": 0.4,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.25,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 4,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          3,
+          3
+        ],
+        "single_edit_effects": {
+          "improve": 5,
+          "same": 3,
+          "worsen": 4
+        },
+        "best_one_edit_per_clip_oracle_errors": 55,
+        "clips_with_any_improvement": 5,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "libri_other_4852-28319-0003:11:13",
+          "libri_clean_7176-92135-0041:1:4"
+        ]
+      },
+      {
+        "gap": 0.1,
+        "side_cap": 8,
+        "branches": 41,
+        "extra_decoder_rows": 83,
+        "regions": 10,
+        "alternatives": 12,
+        "covered_words": 12,
+        "primary_words": 1080,
+        "ground_truth": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 4,
+          "primary_correct_fraction": 0.3,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.42857142857142855,
+          "neither_correct_fraction": 0.4,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.25,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 4,
+          "primary_correct_fraction": 0.3,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.42857142857142855,
+          "neither_correct_fraction": 0.4,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.25,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 4,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          3,
+          3
+        ],
+        "single_edit_effects": {
+          "improve": 5,
+          "same": 3,
+          "worsen": 4
+        },
+        "best_one_edit_per_clip_oracle_errors": 55,
+        "clips_with_any_improvement": 5,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "libri_other_4852-28319-0003:11:13",
+          "libri_clean_7176-92135-0041:1:4"
+        ]
+      },
+      {
+        "gap": 0.1,
+        "side_cap": null,
+        "branches": 41,
+        "extra_decoder_rows": 83,
+        "regions": 10,
+        "alternatives": 12,
+        "covered_words": 12,
+        "primary_words": 1080,
+        "ground_truth": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 4,
+          "primary_correct_fraction": 0.3,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.42857142857142855,
+          "neither_correct_fraction": 0.4,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.25,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 4,
+          "primary_correct_fraction": 0.3,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.42857142857142855,
+          "neither_correct_fraction": 0.4,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.25,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 4,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          3,
+          3
+        ],
+        "single_edit_effects": {
+          "improve": 5,
+          "same": 3,
+          "worsen": 4
+        },
+        "best_one_edit_per_clip_oracle_errors": 55,
+        "clips_with_any_improvement": 5,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "libri_other_4852-28319-0003:11:13",
+          "libri_clean_7176-92135-0041:1:4"
+        ]
+      },
+      {
+        "gap": 0.125,
+        "side_cap": 1,
+        "branches": 43,
+        "extra_decoder_rows": 88,
+        "regions": 11,
+        "alternatives": 11,
+        "covered_words": 13,
+        "primary_words": 1080,
+        "ground_truth": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.2727272727272727,
+          "alternative_rescue_fraction_all_regions": 0.2727272727272727,
+          "rescue_fraction_when_primary_wrong": 0.375,
+          "neither_correct_fraction": 0.45454545454545453,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.2727272727272727,
+          "neither_but_partial_improvement": 1
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.2727272727272727,
+          "alternative_rescue_fraction_all_regions": 0.2727272727272727,
+          "rescue_fraction_when_primary_wrong": 0.375,
+          "neither_correct_fraction": 0.45454545454545453,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.2727272727272727,
+          "neither_but_partial_improvement": 1
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 5,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          3,
+          3
+        ],
+        "single_edit_effects": {
+          "improve": 4,
+          "same": 4,
+          "worsen": 3
+        },
+        "best_one_edit_per_clip_oracle_errors": 56,
+        "clips_with_any_improvement": 4,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "libri_other_4852-28319-0003:11:13",
+          "libri_clean_7176-92135-0041:1:4"
+        ]
+      },
+      {
+        "gap": 0.125,
+        "side_cap": 2,
+        "branches": 48,
+        "extra_decoder_rows": 99,
+        "regions": 13,
+        "alternatives": 15,
+        "covered_words": 17,
+        "primary_words": 1080,
+        "ground_truth": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 7,
+          "primary_correct_fraction": 0.23076923076923078,
+          "alternative_rescue_fraction_all_regions": 0.23076923076923078,
+          "rescue_fraction_when_primary_wrong": 0.3,
+          "neither_correct_fraction": 0.5384615384615384,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.2,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 7,
+          "primary_correct_fraction": 0.23076923076923078,
+          "alternative_rescue_fraction_all_regions": 0.23076923076923078,
+          "rescue_fraction_when_primary_wrong": 0.3,
+          "neither_correct_fraction": 0.5384615384615384,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.2,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 7,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          3,
+          3
+        ],
+        "single_edit_effects": {
+          "improve": 5,
+          "same": 5,
+          "worsen": 5
+        },
+        "best_one_edit_per_clip_oracle_errors": 55,
+        "clips_with_any_improvement": 5,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "libri_other_4852-28319-0003:11:13",
+          "libri_clean_7176-92135-0041:1:4"
+        ]
+      },
+      {
+        "gap": 0.125,
+        "side_cap": 3,
+        "branches": 50,
+        "extra_decoder_rows": 103,
+        "regions": 13,
+        "alternatives": 16,
+        "covered_words": 18,
+        "primary_words": 1080,
+        "ground_truth": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 7,
+          "primary_correct_fraction": 0.23076923076923078,
+          "alternative_rescue_fraction_all_regions": 0.23076923076923078,
+          "rescue_fraction_when_primary_wrong": 0.3,
+          "neither_correct_fraction": 0.5384615384615384,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.1875,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 7,
+          "primary_correct_fraction": 0.23076923076923078,
+          "alternative_rescue_fraction_all_regions": 0.23076923076923078,
+          "rescue_fraction_when_primary_wrong": 0.3,
+          "neither_correct_fraction": 0.5384615384615384,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.1875,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 7,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          3,
+          3
+        ],
+        "single_edit_effects": {
+          "improve": 5,
+          "same": 5,
+          "worsen": 6
+        },
+        "best_one_edit_per_clip_oracle_errors": 55,
+        "clips_with_any_improvement": 5,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "libri_other_4852-28319-0003:11:13",
+          "libri_clean_7176-92135-0041:1:4"
+        ]
+      },
+      {
+        "gap": 0.125,
+        "side_cap": 4,
+        "branches": 51,
+        "extra_decoder_rows": 105,
+        "regions": 13,
+        "alternatives": 16,
+        "covered_words": 18,
+        "primary_words": 1080,
+        "ground_truth": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 7,
+          "primary_correct_fraction": 0.23076923076923078,
+          "alternative_rescue_fraction_all_regions": 0.23076923076923078,
+          "rescue_fraction_when_primary_wrong": 0.3,
+          "neither_correct_fraction": 0.5384615384615384,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.1875,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 7,
+          "primary_correct_fraction": 0.23076923076923078,
+          "alternative_rescue_fraction_all_regions": 0.23076923076923078,
+          "rescue_fraction_when_primary_wrong": 0.3,
+          "neither_correct_fraction": 0.5384615384615384,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.1875,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 7,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          3,
+          3
+        ],
+        "single_edit_effects": {
+          "improve": 5,
+          "same": 5,
+          "worsen": 6
+        },
+        "best_one_edit_per_clip_oracle_errors": 55,
+        "clips_with_any_improvement": 5,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "libri_other_4852-28319-0003:11:13",
+          "libri_clean_7176-92135-0041:1:4"
+        ]
+      },
+      {
+        "gap": 0.125,
+        "side_cap": 8,
+        "branches": 55,
+        "extra_decoder_rows": 109,
+        "regions": 13,
+        "alternatives": 19,
+        "covered_words": 18,
+        "primary_words": 1080,
+        "ground_truth": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 7,
+          "primary_correct_fraction": 0.23076923076923078,
+          "alternative_rescue_fraction_all_regions": 0.23076923076923078,
+          "rescue_fraction_when_primary_wrong": 0.3,
+          "neither_correct_fraction": 0.5384615384615384,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.15789473684210525,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 7,
+          "primary_correct_fraction": 0.23076923076923078,
+          "alternative_rescue_fraction_all_regions": 0.23076923076923078,
+          "rescue_fraction_when_primary_wrong": 0.3,
+          "neither_correct_fraction": 0.5384615384615384,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.15789473684210525,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 7,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          3,
+          3
+        ],
+        "single_edit_effects": {
+          "improve": 5,
+          "same": 8,
+          "worsen": 6
+        },
+        "best_one_edit_per_clip_oracle_errors": 55,
+        "clips_with_any_improvement": 5,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "libri_other_4852-28319-0003:11:13",
+          "libri_clean_7176-92135-0041:1:4"
+        ]
+      },
+      {
+        "gap": 0.125,
+        "side_cap": null,
+        "branches": 60,
+        "extra_decoder_rows": 116,
+        "regions": 13,
+        "alternatives": 24,
+        "covered_words": 18,
+        "primary_words": 1080,
+        "ground_truth": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 7,
+          "primary_correct_fraction": 0.23076923076923078,
+          "alternative_rescue_fraction_all_regions": 0.23076923076923078,
+          "rescue_fraction_when_primary_wrong": 0.3,
+          "neither_correct_fraction": 0.5384615384615384,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.125,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 7,
+          "primary_correct_fraction": 0.23076923076923078,
+          "alternative_rescue_fraction_all_regions": 0.23076923076923078,
+          "rescue_fraction_when_primary_wrong": 0.3,
+          "neither_correct_fraction": 0.5384615384615384,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.125,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 7,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          3,
+          3
+        ],
+        "single_edit_effects": {
+          "improve": 5,
+          "same": 12,
+          "worsen": 7
+        },
+        "best_one_edit_per_clip_oracle_errors": 55,
+        "clips_with_any_improvement": 5,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "libri_other_4852-28319-0003:11:13",
+          "libri_clean_7176-92135-0041:1:4"
+        ]
+      },
+      {
+        "gap": 0.135,
+        "side_cap": 1,
+        "branches": 43,
+        "extra_decoder_rows": 88,
+        "regions": 11,
+        "alternatives": 11,
+        "covered_words": 13,
+        "primary_words": 1080,
+        "ground_truth": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.2727272727272727,
+          "alternative_rescue_fraction_all_regions": 0.2727272727272727,
+          "rescue_fraction_when_primary_wrong": 0.375,
+          "neither_correct_fraction": 0.45454545454545453,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.2727272727272727,
+          "neither_but_partial_improvement": 1
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.2727272727272727,
+          "alternative_rescue_fraction_all_regions": 0.2727272727272727,
+          "rescue_fraction_when_primary_wrong": 0.375,
+          "neither_correct_fraction": 0.45454545454545453,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.2727272727272727,
+          "neither_but_partial_improvement": 1
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 3,
+          "alternative_rescue": 3,
+          "neither_correct": 5,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          3,
+          3
+        ],
+        "single_edit_effects": {
+          "improve": 4,
+          "same": 4,
+          "worsen": 3
+        },
+        "best_one_edit_per_clip_oracle_errors": 56,
+        "clips_with_any_improvement": 4,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "libri_other_4852-28319-0003:11:13",
+          "libri_clean_7176-92135-0041:1:4"
+        ]
+      },
+      {
+        "gap": 0.135,
+        "side_cap": 2,
+        "branches": 49,
+        "extra_decoder_rows": 102,
+        "regions": 13,
+        "alternatives": 16,
+        "covered_words": 17,
+        "primary_words": 1080,
+        "ground_truth": {
+          "primary_correct": 3,
+          "alternative_rescue": 4,
+          "neither_correct": 6,
+          "primary_correct_fraction": 0.23076923076923078,
+          "alternative_rescue_fraction_all_regions": 0.3076923076923077,
+          "rescue_fraction_when_primary_wrong": 0.4,
+          "neither_correct_fraction": 0.46153846153846156,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.25,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 3,
+          "alternative_rescue": 4,
+          "neither_correct": 6,
+          "primary_correct_fraction": 0.23076923076923078,
+          "alternative_rescue_fraction_all_regions": 0.3076923076923077,
+          "rescue_fraction_when_primary_wrong": 0.4,
+          "neither_correct_fraction": 0.46153846153846156,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.25,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 3,
+          "alternative_rescue": 4,
+          "neither_correct": 6,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          4,
+          4
+        ],
+        "single_edit_effects": {
+          "improve": 6,
+          "same": 5,
+          "worsen": 5
+        },
+        "best_one_edit_per_clip_oracle_errors": 54,
+        "clips_with_any_improvement": 6,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "libri_other_4852-28319-0003:11:13",
+          "libri_clean_7176-92135-0041:1:4",
+          "lesson_1_029:2:5"
+        ]
+      },
+      {
+        "gap": 0.135,
+        "side_cap": 3,
+        "branches": 51,
+        "extra_decoder_rows": 106,
+        "regions": 13,
+        "alternatives": 17,
+        "covered_words": 18,
+        "primary_words": 1080,
+        "ground_truth": {
+          "primary_correct": 3,
+          "alternative_rescue": 4,
+          "neither_correct": 6,
+          "primary_correct_fraction": 0.23076923076923078,
+          "alternative_rescue_fraction_all_regions": 0.3076923076923077,
+          "rescue_fraction_when_primary_wrong": 0.4,
+          "neither_correct_fraction": 0.46153846153846156,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.23529411764705882,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 3,
+          "alternative_rescue": 4,
+          "neither_correct": 6,
+          "primary_correct_fraction": 0.23076923076923078,
+          "alternative_rescue_fraction_all_regions": 0.3076923076923077,
+          "rescue_fraction_when_primary_wrong": 0.4,
+          "neither_correct_fraction": 0.46153846153846156,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.23529411764705882,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 3,
+          "alternative_rescue": 4,
+          "neither_correct": 6,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          4,
+          4
+        ],
+        "single_edit_effects": {
+          "improve": 6,
+          "same": 5,
+          "worsen": 6
+        },
+        "best_one_edit_per_clip_oracle_errors": 54,
+        "clips_with_any_improvement": 6,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "libri_other_4852-28319-0003:11:13",
+          "libri_clean_7176-92135-0041:1:4",
+          "lesson_1_029:2:5"
+        ]
+      },
+      {
+        "gap": 0.135,
+        "side_cap": 4,
+        "branches": 52,
+        "extra_decoder_rows": 108,
+        "regions": 13,
+        "alternatives": 17,
+        "covered_words": 18,
+        "primary_words": 1080,
+        "ground_truth": {
+          "primary_correct": 3,
+          "alternative_rescue": 4,
+          "neither_correct": 6,
+          "primary_correct_fraction": 0.23076923076923078,
+          "alternative_rescue_fraction_all_regions": 0.3076923076923077,
+          "rescue_fraction_when_primary_wrong": 0.4,
+          "neither_correct_fraction": 0.46153846153846156,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.23529411764705882,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 3,
+          "alternative_rescue": 4,
+          "neither_correct": 6,
+          "primary_correct_fraction": 0.23076923076923078,
+          "alternative_rescue_fraction_all_regions": 0.3076923076923077,
+          "rescue_fraction_when_primary_wrong": 0.4,
+          "neither_correct_fraction": 0.46153846153846156,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.23529411764705882,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 3,
+          "alternative_rescue": 4,
+          "neither_correct": 6,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          4,
+          4
+        ],
+        "single_edit_effects": {
+          "improve": 6,
+          "same": 5,
+          "worsen": 6
+        },
+        "best_one_edit_per_clip_oracle_errors": 54,
+        "clips_with_any_improvement": 6,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "libri_other_4852-28319-0003:11:13",
+          "libri_clean_7176-92135-0041:1:4",
+          "lesson_1_029:2:5"
+        ]
+      },
+      {
+        "gap": 0.135,
+        "side_cap": 8,
+        "branches": 56,
+        "extra_decoder_rows": 112,
+        "regions": 13,
+        "alternatives": 20,
+        "covered_words": 18,
+        "primary_words": 1080,
+        "ground_truth": {
+          "primary_correct": 3,
+          "alternative_rescue": 4,
+          "neither_correct": 6,
+          "primary_correct_fraction": 0.23076923076923078,
+          "alternative_rescue_fraction_all_regions": 0.3076923076923077,
+          "rescue_fraction_when_primary_wrong": 0.4,
+          "neither_correct_fraction": 0.46153846153846156,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.2,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 3,
+          "alternative_rescue": 4,
+          "neither_correct": 6,
+          "primary_correct_fraction": 0.23076923076923078,
+          "alternative_rescue_fraction_all_regions": 0.3076923076923077,
+          "rescue_fraction_when_primary_wrong": 0.4,
+          "neither_correct_fraction": 0.46153846153846156,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.2,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 3,
+          "alternative_rescue": 4,
+          "neither_correct": 6,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          4,
+          4
+        ],
+        "single_edit_effects": {
+          "improve": 6,
+          "same": 8,
+          "worsen": 6
+        },
+        "best_one_edit_per_clip_oracle_errors": 54,
+        "clips_with_any_improvement": 6,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "libri_other_4852-28319-0003:11:13",
+          "libri_clean_7176-92135-0041:1:4",
+          "lesson_1_029:2:5"
+        ]
+      },
+      {
+        "gap": 0.135,
+        "side_cap": null,
+        "branches": 80,
+        "extra_decoder_rows": 144,
+        "regions": 13,
+        "alternatives": 37,
+        "covered_words": 18,
+        "primary_words": 1080,
+        "ground_truth": {
+          "primary_correct": 3,
+          "alternative_rescue": 4,
+          "neither_correct": 6,
+          "primary_correct_fraction": 0.23076923076923078,
+          "alternative_rescue_fraction_all_regions": 0.3076923076923077,
+          "rescue_fraction_when_primary_wrong": 0.4,
+          "neither_correct_fraction": 0.46153846153846156,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.10810810810810811,
+          "neither_but_partial_improvement": 2
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 3,
+          "alternative_rescue": 4,
+          "neither_correct": 6,
+          "primary_correct_fraction": 0.23076923076923078,
+          "alternative_rescue_fraction_all_regions": 0.3076923076923077,
+          "rescue_fraction_when_primary_wrong": 0.4,
+          "neither_correct_fraction": 0.46153846153846156,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.10810810810810811,
+          "neither_but_partial_improvement": 2
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 3,
+          "alternative_rescue": 4,
+          "neither_correct": 6,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          4,
+          4
+        ],
+        "single_edit_effects": {
+          "improve": 7,
+          "same": 22,
+          "worsen": 8
+        },
+        "best_one_edit_per_clip_oracle_errors": 54,
+        "clips_with_any_improvement": 6,
+        "rescued_regions": [
+          "primock_day2_consultation07_doctor_064:22:23",
+          "libri_other_4852-28319-0003:11:13",
+          "libri_clean_7176-92135-0041:1:4",
+          "lesson_1_029:2:5"
+        ]
+      }
+    ],
+    "eval": [
+      {
+        "gap": 0.1,
+        "side_cap": 1,
+        "branches": 44,
+        "extra_decoder_rows": 75,
+        "regions": 10,
+        "alternatives": 10,
+        "covered_words": 11,
+        "primary_words": 2206,
+        "ground_truth": {
+          "primary_correct": 4,
+          "alternative_rescue": 3,
+          "neither_correct": 3,
+          "primary_correct_fraction": 0.4,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.5,
+          "neither_correct_fraction": 0.3,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.3,
+          "neither_but_partial_improvement": 0
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 4,
+          "alternative_rescue": 3,
+          "neither_correct": 3,
+          "primary_correct_fraction": 0.4,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.5,
+          "neither_correct_fraction": 0.3,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.3,
+          "neither_but_partial_improvement": 0
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 4,
+          "alternative_rescue": 3,
+          "neither_correct": 3,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          3,
+          3
+        ],
+        "single_edit_effects": {
+          "improve": 3,
+          "same": 3,
+          "worsen": 4
+        },
+        "best_one_edit_per_clip_oracle_errors": 103,
+        "clips_with_any_improvement": 3,
+        "rescued_regions": [
+          "primock_day4_consultation06_patient_039:10:11",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.1,
+        "side_cap": 2,
+        "branches": 46,
+        "extra_decoder_rows": 78,
+        "regions": 10,
+        "alternatives": 11,
+        "covered_words": 11,
+        "primary_words": 2206,
+        "ground_truth": {
+          "primary_correct": 4,
+          "alternative_rescue": 3,
+          "neither_correct": 3,
+          "primary_correct_fraction": 0.4,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.5,
+          "neither_correct_fraction": 0.3,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.2727272727272727,
+          "neither_but_partial_improvement": 0
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 4,
+          "alternative_rescue": 3,
+          "neither_correct": 3,
+          "primary_correct_fraction": 0.4,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.5,
+          "neither_correct_fraction": 0.3,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.2727272727272727,
+          "neither_but_partial_improvement": 0
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 4,
+          "alternative_rescue": 3,
+          "neither_correct": 3,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          3,
+          3
+        ],
+        "single_edit_effects": {
+          "improve": 3,
+          "same": 4,
+          "worsen": 4
+        },
+        "best_one_edit_per_clip_oracle_errors": 103,
+        "clips_with_any_improvement": 3,
+        "rescued_regions": [
+          "primock_day4_consultation06_patient_039:10:11",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.1,
+        "side_cap": 3,
+        "branches": 46,
+        "extra_decoder_rows": 78,
+        "regions": 10,
+        "alternatives": 11,
+        "covered_words": 11,
+        "primary_words": 2206,
+        "ground_truth": {
+          "primary_correct": 4,
+          "alternative_rescue": 3,
+          "neither_correct": 3,
+          "primary_correct_fraction": 0.4,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.5,
+          "neither_correct_fraction": 0.3,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.2727272727272727,
+          "neither_but_partial_improvement": 0
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 4,
+          "alternative_rescue": 3,
+          "neither_correct": 3,
+          "primary_correct_fraction": 0.4,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.5,
+          "neither_correct_fraction": 0.3,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.2727272727272727,
+          "neither_but_partial_improvement": 0
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 4,
+          "alternative_rescue": 3,
+          "neither_correct": 3,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          3,
+          3
+        ],
+        "single_edit_effects": {
+          "improve": 3,
+          "same": 4,
+          "worsen": 4
+        },
+        "best_one_edit_per_clip_oracle_errors": 103,
+        "clips_with_any_improvement": 3,
+        "rescued_regions": [
+          "primock_day4_consultation06_patient_039:10:11",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.1,
+        "side_cap": 4,
+        "branches": 46,
+        "extra_decoder_rows": 78,
+        "regions": 10,
+        "alternatives": 11,
+        "covered_words": 11,
+        "primary_words": 2206,
+        "ground_truth": {
+          "primary_correct": 4,
+          "alternative_rescue": 3,
+          "neither_correct": 3,
+          "primary_correct_fraction": 0.4,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.5,
+          "neither_correct_fraction": 0.3,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.2727272727272727,
+          "neither_but_partial_improvement": 0
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 4,
+          "alternative_rescue": 3,
+          "neither_correct": 3,
+          "primary_correct_fraction": 0.4,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.5,
+          "neither_correct_fraction": 0.3,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.2727272727272727,
+          "neither_but_partial_improvement": 0
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 4,
+          "alternative_rescue": 3,
+          "neither_correct": 3,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          3,
+          3
+        ],
+        "single_edit_effects": {
+          "improve": 3,
+          "same": 4,
+          "worsen": 4
+        },
+        "best_one_edit_per_clip_oracle_errors": 103,
+        "clips_with_any_improvement": 3,
+        "rescued_regions": [
+          "primock_day4_consultation06_patient_039:10:11",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.1,
+        "side_cap": 8,
+        "branches": 46,
+        "extra_decoder_rows": 78,
+        "regions": 10,
+        "alternatives": 11,
+        "covered_words": 11,
+        "primary_words": 2206,
+        "ground_truth": {
+          "primary_correct": 4,
+          "alternative_rescue": 3,
+          "neither_correct": 3,
+          "primary_correct_fraction": 0.4,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.5,
+          "neither_correct_fraction": 0.3,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.2727272727272727,
+          "neither_but_partial_improvement": 0
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 4,
+          "alternative_rescue": 3,
+          "neither_correct": 3,
+          "primary_correct_fraction": 0.4,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.5,
+          "neither_correct_fraction": 0.3,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.2727272727272727,
+          "neither_but_partial_improvement": 0
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 4,
+          "alternative_rescue": 3,
+          "neither_correct": 3,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          3,
+          3
+        ],
+        "single_edit_effects": {
+          "improve": 3,
+          "same": 4,
+          "worsen": 4
+        },
+        "best_one_edit_per_clip_oracle_errors": 103,
+        "clips_with_any_improvement": 3,
+        "rescued_regions": [
+          "primock_day4_consultation06_patient_039:10:11",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.1,
+        "side_cap": null,
+        "branches": 46,
+        "extra_decoder_rows": 78,
+        "regions": 10,
+        "alternatives": 11,
+        "covered_words": 11,
+        "primary_words": 2206,
+        "ground_truth": {
+          "primary_correct": 4,
+          "alternative_rescue": 3,
+          "neither_correct": 3,
+          "primary_correct_fraction": 0.4,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.5,
+          "neither_correct_fraction": 0.3,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.2727272727272727,
+          "neither_but_partial_improvement": 0
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 4,
+          "alternative_rescue": 3,
+          "neither_correct": 3,
+          "primary_correct_fraction": 0.4,
+          "alternative_rescue_fraction_all_regions": 0.3,
+          "rescue_fraction_when_primary_wrong": 0.5,
+          "neither_correct_fraction": 0.3,
+          "correct_alternatives": 3,
+          "alternative_precision": 0.2727272727272727,
+          "neither_but_partial_improvement": 0
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 4,
+          "alternative_rescue": 3,
+          "neither_correct": 3,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          3,
+          3
+        ],
+        "single_edit_effects": {
+          "improve": 3,
+          "same": 4,
+          "worsen": 4
+        },
+        "best_one_edit_per_clip_oracle_errors": 103,
+        "clips_with_any_improvement": 3,
+        "rescued_regions": [
+          "primock_day4_consultation06_patient_039:10:11",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.125,
+        "side_cap": 1,
+        "branches": 53,
+        "extra_decoder_rows": 91,
+        "regions": 13,
+        "alternatives": 13,
+        "covered_words": 15,
+        "primary_words": 2206,
+        "ground_truth": {
+          "primary_correct": 4,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.3076923076923077,
+          "alternative_rescue_fraction_all_regions": 0.3076923076923077,
+          "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+          "neither_correct_fraction": 0.38461538461538464,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.3076923076923077,
+          "neither_but_partial_improvement": 0
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 4,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.3076923076923077,
+          "alternative_rescue_fraction_all_regions": 0.3076923076923077,
+          "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+          "neither_correct_fraction": 0.38461538461538464,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.3076923076923077,
+          "neither_but_partial_improvement": 0
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 4,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          4,
+          4
+        ],
+        "single_edit_effects": {
+          "improve": 4,
+          "same": 5,
+          "worsen": 4
+        },
+        "best_one_edit_per_clip_oracle_errors": 101,
+        "clips_with_any_improvement": 4,
+        "rescued_regions": [
+          "primock_day4_consultation06_patient_039:10:11",
+          "lesson_5_031:73:75",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.125,
+        "side_cap": 2,
+        "branches": 59,
+        "extra_decoder_rows": 101,
+        "regions": 14,
+        "alternatives": 16,
+        "covered_words": 16,
+        "primary_words": 2206,
+        "ground_truth": {
+          "primary_correct": 5,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.35714285714285715,
+          "alternative_rescue_fraction_all_regions": 0.2857142857142857,
+          "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+          "neither_correct_fraction": 0.35714285714285715,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.25,
+          "neither_but_partial_improvement": 0
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 5,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.35714285714285715,
+          "alternative_rescue_fraction_all_regions": 0.2857142857142857,
+          "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+          "neither_correct_fraction": 0.35714285714285715,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.25,
+          "neither_but_partial_improvement": 0
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 5,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          4,
+          4
+        ],
+        "single_edit_effects": {
+          "improve": 4,
+          "same": 7,
+          "worsen": 5
+        },
+        "best_one_edit_per_clip_oracle_errors": 101,
+        "clips_with_any_improvement": 4,
+        "rescued_regions": [
+          "primock_day4_consultation06_patient_039:10:11",
+          "lesson_5_031:73:75",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.125,
+        "side_cap": 3,
+        "branches": 59,
+        "extra_decoder_rows": 101,
+        "regions": 14,
+        "alternatives": 16,
+        "covered_words": 16,
+        "primary_words": 2206,
+        "ground_truth": {
+          "primary_correct": 5,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.35714285714285715,
+          "alternative_rescue_fraction_all_regions": 0.2857142857142857,
+          "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+          "neither_correct_fraction": 0.35714285714285715,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.25,
+          "neither_but_partial_improvement": 0
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 5,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.35714285714285715,
+          "alternative_rescue_fraction_all_regions": 0.2857142857142857,
+          "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+          "neither_correct_fraction": 0.35714285714285715,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.25,
+          "neither_but_partial_improvement": 0
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 5,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          4,
+          4
+        ],
+        "single_edit_effects": {
+          "improve": 4,
+          "same": 7,
+          "worsen": 5
+        },
+        "best_one_edit_per_clip_oracle_errors": 101,
+        "clips_with_any_improvement": 4,
+        "rescued_regions": [
+          "primock_day4_consultation06_patient_039:10:11",
+          "lesson_5_031:73:75",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.125,
+        "side_cap": 4,
+        "branches": 59,
+        "extra_decoder_rows": 101,
+        "regions": 14,
+        "alternatives": 16,
+        "covered_words": 16,
+        "primary_words": 2206,
+        "ground_truth": {
+          "primary_correct": 5,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.35714285714285715,
+          "alternative_rescue_fraction_all_regions": 0.2857142857142857,
+          "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+          "neither_correct_fraction": 0.35714285714285715,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.25,
+          "neither_but_partial_improvement": 0
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 5,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.35714285714285715,
+          "alternative_rescue_fraction_all_regions": 0.2857142857142857,
+          "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+          "neither_correct_fraction": 0.35714285714285715,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.25,
+          "neither_but_partial_improvement": 0
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 5,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          4,
+          4
+        ],
+        "single_edit_effects": {
+          "improve": 4,
+          "same": 7,
+          "worsen": 5
+        },
+        "best_one_edit_per_clip_oracle_errors": 101,
+        "clips_with_any_improvement": 4,
+        "rescued_regions": [
+          "primock_day4_consultation06_patient_039:10:11",
+          "lesson_5_031:73:75",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.125,
+        "side_cap": 8,
+        "branches": 59,
+        "extra_decoder_rows": 101,
+        "regions": 14,
+        "alternatives": 16,
+        "covered_words": 16,
+        "primary_words": 2206,
+        "ground_truth": {
+          "primary_correct": 5,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.35714285714285715,
+          "alternative_rescue_fraction_all_regions": 0.2857142857142857,
+          "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+          "neither_correct_fraction": 0.35714285714285715,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.25,
+          "neither_but_partial_improvement": 0
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 5,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.35714285714285715,
+          "alternative_rescue_fraction_all_regions": 0.2857142857142857,
+          "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+          "neither_correct_fraction": 0.35714285714285715,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.25,
+          "neither_but_partial_improvement": 0
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 5,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          4,
+          4
+        ],
+        "single_edit_effects": {
+          "improve": 4,
+          "same": 7,
+          "worsen": 5
+        },
+        "best_one_edit_per_clip_oracle_errors": 101,
+        "clips_with_any_improvement": 4,
+        "rescued_regions": [
+          "primock_day4_consultation06_patient_039:10:11",
+          "lesson_5_031:73:75",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.125,
+        "side_cap": null,
+        "branches": 59,
+        "extra_decoder_rows": 101,
+        "regions": 14,
+        "alternatives": 16,
+        "covered_words": 16,
+        "primary_words": 2206,
+        "ground_truth": {
+          "primary_correct": 5,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.35714285714285715,
+          "alternative_rescue_fraction_all_regions": 0.2857142857142857,
+          "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+          "neither_correct_fraction": 0.35714285714285715,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.25,
+          "neither_but_partial_improvement": 0
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 5,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.35714285714285715,
+          "alternative_rescue_fraction_all_regions": 0.2857142857142857,
+          "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+          "neither_correct_fraction": 0.35714285714285715,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.25,
+          "neither_but_partial_improvement": 0
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 5,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          4,
+          4
+        ],
+        "single_edit_effects": {
+          "improve": 4,
+          "same": 7,
+          "worsen": 5
+        },
+        "best_one_edit_per_clip_oracle_errors": 101,
+        "clips_with_any_improvement": 4,
+        "rescued_regions": [
+          "primock_day4_consultation06_patient_039:10:11",
+          "lesson_5_031:73:75",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.135,
+        "side_cap": 1,
+        "branches": 56,
+        "extra_decoder_rows": 96,
+        "regions": 14,
+        "alternatives": 14,
+        "covered_words": 16,
+        "primary_words": 2206,
+        "ground_truth": {
+          "primary_correct": 5,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.35714285714285715,
+          "alternative_rescue_fraction_all_regions": 0.2857142857142857,
+          "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+          "neither_correct_fraction": 0.35714285714285715,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.2857142857142857,
+          "neither_but_partial_improvement": 0
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 5,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.35714285714285715,
+          "alternative_rescue_fraction_all_regions": 0.2857142857142857,
+          "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+          "neither_correct_fraction": 0.35714285714285715,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.2857142857142857,
+          "neither_but_partial_improvement": 0
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 5,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          4,
+          4
+        ],
+        "single_edit_effects": {
+          "improve": 4,
+          "same": 5,
+          "worsen": 5
+        },
+        "best_one_edit_per_clip_oracle_errors": 101,
+        "clips_with_any_improvement": 4,
+        "rescued_regions": [
+          "primock_day4_consultation06_patient_039:10:11",
+          "lesson_5_031:73:75",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.135,
+        "side_cap": 2,
+        "branches": 62,
+        "extra_decoder_rows": 106,
+        "regions": 15,
+        "alternatives": 17,
+        "covered_words": 17,
+        "primary_words": 2206,
+        "ground_truth": {
+          "primary_correct": 6,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.4,
+          "alternative_rescue_fraction_all_regions": 0.26666666666666666,
+          "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+          "neither_correct_fraction": 0.3333333333333333,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.23529411764705882,
+          "neither_but_partial_improvement": 0
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 6,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.4,
+          "alternative_rescue_fraction_all_regions": 0.26666666666666666,
+          "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+          "neither_correct_fraction": 0.3333333333333333,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.23529411764705882,
+          "neither_but_partial_improvement": 0
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 6,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          4,
+          4
+        ],
+        "single_edit_effects": {
+          "improve": 4,
+          "same": 7,
+          "worsen": 6
+        },
+        "best_one_edit_per_clip_oracle_errors": 101,
+        "clips_with_any_improvement": 4,
+        "rescued_regions": [
+          "primock_day4_consultation06_patient_039:10:11",
+          "lesson_5_031:73:75",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.135,
+        "side_cap": 3,
+        "branches": 63,
+        "extra_decoder_rows": 108,
+        "regions": 15,
+        "alternatives": 18,
+        "covered_words": 17,
+        "primary_words": 2206,
+        "ground_truth": {
+          "primary_correct": 6,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.4,
+          "alternative_rescue_fraction_all_regions": 0.26666666666666666,
+          "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+          "neither_correct_fraction": 0.3333333333333333,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.2222222222222222,
+          "neither_but_partial_improvement": 0
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 6,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.4,
+          "alternative_rescue_fraction_all_regions": 0.26666666666666666,
+          "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+          "neither_correct_fraction": 0.3333333333333333,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.2222222222222222,
+          "neither_but_partial_improvement": 0
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 6,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          4,
+          4
+        ],
+        "single_edit_effects": {
+          "improve": 4,
+          "same": 8,
+          "worsen": 6
+        },
+        "best_one_edit_per_clip_oracle_errors": 101,
+        "clips_with_any_improvement": 4,
+        "rescued_regions": [
+          "primock_day4_consultation06_patient_039:10:11",
+          "lesson_5_031:73:75",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.135,
+        "side_cap": 4,
+        "branches": 63,
+        "extra_decoder_rows": 108,
+        "regions": 15,
+        "alternatives": 18,
+        "covered_words": 17,
+        "primary_words": 2206,
+        "ground_truth": {
+          "primary_correct": 6,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.4,
+          "alternative_rescue_fraction_all_regions": 0.26666666666666666,
+          "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+          "neither_correct_fraction": 0.3333333333333333,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.2222222222222222,
+          "neither_but_partial_improvement": 0
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 6,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.4,
+          "alternative_rescue_fraction_all_regions": 0.26666666666666666,
+          "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+          "neither_correct_fraction": 0.3333333333333333,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.2222222222222222,
+          "neither_but_partial_improvement": 0
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 6,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          4,
+          4
+        ],
+        "single_edit_effects": {
+          "improve": 4,
+          "same": 8,
+          "worsen": 6
+        },
+        "best_one_edit_per_clip_oracle_errors": 101,
+        "clips_with_any_improvement": 4,
+        "rescued_regions": [
+          "primock_day4_consultation06_patient_039:10:11",
+          "lesson_5_031:73:75",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.135,
+        "side_cap": 8,
+        "branches": 63,
+        "extra_decoder_rows": 108,
+        "regions": 15,
+        "alternatives": 18,
+        "covered_words": 17,
+        "primary_words": 2206,
+        "ground_truth": {
+          "primary_correct": 6,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.4,
+          "alternative_rescue_fraction_all_regions": 0.26666666666666666,
+          "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+          "neither_correct_fraction": 0.3333333333333333,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.2222222222222222,
+          "neither_but_partial_improvement": 0
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 6,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.4,
+          "alternative_rescue_fraction_all_regions": 0.26666666666666666,
+          "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+          "neither_correct_fraction": 0.3333333333333333,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.2222222222222222,
+          "neither_but_partial_improvement": 0
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 6,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          4,
+          4
+        ],
+        "single_edit_effects": {
+          "improve": 4,
+          "same": 8,
+          "worsen": 6
+        },
+        "best_one_edit_per_clip_oracle_errors": 101,
+        "clips_with_any_improvement": 4,
+        "rescued_regions": [
+          "primock_day4_consultation06_patient_039:10:11",
+          "lesson_5_031:73:75",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      },
+      {
+        "gap": 0.135,
+        "side_cap": null,
+        "branches": 63,
+        "extra_decoder_rows": 108,
+        "regions": 15,
+        "alternatives": 18,
+        "covered_words": 17,
+        "primary_words": 2206,
+        "ground_truth": {
+          "primary_correct": 6,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.4,
+          "alternative_rescue_fraction_all_regions": 0.26666666666666666,
+          "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+          "neither_correct_fraction": 0.3333333333333333,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.2222222222222222,
+          "neither_but_partial_improvement": 0
+        },
+        "ground_truth_unambiguous_only": {
+          "primary_correct": 6,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "primary_correct_fraction": 0.4,
+          "alternative_rescue_fraction_all_regions": 0.26666666666666666,
+          "rescue_fraction_when_primary_wrong": 0.4444444444444444,
+          "neither_correct_fraction": 0.3333333333333333,
+          "correct_alternatives": 4,
+          "alternative_precision": 0.2222222222222222,
+          "neither_but_partial_improvement": 0
+        },
+        "alignment_robust_counts": {
+          "primary_correct": 6,
+          "alternative_rescue": 4,
+          "neither_correct": 5,
+          "ambiguous": 0
+        },
+        "rescue_bounds": [
+          4,
+          4
+        ],
+        "single_edit_effects": {
+          "improve": 4,
+          "same": 8,
+          "worsen": 6
+        },
+        "best_one_edit_per_clip_oracle_errors": 101,
+        "clips_with_any_improvement": 4,
+        "rescued_regions": [
+          "primock_day4_consultation06_patient_039:10:11",
+          "lesson_5_031:73:75",
+          "primock_day4_consultation06_doctor_118:0:1",
+          "primock_day2_consultation03_doctor_071:0:1"
+        ]
+      }
+    ]
+  }
+}
